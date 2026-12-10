@@ -1,0 +1,25 @@
+Batch-mode SSH account: epocsdk
+Build host architecture: Linux x86_64
+Project directory writable; leftover isolated builds: 0
+3.0-psion-98r2
+GNU ld 2.9-psion-98r2
+GNU /psion/gcc-3.0-psion-98r2-9/bin/arm-epoc-pe-dlltool 2.9-psion-98r2
+GNU objdump 2.9-psion-98r2
+wine-5.0.3 (Debian 5.0.3-3)
+/psion/gcc-3.0-psion-98r2-9/bin/petran
+6e55a10a7ab01e211d8298efba28636746d1e402febd9115701b4deeb3c3a0ff  /psion/gcc-3.0-psion-98r2-9/bin/petran
+5097bd440fdefd9268e9b80a09326ab4f43f179970eca091bd076984385fe01b  /psion/epoc_cpp_sdk/epoc32/release/marm/rel/ekern.lib
+26508d9274050b7f4d890ff90be171eda8fcb5062b829c0f4422f1d3f3e4f6b5  /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib
+227f0b96919f28598a5f1c10a534756823e0106ccd008a2acc7a440619475709  /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o
+df32a2d62fdfe9ba9843d2e55b029c9f6c006f008054b15b2dc938fa30ef2755  /psion/epoc_cpp_sdk/epoc32/release/marm/rel/eexe.o
+EKERN[100000b9].EXE
+EUSER[100000c1].DLL
+TARGET		FrozenBubble.app
+TARGETTYPE  	app
+UID  		0x1000006C 0x10201FE5 
+UNICODEUID	0x1000006C 0x10201FE5 
+TARGETPATH 	\system\apps\FrozenBubble
+SYSTEMINCLUDE   . \epoc32\include
+LIBRARY 	euser.lib apparc.lib cone.lib eikon.lib 
+LIBRARY 	bitgdi.lib ws32.lib fbscli.lib 
+LIBRARY 	efsrv.lib estor.lib 

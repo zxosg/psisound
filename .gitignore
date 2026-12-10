@@ -1,0 +1,21 @@
+# Build outputs, ROMs, and local SDK files
+*.[eE][xX][eE]
+*.[lL][dD][dD]
+*.[pP][dD][dD]
+*.[iI][mM][gG]
+*.[sS][iI][sS]
+*.[lL][iI][bB]
+*.o
+*.pe
+*.zip
+/build/
+
+# Local credentials and tool state
+.env
+.env.*
+*.pem
+*.key
+.psioncfg.local
+.DS_Store
+__pycache__/
+*.pyc

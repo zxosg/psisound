@@ -1,0 +1,533 @@
+{
+  "sdk_archive_member": "Cpp/EPOC32/Release/MARM/Rel/EKERN.LIB",
+  "sdk_lib_sha256": "5097bd440fdefd9268e9b80a09326ab4f43f179970eca091bd076984385fe01b",
+  "sdk_link_target": "EKERN[100000b9].EXE",
+  "profiles": [
+    {
+      "build": 450,
+      "rom_sha256": "ff27cf57144a803701ddb7f63682604ad236f50c39caba7b75153a9dbb26cf18",
+      "ekern_uid3": "0x100000b7",
+      "video_factory": "0x5029297c",
+      "video_create_channel": "0x502927f8",
+      "video_vtable": "0x50292bf0",
+      "video_channel_vtable": "0x50292c24",
+      "video_channel_control": "0x502928d8",
+      "kernel_base_vtables": {
+        "device": "0x5002a360",
+        "channel": "0x5002a444"
+      },
+      "sdk_symbols_and_native_locations": {
+        "87": {
+          "sdk_symbol_at_ordinal": [
+            "Close__15DLogicalChannel"
+          ],
+          "native_address": "0x50018f8c",
+          "first_8_bytes_le": "f7 3d 00 ea f0 40 2d e9"
+        },
+        "89": {
+          "sdk_symbol_at_ordinal": [
+            "Complete__15DLogicalChanneli"
+          ],
+          "native_address": "0x50018f3c",
+          "first_8_bytes_le": "00 20 a0 e3 f8 ff ff ea"
+        },
+        "90": {
+          "sdk_symbol_at_ordinal": [
+            "Complete__15DLogicalChannelii"
+          ],
+          "native_address": "0x50018f28",
+          "first_8_bytes_le": "01 11 a0 e1 18 10 81 e2"
+        },
+        "91": {
+          "sdk_symbol_at_ordinal": [
+            "DoControl__15DLogicalChanneliPvT2"
+          ],
+          "native_address": "0x500190c0",
+          "first_8_bytes_le": "04 00 e0 e3 0e f0 a0 e1"
+        },
+        "92": {
+          "sdk_symbol_at_ordinal": [
+            "DoCreateL__15DLogicalChanneliP5CBasePC6TDesC8RC8TVersion"
+          ],
+          "native_address": "0x500190bc",
+          "first_8_bytes_le": "0e f0 a0 e1 04 00 e0 e3"
+        },
+        "98": {
+          "sdk_symbol_at_ordinal": [
+            "SetBehaviour__15DLogicalChannelUi"
+          ],
+          "native_address": "0x500190c8",
+          "first_8_bytes_le": "28 10 80 e5 0e f0 a0 e1"
+        },
+        "100": {
+          "sdk_symbol_at_ordinal": [
+            "_._15DLogicalChannel"
+          ],
+          "native_address": "0x50018f08",
+          "first_8_bytes_le": "14 30 9f e5 00 30 80 e5"
+        },
+        "101": {
+          "sdk_symbol_at_ordinal": [
+            "__15DLogicalChannelP14DLogicalDevice"
+          ],
+          "native_address": "0x50018ed4",
+          "first_8_bytes_le": "30 40 2d e9 00 40 a0 e1"
+        },
+        "102": {
+          "sdk_symbol_at_ordinal": [
+            "IsAvailable__C14DLogicalDeviceiPC6TDesC8T2"
+          ],
+          "native_address": "0x5001c0c8",
+          "first_8_bytes_le": "01 00 a0 e3 0e f0 a0 e1"
+        },
+        "103": {
+          "sdk_symbol_at_ordinal": [
+            "QueryVersionSupported__C14DLogicalDeviceRC8TVersion"
+          ],
+          "native_address": "0x5001c0c0",
+          "first_8_bytes_le": "14 00 80 e2 11 33 00 ea"
+        },
+        "104": {
+          "sdk_symbol_at_ordinal": [
+            "Remove__14DLogicalDevice"
+          ],
+          "native_address": "0x5001c0b8",
+          "first_8_bytes_le": "00 00 a0 e3 0e f0 a0 e1"
+        },
+        "105": {
+          "sdk_symbol_at_ordinal": [
+            "_._14DLogicalDevice"
+          ],
+          "native_address": "0x5001c0a8",
+          "first_8_bytes_le": "04 30 9f e5 00 30 80 e5"
+        },
+        "106": {
+          "sdk_symbol_at_ordinal": [
+            "__14DLogicalDevice"
+          ],
+          "native_address": "0x5001c080",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "43": {
+          "sdk_symbol_at_ordinal": [
+            "SetGreyScale__6TEigerQ26TEiger13TBitsPerPixel"
+          ],
+          "native_address": "0x500074dc",
+          "first_8_bytes_le": "01 10 80 e1 02 10 81 e1"
+        },
+        "169": {
+          "sdk_symbol_at_ordinal": [
+            "Disable__10TInterrupt"
+          ],
+          "native_address": "0x50015820",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "179": {
+          "sdk_symbol_at_ordinal": [
+            "Enable__10TInterrupt"
+          ],
+          "native_address": "0x50015810",
+          "first_8_bytes_le": "01 30 a0 e3 04 30 80 e5"
+        },
+        "341": {
+          "sdk_symbol_at_ordinal": [
+            "Service__11TSpiChannel"
+          ],
+          "native_address": "0x50007348",
+          "first_8_bytes_le": "08 20 9f e5 00 10 a0 e1"
+        },
+        "388": {
+          "sdk_symbol_at_ordinal": [
+            "Start__20TMilliSecondCallBack"
+          ],
+          "native_address": "0x50015954",
+          "first_8_bytes_le": "b7 f4 ff ea 16 f5 ff ea"
+        },
+        "407": {
+          "sdk_symbol_at_ordinal": [
+            "UnBind__10TInterrupt"
+          ],
+          "native_address": "0x500158b4",
+          "first_8_bytes_le": "00 30 90 e5 ff 00 53 e3"
+        },
+        "429": {
+          "sdk_symbol_at_ordinal": [
+            "__10TInterrupt"
+          ],
+          "native_address": "0x500157f8",
+          "first_8_bytes_le": "0c 30 9f e5 10 30 80 e5"
+        },
+        "436": {
+          "sdk_symbol_at_ordinal": [
+            "__20TMilliSecondCallBackiG9TCallBack"
+          ],
+          "native_address": "0x50015928",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "437": {
+          "sdk_symbol_at_ordinal": [
+            "__4TDfcRC9TCallBack"
+          ],
+          "native_address": "0x50028264",
+          "first_8_bytes_le": "04 d0 4d e2 00 20 a0 e3"
+        },
+        "486": {
+          "sdk_symbol_at_ordinal": [
+            "SetUart2Break__6TEigerQ26TEiger6TBreak"
+          ],
+          "native_address": "0x50007498",
+          "first_8_bytes_le": "0f 00 00 e2 01 12 a0 e1"
+        },
+        "487": {
+          "sdk_symbol_at_ordinal": [
+            "SetUart2Config__6TEigerQ26TEiger9TBaudRateQ26TEiger7TParityQ26TEiger8TStopBitQ26TEiger11TDataLength"
+          ],
+          "native_address": "0x5000751c",
+          "first_8_bytes_le": "00 10 9f e5 1b 87 00 ea"
+        },
+        "488": {
+          "sdk_symbol_at_ordinal": [
+            "SetUart2Data__6TEigerUi"
+          ],
+          "native_address": "0x500074c8",
+          "first_8_bytes_le": "08 20 9f e5 00 10 a0 e1"
+        },
+        "492": {
+          "sdk_symbol_at_ordinal": [
+            "TestInt2Status14__6TEigerUi"
+          ],
+          "native_address": "0x50007540",
+          "first_8_bytes_le": "00 10 9f e5 12 87 00 ea"
+        },
+        "493": {
+          "sdk_symbol_at_ordinal": [
+            "TestStatus2_24__6TEigerUi"
+          ],
+          "native_address": "0x50007528",
+          "first_8_bytes_le": "00 00 9f e5 16 87 00 ea"
+        },
+        "494": {
+          "sdk_symbol_at_ordinal": [
+            "Uart2BaudRate__6TEiger"
+          ],
+          "native_address": "0x50007534",
+          "first_8_bytes_le": "00 00 9f e5 13 87 00 ea"
+        },
+        "512": {
+          "sdk_symbol_at_ordinal": [
+            "Cancel__4TDfc"
+          ],
+          "native_address": "0x5002828c",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "566": {
+          "sdk_symbol_at_ordinal": [
+            "Chunks__4Kern"
+          ],
+          "native_address": "0x50015844",
+          "first_8_bytes_le": "30 40 2d e9 00 40 a0 e1"
+        },
+        "576": {
+          "sdk_symbol_at_ordinal": [
+            "RemovePowerHandler__5PowerR13DPowerHandler"
+          ],
+          "native_address": "0x5001f864",
+          "first_8_bytes_le": "14 20 90 e5 01 20 62 e0"
+        },
+        "667": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x50004aa0",
+          "first_8_bytes_le": "01 20 a0 e1 00 10 a0 e1"
+        },
+        "687": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x50004ab0",
+          "first_8_bytes_le": "00 40 2d e9 08 00 a0 e3"
+        },
+        "695": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x50004740",
+          "first_8_bytes_le": "58 04 80 e2 c0 0b 80 e2"
+        },
+        "739": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x5000471c",
+          "first_8_bytes_le": "08 20 9f e5 00 30 a0 e3"
+        },
+        "740": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x500046dc",
+          "first_8_bytes_le": "10 40 2d e9 46 06 00 eb"
+        },
+        "749": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x50004730",
+          "first_8_bytes_le": "58 04 80 e2 c0 0b 80 e2"
+        }
+      }
+    },
+    {
+      "build": 254,
+      "rom_sha256": "290cf0f2f30b88cb4d4f1eef0cd0783384b1337ac8c834abf45323a6ce611b9e",
+      "ekern_uid3": "0x100000b7",
+      "video_factory": "0x5028f0ac",
+      "video_create_channel": "0x5028ef28",
+      "video_vtable": "0x5028f320",
+      "video_channel_vtable": "0x5028f354",
+      "video_channel_control": "0x5028f008",
+      "kernel_base_vtables": {
+        "device": "0x5002a108",
+        "channel": "0x5002a1ec"
+      },
+      "sdk_symbols_and_native_locations": {
+        "87": {
+          "sdk_symbol_at_ordinal": [
+            "Close__15DLogicalChannel"
+          ],
+          "native_address": "0x50018d60",
+          "first_8_bytes_le": "e7 3d 00 ea f0 40 2d e9"
+        },
+        "89": {
+          "sdk_symbol_at_ordinal": [
+            "Complete__15DLogicalChanneli"
+          ],
+          "native_address": "0x50018d10",
+          "first_8_bytes_le": "00 20 a0 e3 f8 ff ff ea"
+        },
+        "90": {
+          "sdk_symbol_at_ordinal": [
+            "Complete__15DLogicalChannelii"
+          ],
+          "native_address": "0x50018cfc",
+          "first_8_bytes_le": "01 11 a0 e1 18 10 81 e2"
+        },
+        "91": {
+          "sdk_symbol_at_ordinal": [
+            "DoControl__15DLogicalChanneliPvT2"
+          ],
+          "native_address": "0x50018e94",
+          "first_8_bytes_le": "04 00 e0 e3 0e f0 a0 e1"
+        },
+        "92": {
+          "sdk_symbol_at_ordinal": [
+            "DoCreateL__15DLogicalChanneliP5CBasePC6TDesC8RC8TVersion"
+          ],
+          "native_address": "0x50018e90",
+          "first_8_bytes_le": "0e f0 a0 e1 04 00 e0 e3"
+        },
+        "98": {
+          "sdk_symbol_at_ordinal": [
+            "SetBehaviour__15DLogicalChannelUi"
+          ],
+          "native_address": "0x50018e9c",
+          "first_8_bytes_le": "28 10 80 e5 0e f0 a0 e1"
+        },
+        "100": {
+          "sdk_symbol_at_ordinal": [
+            "_._15DLogicalChannel"
+          ],
+          "native_address": "0x50018cdc",
+          "first_8_bytes_le": "14 30 9f e5 00 30 80 e5"
+        },
+        "101": {
+          "sdk_symbol_at_ordinal": [
+            "__15DLogicalChannelP14DLogicalDevice"
+          ],
+          "native_address": "0x50018ca8",
+          "first_8_bytes_le": "30 40 2d e9 00 40 a0 e1"
+        },
+        "102": {
+          "sdk_symbol_at_ordinal": [
+            "IsAvailable__C14DLogicalDeviceiPC6TDesC8T2"
+          ],
+          "native_address": "0x5001be9c",
+          "first_8_bytes_le": "01 00 a0 e3 0e f0 a0 e1"
+        },
+        "103": {
+          "sdk_symbol_at_ordinal": [
+            "QueryVersionSupported__C14DLogicalDeviceRC8TVersion"
+          ],
+          "native_address": "0x5001be94",
+          "first_8_bytes_le": "14 00 80 e2 07 33 00 ea"
+        },
+        "104": {
+          "sdk_symbol_at_ordinal": [
+            "Remove__14DLogicalDevice"
+          ],
+          "native_address": "0x5001be8c",
+          "first_8_bytes_le": "00 00 a0 e3 0e f0 a0 e1"
+        },
+        "105": {
+          "sdk_symbol_at_ordinal": [
+            "_._14DLogicalDevice"
+          ],
+          "native_address": "0x5001be7c",
+          "first_8_bytes_le": "04 30 9f e5 00 30 80 e5"
+        },
+        "106": {
+          "sdk_symbol_at_ordinal": [
+            "__14DLogicalDevice"
+          ],
+          "native_address": "0x5001be54",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "43": {
+          "sdk_symbol_at_ordinal": [
+            "SetGreyScale__6TEigerQ26TEiger13TBitsPerPixel"
+          ],
+          "native_address": "0x5000759c",
+          "first_8_bytes_le": "01 10 80 e1 02 10 81 e1"
+        },
+        "169": {
+          "sdk_symbol_at_ordinal": [
+            "Disable__10TInterrupt"
+          ],
+          "native_address": "0x500155f4",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "179": {
+          "sdk_symbol_at_ordinal": [
+            "Enable__10TInterrupt"
+          ],
+          "native_address": "0x500155e4",
+          "first_8_bytes_le": "01 30 a0 e3 04 30 80 e5"
+        },
+        "341": {
+          "sdk_symbol_at_ordinal": [
+            "Service__11TSpiChannel"
+          ],
+          "native_address": "0x50007408",
+          "first_8_bytes_le": "08 20 9f e5 00 10 a0 e1"
+        },
+        "388": {
+          "sdk_symbol_at_ordinal": [
+            "Start__20TMilliSecondCallBack"
+          ],
+          "native_address": "0x50015728",
+          "first_8_bytes_le": "b7 f4 ff ea 16 f5 ff ea"
+        },
+        "407": {
+          "sdk_symbol_at_ordinal": [
+            "UnBind__10TInterrupt"
+          ],
+          "native_address": "0x50015688",
+          "first_8_bytes_le": "00 30 90 e5 ff 00 53 e3"
+        },
+        "429": {
+          "sdk_symbol_at_ordinal": [
+            "__10TInterrupt"
+          ],
+          "native_address": "0x500155cc",
+          "first_8_bytes_le": "0c 30 9f e5 10 30 80 e5"
+        },
+        "436": {
+          "sdk_symbol_at_ordinal": [
+            "__20TMilliSecondCallBackiG9TCallBack"
+          ],
+          "native_address": "0x500156fc",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "437": {
+          "sdk_symbol_at_ordinal": [
+            "__4TDfcRC9TCallBack"
+          ],
+          "native_address": "0x50028024",
+          "first_8_bytes_le": "04 d0 4d e2 00 20 a0 e3"
+        },
+        "486": {
+          "sdk_symbol_at_ordinal": [
+            "SetUart2Break__6TEigerQ26TEiger6TBreak"
+          ],
+          "native_address": "0x50007558",
+          "first_8_bytes_le": "0f 00 00 e2 01 12 a0 e1"
+        },
+        "487": {
+          "sdk_symbol_at_ordinal": [
+            "SetUart2Config__6TEigerQ26TEiger9TBaudRateQ26TEiger7TParityQ26TEiger8TStopBitQ26TEiger11TDataLength"
+          ],
+          "native_address": "0x500075dc",
+          "first_8_bytes_le": "00 10 9f e5 56 86 00 ea"
+        },
+        "488": {
+          "sdk_symbol_at_ordinal": [
+            "SetUart2Data__6TEigerUi"
+          ],
+          "native_address": "0x50007588",
+          "first_8_bytes_le": "08 20 9f e5 00 10 a0 e1"
+        },
+        "492": {
+          "sdk_symbol_at_ordinal": [
+            "TestInt2Status14__6TEigerUi"
+          ],
+          "native_address": "0x50007600",
+          "first_8_bytes_le": "00 10 9f e5 4d 86 00 ea"
+        },
+        "493": {
+          "sdk_symbol_at_ordinal": [
+            "TestStatus2_24__6TEigerUi"
+          ],
+          "native_address": "0x500075e8",
+          "first_8_bytes_le": "00 00 9f e5 51 86 00 ea"
+        },
+        "494": {
+          "sdk_symbol_at_ordinal": [
+            "Uart2BaudRate__6TEiger"
+          ],
+          "native_address": "0x500075f4",
+          "first_8_bytes_le": "00 00 9f e5 4e 86 00 ea"
+        },
+        "512": {
+          "sdk_symbol_at_ordinal": [
+            "Cancel__4TDfc"
+          ],
+          "native_address": "0x5002804c",
+          "first_8_bytes_le": "10 40 2d e9 00 40 a0 e1"
+        },
+        "566": {
+          "sdk_symbol_at_ordinal": [
+            "Chunks__4Kern"
+          ],
+          "native_address": "0x50015618",
+          "first_8_bytes_le": "30 40 2d e9 00 40 a0 e1"
+        },
+        "576": {
+          "sdk_symbol_at_ordinal": [
+            "RemovePowerHandler__5PowerR13DPowerHandler"
+          ],
+          "native_address": "0x5001f614",
+          "first_8_bytes_le": "14 20 90 e5 01 20 62 e0"
+        },
+        "667": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x50004a44",
+          "first_8_bytes_le": "01 20 a0 e1 00 10 a0 e1"
+        },
+        "687": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x50004a54",
+          "first_8_bytes_le": "00 40 2d e9 08 00 a0 e3"
+        },
+        "695": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x500046e4",
+          "first_8_bytes_le": "58 04 80 e2 c0 0b 80 e2"
+        },
+        "739": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x500046c0",
+          "first_8_bytes_le": "08 20 9f e5 00 30 a0 e3"
+        },
+        "740": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x50004680",
+          "first_8_bytes_le": "10 40 2d e9 18 06 00 eb"
+        },
+        "749": {
+          "sdk_symbol_at_ordinal": [],
+          "native_address": "0x500046d4",
+          "first_8_bytes_le": "58 04 80 e2 c0 0b 80 e2"
+        }
+      }
+    }
+  ]
+}

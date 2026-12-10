@@ -1,0 +1,4414 @@
+{
+  "schema": "psiaudio-rom-audio-map-v1",
+  "scope": "Static ROM evidence. The caller scan is incomplete and does not prove execution.",
+  "profiles": [
+    {
+      "rom_filename": "OS 2.IMG",
+      "rom_sha256": "290cf0f2f30b88cb4d4f1eef0cd0783384b1337ac8c834abf45323a6ce611b9e",
+      "build": 254,
+      "rom_base": "0x50000000",
+      "image_prefix_size": "0x100",
+      "modules": {
+        "EKern.exe": {
+          "rom_path": "System/Libs/EKern.exe",
+          "payload_address": "0x50003420",
+          "payload_rom_offset": "0x3520",
+          "payload_size": 166304,
+          "payload_sha256": "a2d15f4e3e75284aabc2ec9063afc48df7792938e2c4cdd500dc12d845b2a6b4",
+          "entry_point": "0x50004040",
+          "code_address": "0x50004000",
+          "code_rom_offset": "0x4100",
+          "code_size": 160148,
+          "text_size": 151728,
+          "export_table_address": "0x5002a5c8",
+          "export_count": 755,
+          "export_addresses_in_ordinal_order": [
+            "0x50006dec",
+            "0x50007818",
+            "0x50007708",
+            "0x50006b84",
+            "0x50006ac8",
+            "0x500077a0",
+            "0x50006dd4",
+            "0x50006dbc",
+            "0x5000766c",
+            "0x50007284",
+            "0x50007654",
+            "0x50007630",
+            "0x5000760c",
+            "0x50007660",
+            "0x50007648",
+            "0x500072b4",
+            "0x500070fc",
+            "0x50006f34",
+            "0x500074bc",
+            "0x500051d4",
+            "0x500051d4",
+            "0x500051d4",
+            "0x500070f0",
+            "0x50006fc4",
+            "0x500051d4",
+            "0x500077b8",
+            "0x50007624",
+            "0x500070d8",
+            "0x50006e38",
+            "0x50006e78",
+            "0x50007618",
+            "0x5000783c",
+            "0x50007800",
+            "0x500077dc",
+            "0x50007970",
+            "0x50007748",
+            "0x50006ae4",
+            "0x50006afc",
+            "0x50007a24",
+            "0x50007994",
+            "0x5000790c",
+            "0x500079b8",
+            "0x5000759c",
+            "0x50007218",
+            "0x5000763c",
+            "0x50006d4c",
+            "0x50006f84",
+            "0x50006d90",
+            "0x50009e50",
+            "0x50007824",
+            "0x5000780c",
+            "0x500077e8",
+            "0x500077c4",
+            "0x50007958",
+            "0x50007678",
+            "0x50006e44",
+            "0x50006e84",
+            "0x50006e6c",
+            "0x50006b08",
+            "0x50006ad8",
+            "0x50006ad4",
+            "0x50006868",
+            "0x50006e94",
+            "0x50006d40",
+            "0x50006da8",
+            "0x50006af0",
+            "0x500079c4",
+            "0x500071e0",
+            "0x50007118",
+            "0x50007108",
+            "0x50007a0c",
+            "0x5000797c",
+            "0x50007884",
+            "0x500067e8",
+            "0x500079a0",
+            "0x50006b38",
+            "0x50006b68",
+            "0x50006d34",
+            "0x50006ea4",
+            "0x50007178",
+            "0x500071f0",
+            "0x500071d0",
+            "0x50007110",
+            "0x500077ac",
+            "0x500071b0",
+            "0x500071c0",
+            "0x50018d60",
+            "0x50018d18",
+            "0x50018d10",
+            "0x50018cfc",
+            "0x50018e94",
+            "0x50018e90",
+            "0x5001edf4",
+            "0x5001edfc",
+            "0x5001ee04",
+            "0x5001ee0c",
+            "0x5001ee14",
+            "0x50018e9c",
+            "0x5001ee1c",
+            "0x50018cdc",
+            "0x50018ca8",
+            "0x5001be9c",
+            "0x5001be94",
+            "0x5001be8c",
+            "0x5001be7c",
+            "0x5001be54",
+            "0x5001ee6c",
+            "0x5001ee64",
+            "0x5001ee5c",
+            "0x5001ee4c",
+            "0x5001ee24",
+            "0x500260d8",
+            "0x50026990",
+            "0x50026950",
+            "0x500193a4",
+            "0x50012540",
+            "0x50028094",
+            "0x50017e30",
+            "0x500269cc",
+            "0x50025298",
+            "0x500265a4",
+            "0x50026a38",
+            "0x500252ac",
+            "0x50011fec",
+            "0x5001201c",
+            "0x50011fa4",
+            "0x50011fc8",
+            "0x50011f74",
+            "0x50012258",
+            "0x5001235c",
+            "0x50012364",
+            "0x50012360",
+            "0x500123a8",
+            "0x50012384",
+            "0x50009854",
+            "0x50006f20",
+            "0x5001edec",
+            "0x50007004",
+            "0x500246e0",
+            "0x50020144",
+            "0x50011a90",
+            "0x50026694",
+            "0x5001572c",
+            "0x500268fc",
+            "0x5001e074",
+            "0x500262f0",
+            "0x50009e58",
+            "0x50009e60",
+            "0x50009e68",
+            "0x50009e70",
+            "0x50012098",
+            "0x500058b4",
+            "0x50012074",
+            "0x50018ea4",
+            "0x50018ec0",
+            "0x50018b80",
+            "0x50018558",
+            "0x50015698",
+            "0x50020078",
+            "0x5001e774",
+            "0x50017a68",
+            "0x50017a58",
+            "0x50010f58",
+            "0x5000554c",
+            "0x50009e78",
+            "0x50009e80",
+            "0x50005ed8",
+            "0x50005eec",
+            "0x500155f4",
+            "0x500057ac",
+            "0x50012330",
+            "0x5000568c",
+            "0x500121d8",
+            "0x5000558c",
+            "0x500122dc",
+            "0x50005698",
+            "0x50009e88",
+            "0x500118a8",
+            "0x500155e4",
+            "0x50009e90",
+            "0x50009e98",
+            "0x50017a20",
+            "0x500194e0",
+            "0x50019510",
+            "0x5001959c",
+            "0x50019548",
+            "0x50025aa8",
+            "0x500120ec",
+            "0x50012100",
+            "0x50012368",
+            "0x500120ac",
+            "0x50017a80",
+            "0x50020068",
+            "0x50009ea0",
+            "0x50009ea8",
+            "0x50009eb0",
+            "0x5001236c",
+            "0x50012280",
+            "0x50025364",
+            "0x500273dc",
+            "0x50024728",
+            "0x50024808",
+            "0x50024848",
+            "0x50027304",
+            "0x500272f4",
+            "0x50026c34",
+            "0x50026bf8",
+            "0x50005854",
+            "0x50009608",
+            "0x50009eb8",
+            "0x50012284",
+            "0x50005654",
+            "0x50009ec0",
+            "0x50009ec8",
+            "0x50009ed0",
+            "0x500119d4",
+            "0x500119e8",
+            "0x500280d4",
+            "0x5001232c",
+            "0x50005684",
+            "0x50012158",
+            "0x500055b4",
+            "0x500122d4",
+            "0x50017a38",
+            "0x50012348",
+            "0x5001c4ac",
+            "0x5001c4c8",
+            "0x50009ed8",
+            "0x50009808",
+            "0x50026a9c",
+            "0x50026224",
+            "0x5001bf04",
+            "0x5001bea4",
+            "0x5001ecec",
+            "0x5001eac8",
+            "0x50025224",
+            "0x500203b8",
+            "0x5001ecb8",
+            "0x5001ea78",
+            "0x500251c0",
+            "0x50020354",
+            "0x500115ac",
+            "0x50012218",
+            "0x50005564",
+            "0x50012334",
+            "0x50012358",
+            "0x50012354",
+            "0x50012350",
+            "0x50020238",
+            "0x500123f0",
+            "0x5002465c",
+            "0x500200e8",
+            "0x5000574c",
+            "0x50012274",
+            "0x5001174c",
+            "0x5001e720",
+            "0x50025ac0",
+            "0x5001e9c4",
+            "0x5001e848",
+            "0x500273a0",
+            "0x50027320",
+            "0x50024668",
+            "0x50027360",
+            "0x5001eca0",
+            "0x5001ea4c",
+            "0x500153f4",
+            "0x50012318",
+            "0x500056e8",
+            "0x50011880",
+            "0x5002619c",
+            "0x50005844",
+            "0x50017a78",
+            "0x50009ee0",
+            "0x50009ee8",
+            "0x50009ef0",
+            "0x50009ef8",
+            "0x50009f00",
+            "0x50026114",
+            "0x5001ee90",
+            "0x50012304",
+            "0x500056c0",
+            "0x50011a1c",
+            "0x50011a30",
+            "0x500280f0",
+            "0x50012050",
+            "0x50009f08",
+            "0x5001f158",
+            "0x50009f10",
+            "0x50005690",
+            "0x50006fe4",
+            "0x500271c0",
+            "0x500245c4",
+            "0x50020088",
+            "0x5001ffc4",
+            "0x5001fcf0",
+            "0x500246b8",
+            "0x5002011c",
+            "0x50012198",
+            "0x50005604",
+            "0x50006f4c",
+            "0x5000705c",
+            "0x50025ad4",
+            "0x50005540",
+            "0x50009f18",
+            "0x500051d4",
+            "0x5000708c",
+            "0x50009f20",
+            "0x50007030",
+            "0x50024aa0",
+            "0x500248a4",
+            "0x500249a0",
+            "0x50018b9c",
+            "0x50025f84",
+            "0x5000e6e0",
+            "0x50009f28",
+            "0x50006f9c",
+            "0x50009f30",
+            "0x50012290",
+            "0x50009f38",
+            "0x50009f40",
+            "0x50024540",
+            "0x5001ffe0",
+            "0x5000e058",
+            "0x50009f48",
+            "0x5002471c",
+            "0x50009f50",
+            "0x500123c0",
+            "0x500123d8",
+            "0x50009f58",
+            "0x50005f00",
+            "0x5001229c",
+            "0x500122a4",
+            "0x50005874",
+            "0x5000ef24",
+            "0x50009f60",
+            "0x50020778",
+            "0x500205e8",
+            "0x5000e648",
+            "0x5001e164",
+            "0x5001e180",
+            "0x50007408",
+            "0x5001e584",
+            "0x50012000",
+            "0x50012030",
+            "0x50011fb8",
+            "0x50011fdc",
+            "0x50011eac",
+            "0x50012398",
+            "0x50012374",
+            "0x50011a44",
+            "0x50011a54",
+            "0x500246ec",
+            "0x50012088",
+            "0x50012064",
+            "0x50009f68",
+            "0x50006b90",
+            "0x50005558",
+            "0x50005778",
+            "0x50025ab0",
+            "0x500119b4",
+            "0x500119c4",
+            "0x50024674",
+            "0x50020290",
+            "0x500119fc",
+            "0x50011a0c",
+            "0x50012040",
+            "0x50006cd8",
+            "0x500245cc",
+            "0x50020090",
+            "0x500246c4",
+            "0x50020128",
+            "0x5001e090",
+            "0x50011a64",
+            "0x50011a70",
+            "0x50011a80",
+            "0x50018174",
+            "0x5001799c",
+            "0x5002469c",
+            "0x50020100",
+            "0x500252c0",
+            "0x50006c58",
+            "0x50011af8",
+            "0x50009f70",
+            "0x50009f78",
+            "0x50009f80",
+            "0x50011850",
+            "0x50005fb8",
+            "0x50015728",
+            "0x50005528",
+            "0x50011794",
+            "0x500240a0",
+            "0x50017970",
+            "0x5001792c",
+            "0x50024690",
+            "0x500200f4",
+            "0x50005894",
+            "0x50017e20",
+            "0x50024524",
+            "0x500240e8",
+            "0x5001791c",
+            "0x500123bc",
+            "0x50005710",
+            "0x50026b28",
+            "0x50025324",
+            "0x5001225c",
+            "0x50012268",
+            "0x50015688",
+            "0x50006b20",
+            "0x50006abc",
+            "0x50005500",
+            "0x50009f88",
+            "0x5002600c",
+            "0x50026028",
+            "0x5002606c",
+            "0x50012578",
+            "0x50009f90",
+            "0x50018c30",
+            "0x50024ec4",
+            "0x50024bc8",
+            "0x50024d40",
+            "0x50012118",
+            "0x500055dc",
+            "0x500122cc",
+            "0x500122f0",
+            "0x5000562c",
+            "0x50009f98",
+            "0x50009fa0",
+            "0x50009fa8",
+            "0x500155cc",
+            "0x50009fb0",
+            "0x50009fb8",
+            "0x50026598",
+            "0x50006d5c",
+            "0x50009fc0",
+            "0x50009fc8",
+            "0x500156fc",
+            "0x50028024",
+            "0x50026954",
+            "0x500132b0",
+            "0x50009fd0",
+            "0x500132b4",
+            "0x500132e4",
+            "0x500132e8",
+            "0x500058d4",
+            "0x5002810c",
+            "0x50005944",
+            "0x50005904",
+            "0x500058dc",
+            "0x50005924",
+            "0x50005664",
+            "0x500240fc",
+            "0x50009fd8",
+            "0x50009fe0",
+            "0x50013c64",
+            "0x50013d84",
+            "0x50013d54",
+            "0x50013d6c",
+            "0x50013c18",
+            "0x50013bf8",
+            "0x50026e2c",
+            "0x50018688",
+            "0x50005984",
+            "0x50005964",
+            "0x5001c704",
+            "0x50011728",
+            "0x5001e8f8",
+            "0x5001f07c",
+            "0x5001ef78",
+            "0x500206a4",
+            "0x5001d894",
+            "0x50006d80",
+            "0x50006d9c",
+            "0x50007830",
+            "0x500077f4",
+            "0x500077d0",
+            "0x50007964",
+            "0x500076c8",
+            "0x50006b2c",
+            "0x500068a0",
+            "0x50007a18",
+            "0x50007988",
+            "0x500078d4",
+            "0x500079ac",
+            "0x500067d8",
+            "0x50006ee8",
+            "0x50007558",
+            "0x500075dc",
+            "0x50007588",
+            "0x500075b4",
+            "0x50007204",
+            "0x50007254",
+            "0x50007600",
+            "0x500075e8",
+            "0x500075f4",
+            "0x5000727c",
+            "0x50007264",
+            "0x5000722c",
+            "0x50007240",
+            "0x5000728c",
+            "0x50007274",
+            "0x500059a4",
+            "0x50017af4",
+            "0x50018888",
+            "0x500132b8",
+            "0x5000dfa4",
+            "0x5000df7c",
+            "0x50009fe8",
+            "0x50009ff0",
+            "0x50009ff8",
+            "0x5000a000",
+            "0x5000a008",
+            "0x5002804c",
+            "0x5000c798",
+            "0x5000c7cc",
+            "0x500183f8",
+            "0x50028194",
+            "0x50010f6c",
+            "0x50012c70",
+            "0x5001ee7c",
+            "0x50010f60",
+            "0x50028180",
+            "0x500281e4",
+            "0x5001d1d0",
+            "0x5001d8b0",
+            "0x5001d8c0",
+            "0x5001d658",
+            "0x5001daf8",
+            "0x5001d934",
+            "0x5001d924",
+            "0x5001d92c",
+            "0x5001d63c",
+            "0x5001db80",
+            "0x5001dc5c",
+            "0x5001db00",
+            "0x5001db2c",
+            "0x5001dbe4",
+            "0x5001ddf0",
+            "0x5001dc90",
+            "0x5001dd40",
+            "0x5001dc20",
+            "0x5001cfb4",
+            "0x5000a010",
+            "0x5001d908",
+            "0x5001cf20",
+            "0x5001d914",
+            "0x5001d694",
+            "0x5001d5e0",
+            "0x5001d5f8",
+            "0x50025074",
+            "0x50014724",
+            "0x50014730",
+            "0x500147f4",
+            "0x50014894",
+            "0x500147a0",
+            "0x5001474c",
+            "0x5001472c",
+            "0x500146e4",
+            "0x50028224",
+            "0x500281f4",
+            "0x50012530",
+            "0x50014848",
+            "0x50028234",
+            "0x50028204",
+            "0x50028214",
+            "0x500281d4",
+            "0x50015618",
+            "0x50015650",
+            "0x5001f928",
+            "0x5001ee74",
+            "0x5001f578",
+            "0x5001f4dc",
+            "0x5001f4ec",
+            "0x5001f540",
+            "0x5000a018",
+            "0x5001f93c",
+            "0x5001f614",
+            "0x5001f8f8",
+            "0x5001f5b0",
+            "0x500098f0",
+            "0x500281c4",
+            "0x5001dafc",
+            "0x5000eb84",
+            "0x5000ebcc",
+            "0x50006740",
+            "0x50006568",
+            "0x50006620",
+            "0x50006668",
+            "0x50006644",
+            "0x5000668c",
+            "0x50006528",
+            "0x50006590",
+            "0x50007330",
+            "0x50007348",
+            "0x50007360",
+            "0x500072f8",
+            "0x50007378",
+            "0x50007354",
+            "0x5000736c",
+            "0x50007390",
+            "0x500073d4",
+            "0x5000754c",
+            "0x50007508",
+            "0x500074d0",
+            "0x500073b4",
+            "0x50007540",
+            "0x500073f8",
+            "0x50006768",
+            "0x5000daec",
+            "0x500066b0",
+            "0x500066f8",
+            "0x500066d4",
+            "0x5000671c",
+            "0x50006548",
+            "0x500065b4",
+            "0x50007320",
+            "0x500072ec",
+            "0x50007304",
+            "0x5000733c",
+            "0x500072cc",
+            "0x50007430",
+            "0x50007480",
+            "0x5000746c",
+            "0x500073c0",
+            "0x500074a8",
+            "0x5000741c",
+            "0x50007494",
+            "0x500073a8",
+            "0x500073e4",
+            "0x50007458",
+            "0x50007444",
+            "0x500072dc",
+            "0x500065d8",
+            "0x500065fc",
+            "0x500072a4",
+            "0x50004854",
+            "0x50008224",
+            "0x5000412c",
+            "0x50005110",
+            "0x50005830",
+            "0x50004fc4",
+            "0x50005074",
+            "0x50004dd4",
+            "0x50004d38",
+            "0x50004d84",
+            "0x500042b0",
+            "0x500050e0",
+            "0x500050f8",
+            "0x50004e90",
+            "0x50004eb8",
+            "0x500057c0",
+            "0x50006be0",
+            "0x50004850",
+            "0x500050d0",
+            "0x5000512c",
+            "0x5000511c",
+            "0x500048e8",
+            "0x500048ac",
+            "0x50004924",
+            "0x50004874",
+            "0x500049d0",
+            "0x50004994",
+            "0x50004a0c",
+            "0x5000495c",
+            "0x50004ab8",
+            "0x50004a7c",
+            "0x50004af4",
+            "0x50004a44",
+            "0x50004ba0",
+            "0x50004b64",
+            "0x50004bdc",
+            "0x50004b2c",
+            "0x50004edc",
+            "0x50004e64",
+            "0x50004e28",
+            "0x50004e40",
+            "0x500048fc",
+            "0x500048c0",
+            "0x50004938",
+            "0x50004884",
+            "0x500049e4",
+            "0x500049a8",
+            "0x50004a20",
+            "0x5000496c",
+            "0x50004acc",
+            "0x50004a90",
+            "0x50004b08",
+            "0x50004a54",
+            "0x50004bb4",
+            "0x50004b78",
+            "0x50004bf0",
+            "0x50004b3c",
+            "0x50027204",
+            "0x50004c7c",
+            "0x50004c34",
+            "0x500046e4",
+            "0x50005190",
+            "0x50005088",
+            "0x50004df8",
+            "0x50004f60",
+            "0x50004f40",
+            "0x50004f78",
+            "0x500041d8",
+            "0x5000484c",
+            "0x500057ec",
+            "0x50004f90",
+            "0x50004db0",
+            "0x50004d28",
+            "0x50004d58",
+            "0x500050c4",
+            "0x50004e7c",
+            "0x50004ea4",
+            "0x50004e58",
+            "0x50004e1c",
+            "0x500048d8",
+            "0x5000489c",
+            "0x50004914",
+            "0x50004868",
+            "0x500049c0",
+            "0x50004984",
+            "0x500049fc",
+            "0x50004950",
+            "0x50004aa8",
+            "0x50004a6c",
+            "0x50004ae4",
+            "0x50004a38",
+            "0x50004b90",
+            "0x50004b54",
+            "0x50004bcc",
+            "0x50004b20",
+            "0x50004c58",
+            "0x50004c08",
+            "0x50004f54",
+            "0x50004f1c",
+            "0x50004ed0",
+            "0x50006894",
+            "0x50004cf8",
+            "0x50004cbc",
+            "0x500050a0",
+            "0x500046c0",
+            "0x50004680",
+            "0x50005050",
+            "0x5000416c",
+            "0x50004f04",
+            "0x50004eec",
+            "0x50008d24",
+            "0x50004d08",
+            "0x50004ccc",
+            "0x500050ac",
+            "0x500046d4",
+            "0x5000513c",
+            "0x50005018",
+            "0x50004114",
+            "0x8000001c",
+            "0x500040dc",
+            "0x500041e8"
+          ]
+        },
+        "ESound.ldd": {
+          "rom_path": "System/Libs/ESound.ldd",
+          "payload_address": "0x5028ffd0",
+          "payload_rom_offset": "0x2900d0",
+          "payload_size": 15060,
+          "payload_sha256": "d4471c6cf26daf3b9d2dd361f48b2d40a42ccd16bcc955ce9b103a177423193e",
+          "entry_point": "0x50290034",
+          "code_address": "0x50290034",
+          "code_rom_offset": "0x290134",
+          "code_size": 14960,
+          "text_size": 10720,
+          "export_table_address": "0x50293aa0",
+          "export_count": 1,
+          "export_addresses_in_ordinal_order": [
+            "0x50290420"
+          ]
+        },
+        "Esdrv.pdd": {
+          "rom_path": "System/Libs/Esdrv.pdd",
+          "payload_address": "0x50293ac0",
+          "payload_rom_offset": "0x293bc0",
+          "payload_size": 23276,
+          "payload_sha256": "d54fe76092789e267b911052ed3763571d222f53fb9f4499309b04db83c5a15c",
+          "entry_point": "0x50293b24",
+          "code_address": "0x50293b24",
+          "code_rom_offset": "0x293c24",
+          "code_size": 23176,
+          "text_size": 5592,
+          "export_table_address": "0x502995a8",
+          "export_count": 1,
+          "export_addresses_in_ordinal_order": [
+            "0x50294ce4"
+          ]
+        },
+        "Medata.pdd": {
+          "rom_path": "System/Libs/Medata.pdd",
+          "payload_address": "0x50086280",
+          "payload_rom_offset": "0x86380",
+          "payload_size": 11132,
+          "payload_sha256": "f09fe1b47b7711e275442b260d1e191bb6995d4ff59a5664bd0a381292be0686",
+          "entry_point": "0x500862e4",
+          "code_address": "0x500862e4",
+          "code_rom_offset": "0x863e4",
+          "code_size": 11032,
+          "text_size": 10516,
+          "export_table_address": "0x50088df8",
+          "export_count": 1,
+          "export_addresses_in_ordinal_order": [
+            "0x50088778"
+          ]
+        }
+      },
+      "standalone_bytes_match": {
+        "EKern.exe": false,
+        "ESound.ldd": false,
+        "Esdrv.pdd": false
+      },
+      "candidate_ordinal_addresses": {
+        "43": "0x5000759c",
+        "168": "0x50005eec",
+        "330": "0x50005f00",
+        "486": "0x50007558",
+        "487": "0x500075dc",
+        "488": "0x50007588",
+        "489": "0x500075b4",
+        "492": "0x50007600",
+        "493": "0x500075e8",
+        "494": "0x500075f4",
+        "550": "0x50014724",
+        "551": "0x50014730",
+        "552": "0x500147f4",
+        "553": "0x50014894",
+        "554": "0x500147a0",
+        "555": "0x5001474c",
+        "556": "0x5001472c",
+        "557": "0x500146e4",
+        "561": "0x50014848",
+        "585": "0x50006568",
+        "586": "0x50006620",
+        "587": "0x50006668",
+        "588": "0x50006644",
+        "589": "0x5000668c",
+        "590": "0x50006528",
+        "591": "0x50006590",
+        "607": "0x50006768",
+        "609": "0x500066b0",
+        "610": "0x500066f8",
+        "611": "0x500066d4",
+        "612": "0x5000671c",
+        "613": "0x50006548",
+        "614": "0x500065b4"
+      },
+      "candidate_callers": [
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50293edc",
+            "rom_offset": "0x293fdc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "11 04 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50293f04",
+            "rom_offset": "0x294004",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0d 04 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x50293f08",
+            "rom_offset": "0x294008",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0f 04 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f4c",
+            "rom_offset": "0x29504c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f54",
+            "rom_offset": "0x295054",
+            "kind": "import slot pointer",
+            "bytes_le": "1c 52 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029521c",
+            "rom_offset": "0x29531c",
+            "kind": "resolved function pointer",
+            "bytes_le": "ec 5e 00 50"
+          },
+          "target": "0x50005eec"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x50293f3c",
+            "rom_offset": "0x29403c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0e 04 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f7c",
+            "rom_offset": "0x29507c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f84",
+            "rom_offset": "0x295084",
+            "kind": "import slot pointer",
+            "bytes_le": "c0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951c0",
+            "rom_offset": "0x2952c0",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 5f 00 50"
+          },
+          "target": "0x50005f00"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x50293f90",
+            "rom_offset": "0x294090",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ed 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f4c",
+            "rom_offset": "0x29504c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f54",
+            "rom_offset": "0x295054",
+            "kind": "import slot pointer",
+            "bytes_le": "1c 52 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029521c",
+            "rom_offset": "0x29531c",
+            "kind": "resolved function pointer",
+            "bytes_le": "ec 5e 00 50"
+          },
+          "target": "0x50005eec"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x50293fb8",
+            "rom_offset": "0x2940b8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ef 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f7c",
+            "rom_offset": "0x29507c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f84",
+            "rom_offset": "0x295084",
+            "kind": "import slot pointer",
+            "bytes_le": "c0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951c0",
+            "rom_offset": "0x2952c0",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 5f 00 50"
+          },
+          "target": "0x50005f00"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x50293fe8",
+            "rom_offset": "0x2940e8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "d7 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f4c",
+            "rom_offset": "0x29504c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f54",
+            "rom_offset": "0x295054",
+            "kind": "import slot pointer",
+            "bytes_le": "1c 52 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029521c",
+            "rom_offset": "0x29531c",
+            "kind": "resolved function pointer",
+            "bytes_le": "ec 5e 00 50"
+          },
+          "target": "0x50005eec"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x50293ffc",
+            "rom_offset": "0x2940fc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "de 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f7c",
+            "rom_offset": "0x29507c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f84",
+            "rom_offset": "0x295084",
+            "kind": "import slot pointer",
+            "bytes_le": "c0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951c0",
+            "rom_offset": "0x2952c0",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 5f 00 50"
+          },
+          "target": "0x50005f00"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x50294024",
+            "rom_offset": "0x294124",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "c8 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f4c",
+            "rom_offset": "0x29504c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f54",
+            "rom_offset": "0x295054",
+            "kind": "import slot pointer",
+            "bytes_le": "1c 52 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029521c",
+            "rom_offset": "0x29531c",
+            "kind": "resolved function pointer",
+            "bytes_le": "ec 5e 00 50"
+          },
+          "target": "0x50005eec"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x5029403c",
+            "rom_offset": "0x29413c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ce 03 00 ea"
+          },
+          "stub": {
+            "address": "0x50294f7c",
+            "rom_offset": "0x29507c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f84",
+            "rom_offset": "0x295084",
+            "kind": "import slot pointer",
+            "bytes_le": "c0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951c0",
+            "rom_offset": "0x2952c0",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 5f 00 50"
+          },
+          "target": "0x50005f00"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x50294064",
+            "rom_offset": "0x294164",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "c4 03 00 ea"
+          },
+          "stub": {
+            "address": "0x50294f7c",
+            "rom_offset": "0x29507c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f84",
+            "rom_offset": "0x295084",
+            "kind": "import slot pointer",
+            "bytes_le": "c0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951c0",
+            "rom_offset": "0x2952c0",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 5f 00 50"
+          },
+          "target": "0x50005f00"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x50294074",
+            "rom_offset": "0x294174",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "c0 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f7c",
+            "rom_offset": "0x29507c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f84",
+            "rom_offset": "0x295084",
+            "kind": "import slot pointer",
+            "bytes_le": "c0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951c0",
+            "rom_offset": "0x2952c0",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 5f 00 50"
+          },
+          "target": "0x50005f00"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x502940fc",
+            "rom_offset": "0x2941fc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "89 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x5029412c",
+            "rom_offset": "0x29422c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "83 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50294148",
+            "rom_offset": "0x294248",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "a3 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294fdc",
+            "rom_offset": "0x2950dc",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294fe4",
+            "rom_offset": "0x2950e4",
+            "kind": "import slot pointer",
+            "bytes_le": "f0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951f0",
+            "rom_offset": "0x2952f0",
+            "kind": "resolved function pointer",
+            "bytes_le": "f4 75 00 50"
+          },
+          "target": "0x500075f4"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50294164",
+            "rom_offset": "0x294264",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "9c 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294fdc",
+            "rom_offset": "0x2950dc",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294fe4",
+            "rom_offset": "0x2950e4",
+            "kind": "import slot pointer",
+            "bytes_le": "f0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951f0",
+            "rom_offset": "0x2952f0",
+            "kind": "resolved function pointer",
+            "bytes_le": "f4 75 00 50"
+          },
+          "target": "0x500075f4"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            493
+          ],
+          "caller": {
+            "address": "0x50294184",
+            "rom_offset": "0x294284",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "9a 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294ff4",
+            "rom_offset": "0x2950f4",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294ffc",
+            "rom_offset": "0x2950fc",
+            "kind": "import slot pointer",
+            "bytes_le": "ec 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951ec",
+            "rom_offset": "0x2952ec",
+            "kind": "resolved function pointer",
+            "bytes_le": "e8 75 00 50"
+          },
+          "target": "0x500075e8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50294214",
+            "rom_offset": "0x294314",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "70 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294fdc",
+            "rom_offset": "0x2950dc",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294fe4",
+            "rom_offset": "0x2950e4",
+            "kind": "import slot pointer",
+            "bytes_le": "f0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951f0",
+            "rom_offset": "0x2952f0",
+            "kind": "resolved function pointer",
+            "bytes_le": "f4 75 00 50"
+          },
+          "target": "0x500075f4"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x50294224",
+            "rom_offset": "0x294324",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "75 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50295000",
+            "rom_offset": "0x295100",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295008",
+            "rom_offset": "0x295108",
+            "kind": "import slot pointer",
+            "bytes_le": "d8 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951d8",
+            "rom_offset": "0x2952d8",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 75 00 50"
+          },
+          "target": "0x500075dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50294258",
+            "rom_offset": "0x294358",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "32 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50294288",
+            "rom_offset": "0x294388",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "2c 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x502942bc",
+            "rom_offset": "0x2943bc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "46 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294fdc",
+            "rom_offset": "0x2950dc",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294fe4",
+            "rom_offset": "0x2950e4",
+            "kind": "import slot pointer",
+            "bytes_le": "f0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951f0",
+            "rom_offset": "0x2952f0",
+            "kind": "resolved function pointer",
+            "bytes_le": "f4 75 00 50"
+          },
+          "target": "0x500075f4"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x50294398",
+            "rom_offset": "0x294498",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "18 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50295000",
+            "rom_offset": "0x295100",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295008",
+            "rom_offset": "0x295108",
+            "kind": "import slot pointer",
+            "bytes_le": "d8 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951d8",
+            "rom_offset": "0x2952d8",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 75 00 50"
+          },
+          "target": "0x500075dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x502943a0",
+            "rom_offset": "0x2944a0",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0d 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50294fdc",
+            "rom_offset": "0x2950dc",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294fe4",
+            "rom_offset": "0x2950e4",
+            "kind": "import slot pointer",
+            "bytes_le": "f0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951f0",
+            "rom_offset": "0x2952f0",
+            "kind": "resolved function pointer",
+            "bytes_le": "f4 75 00 50"
+          },
+          "target": "0x500075f4"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x502943bc",
+            "rom_offset": "0x2944bc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0f 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50295000",
+            "rom_offset": "0x295100",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295008",
+            "rom_offset": "0x295108",
+            "kind": "import slot pointer",
+            "bytes_le": "d8 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951d8",
+            "rom_offset": "0x2952d8",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 75 00 50"
+          },
+          "target": "0x500075dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x502943f4",
+            "rom_offset": "0x2944f4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "cb 02 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50294424",
+            "rom_offset": "0x294524",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "c5 02 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            492
+          ],
+          "caller": {
+            "address": "0x502944b8",
+            "rom_offset": "0x2945b8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "d6 02 00 eb"
+          },
+          "stub": {
+            "address": "0x50295018",
+            "rom_offset": "0x295118",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295020",
+            "rom_offset": "0x295120",
+            "kind": "import slot pointer",
+            "bytes_le": "e8 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951e8",
+            "rom_offset": "0x2952e8",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 76 00 50"
+          },
+          "target": "0x50007600"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            492
+          ],
+          "caller": {
+            "address": "0x502948dc",
+            "rom_offset": "0x2949dc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "cd 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50295018",
+            "rom_offset": "0x295118",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295020",
+            "rom_offset": "0x295120",
+            "kind": "import slot pointer",
+            "bytes_le": "e8 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951e8",
+            "rom_offset": "0x2952e8",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 76 00 50"
+          },
+          "target": "0x50007600"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            486
+          ],
+          "caller": {
+            "address": "0x502948f4",
+            "rom_offset": "0x2949f4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "d9 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50295060",
+            "rom_offset": "0x295160",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295068",
+            "rom_offset": "0x295168",
+            "kind": "import slot pointer",
+            "bytes_le": "d4 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951d4",
+            "rom_offset": "0x2952d4",
+            "kind": "resolved function pointer",
+            "bytes_le": "58 75 00 50"
+          },
+          "target": "0x50007558"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x502948fc",
+            "rom_offset": "0x2949fc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "89 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x5029490c",
+            "rom_offset": "0x294a0c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "8b 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            492
+          ],
+          "caller": {
+            "address": "0x50294ae8",
+            "rom_offset": "0x294be8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "4a 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50295018",
+            "rom_offset": "0x295118",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295020",
+            "rom_offset": "0x295120",
+            "kind": "import slot pointer",
+            "bytes_le": "e8 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951e8",
+            "rom_offset": "0x2952e8",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 76 00 50"
+          },
+          "target": "0x50007600"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            486
+          ],
+          "caller": {
+            "address": "0x50294b00",
+            "rom_offset": "0x294c00",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "56 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50295060",
+            "rom_offset": "0x295160",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295068",
+            "rom_offset": "0x295168",
+            "kind": "import slot pointer",
+            "bytes_le": "d4 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951d4",
+            "rom_offset": "0x2952d4",
+            "kind": "resolved function pointer",
+            "bytes_le": "58 75 00 50"
+          },
+          "target": "0x50007558"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50294b08",
+            "rom_offset": "0x294c08",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "06 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50294b18",
+            "rom_offset": "0x294c18",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "08 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50294b44",
+            "rom_offset": "0x294c44",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "24 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50294fdc",
+            "rom_offset": "0x2950dc",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294fe4",
+            "rom_offset": "0x2950e4",
+            "kind": "import slot pointer",
+            "bytes_le": "f0 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951f0",
+            "rom_offset": "0x2952f0",
+            "kind": "resolved function pointer",
+            "bytes_le": "f4 75 00 50"
+          },
+          "target": "0x500075f4"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x50294b54",
+            "rom_offset": "0x294c54",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "29 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50295000",
+            "rom_offset": "0x295100",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50295008",
+            "rom_offset": "0x295108",
+            "kind": "import slot pointer",
+            "bytes_le": "d8 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951d8",
+            "rom_offset": "0x2952d8",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 75 00 50"
+          },
+          "target": "0x500075dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50294ba8",
+            "rom_offset": "0x294ca8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "de 00 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50294bc4",
+            "rom_offset": "0x294cc4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "dd 00 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50294c70",
+            "rom_offset": "0x294d70",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ac 00 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f28",
+            "rom_offset": "0x295028",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f30",
+            "rom_offset": "0x295030",
+            "kind": "import slot pointer",
+            "bytes_le": "dc 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          },
+          "target": "0x50007588"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50294c8c",
+            "rom_offset": "0x294d8c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ab 00 00 eb"
+          },
+          "stub": {
+            "address": "0x50294f40",
+            "rom_offset": "0x295040",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50294f48",
+            "rom_offset": "0x295048",
+            "kind": "import slot pointer",
+            "bytes_le": "98 51 29 50"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          },
+          "target": "0x5000759c"
+        }
+      ],
+      "verified_ssp_write_in_rom": {
+        "ordinal": 487,
+        "entry": {
+          "address": "0x500075dc",
+          "rom_offset": "0x76dc",
+          "kind": "ldr r1, [pc]; b helper",
+          "bytes_le": "00 10 9f e5 56 86 00 ea"
+        },
+        "literal": {
+          "address": "0x500075e4",
+          "rom_offset": "0x76e4",
+          "kind": "MMIO address data",
+          "bytes_le": "6c 70 00 58"
+        },
+        "helper": {
+          "address": "0x50028f40",
+          "rom_offset": "0x29040",
+          "kind": "str r0, [r1]; mov pc, lr",
+          "bytes_le": "00 00 81 e5 0e f0 a0 e1"
+        },
+        "store_address": "0x5800706c"
+      }
+    },
+    {
+      "rom_filename": "OS.IMG",
+      "rom_sha256": "ff27cf57144a803701ddb7f63682604ad236f50c39caba7b75153a9dbb26cf18",
+      "build": 450,
+      "rom_base": "0x50000000",
+      "image_prefix_size": "0x100",
+      "modules": {
+        "EKern.exe": {
+          "rom_path": "System/Libs/EKern.exe",
+          "payload_address": "0x50003f9c",
+          "payload_rom_offset": "0x409c",
+          "payload_size": 164020,
+          "payload_sha256": "ae72478c5bf1e44a6c20c4ded1e0fee9f6104f6a6a9a42b7a9265d54a7b3624d",
+          "entry_point": "0x50004040",
+          "code_address": "0x50004000",
+          "code_rom_offset": "0x4100",
+          "code_size": 160804,
+          "text_size": 152324,
+          "export_table_address": "0x5002a820",
+          "export_count": 769,
+          "export_addresses_in_ordinal_order": [
+            "0x50006d2c",
+            "0x50007758",
+            "0x50007648",
+            "0x50006ac4",
+            "0x50006a08",
+            "0x500076e0",
+            "0x50006d14",
+            "0x50006cfc",
+            "0x500075ac",
+            "0x500071c4",
+            "0x50007594",
+            "0x50007570",
+            "0x5000754c",
+            "0x500075a0",
+            "0x50007588",
+            "0x500071f4",
+            "0x5000703c",
+            "0x50006e74",
+            "0x500073fc",
+            "0x50005230",
+            "0x50005230",
+            "0x50005230",
+            "0x50007030",
+            "0x50006f04",
+            "0x50005230",
+            "0x500076f8",
+            "0x50007564",
+            "0x50007018",
+            "0x50006d78",
+            "0x50006db8",
+            "0x50007558",
+            "0x5000777c",
+            "0x50007740",
+            "0x5000771c",
+            "0x500078b0",
+            "0x50007688",
+            "0x50006a24",
+            "0x50006a3c",
+            "0x50007964",
+            "0x500078d4",
+            "0x5000784c",
+            "0x500078f8",
+            "0x500074dc",
+            "0x50007158",
+            "0x5000757c",
+            "0x50006c8c",
+            "0x50006ec4",
+            "0x50006cd0",
+            "0x50009e50",
+            "0x50007764",
+            "0x5000774c",
+            "0x50007728",
+            "0x50007704",
+            "0x50007898",
+            "0x500075b8",
+            "0x50006d84",
+            "0x50006dc4",
+            "0x50006dac",
+            "0x50006a48",
+            "0x50006a18",
+            "0x50006a14",
+            "0x500067ac",
+            "0x50006dd4",
+            "0x50006c80",
+            "0x50006ce8",
+            "0x50006a30",
+            "0x50007904",
+            "0x50007120",
+            "0x50007058",
+            "0x50007048",
+            "0x5000794c",
+            "0x500078bc",
+            "0x500077c4",
+            "0x5000672c",
+            "0x500078e0",
+            "0x50006a78",
+            "0x50006aa8",
+            "0x50006c74",
+            "0x50006de4",
+            "0x500070b8",
+            "0x50007130",
+            "0x50007110",
+            "0x50007050",
+            "0x500076ec",
+            "0x500070f0",
+            "0x50007100",
+            "0x50018f8c",
+            "0x50018f44",
+            "0x50018f3c",
+            "0x50018f28",
+            "0x500190c0",
+            "0x500190bc",
+            "0x5001f024",
+            "0x5001f02c",
+            "0x5001f034",
+            "0x5001f03c",
+            "0x5001f044",
+            "0x500190c8",
+            "0x5001f04c",
+            "0x50018f08",
+            "0x50018ed4",
+            "0x5001c0c8",
+            "0x5001c0c0",
+            "0x5001c0b8",
+            "0x5001c0a8",
+            "0x5001c080",
+            "0x5001f09c",
+            "0x5001f094",
+            "0x5001f08c",
+            "0x5001f07c",
+            "0x5001f054",
+            "0x50026328",
+            "0x50026be0",
+            "0x50026ba0",
+            "0x500195d0",
+            "0x5001276c",
+            "0x500282d4",
+            "0x5001805c",
+            "0x50026c1c",
+            "0x500254e8",
+            "0x500267f4",
+            "0x50026c88",
+            "0x500254fc",
+            "0x50012180",
+            "0x500121b0",
+            "0x50012138",
+            "0x5001215c",
+            "0x50012108",
+            "0x500123ec",
+            "0x500124f0",
+            "0x500124f8",
+            "0x500124f4",
+            "0x500125d4",
+            "0x500125b0",
+            "0x50009824",
+            "0x50006e60",
+            "0x5001f01c",
+            "0x50006f44",
+            "0x50024930",
+            "0x50020394",
+            "0x50011b80",
+            "0x500268e4",
+            "0x50015958",
+            "0x50026b4c",
+            "0x5001e2a4",
+            "0x50026540",
+            "0x50009e58",
+            "0x50009e60",
+            "0x50009e68",
+            "0x50009e70",
+            "0x5001222c",
+            "0x50005968",
+            "0x50012208",
+            "0x500190d0",
+            "0x500190ec",
+            "0x50018dac",
+            "0x50018784",
+            "0x500158c4",
+            "0x500202c8",
+            "0x5001e9a4",
+            "0x50017c94",
+            "0x50017c84",
+            "0x50010f84",
+            "0x500055a8",
+            "0x50009e78",
+            "0x50009e80",
+            "0x50005fec",
+            "0x50006000",
+            "0x50015820",
+            "0x50005808",
+            "0x500124c4",
+            "0x500056e8",
+            "0x5001236c",
+            "0x500055e8",
+            "0x50012470",
+            "0x500056f4",
+            "0x50009e88",
+            "0x50011998",
+            "0x50015810",
+            "0x50009e90",
+            "0x50009e98",
+            "0x50017c4c",
+            "0x5001970c",
+            "0x5001973c",
+            "0x500197c8",
+            "0x50019774",
+            "0x50025cf8",
+            "0x50012280",
+            "0x50012294",
+            "0x500124fc",
+            "0x50012240",
+            "0x50017cac",
+            "0x500202b8",
+            "0x50009ea0",
+            "0x50009ea8",
+            "0x50009eb0",
+            "0x50012500",
+            "0x50012414",
+            "0x500255b4",
+            "0x5002761c",
+            "0x50024978",
+            "0x50024a58",
+            "0x50024a98",
+            "0x50027544",
+            "0x50027534",
+            "0x50026e84",
+            "0x50026e48",
+            "0x50005908",
+            "0x500095dc",
+            "0x50009eb8",
+            "0x50012418",
+            "0x500056b0",
+            "0x50009ec0",
+            "0x50009ec8",
+            "0x50009ed0",
+            "0x50011ac4",
+            "0x50011ad8",
+            "0x50028314",
+            "0x500124c0",
+            "0x500056e0",
+            "0x500122ec",
+            "0x50005610",
+            "0x50012468",
+            "0x50017c64",
+            "0x500124dc",
+            "0x5001c6d8",
+            "0x5001c6f4",
+            "0x50009ed8",
+            "0x500097d8",
+            "0x50026cec",
+            "0x50026474",
+            "0x5001c130",
+            "0x5001c0d0",
+            "0x5001ef1c",
+            "0x5001ecf8",
+            "0x50025474",
+            "0x50020608",
+            "0x5001eee8",
+            "0x5001eca8",
+            "0x50025410",
+            "0x500205a4",
+            "0x50011620",
+            "0x500123ac",
+            "0x500055c0",
+            "0x500124c8",
+            "0x500124ec",
+            "0x500124e8",
+            "0x500124e4",
+            "0x50020488",
+            "0x5001261c",
+            "0x500248ac",
+            "0x50020338",
+            "0x500057a8",
+            "0x50012408",
+            "0x500117c0",
+            "0x5001e950",
+            "0x50025d10",
+            "0x5001ebf4",
+            "0x5001ea78",
+            "0x500275e0",
+            "0x50027560",
+            "0x500248b8",
+            "0x500275a0",
+            "0x5001eed0",
+            "0x5001ec7c",
+            "0x50015620",
+            "0x500124ac",
+            "0x50005744",
+            "0x50011970",
+            "0x500263ec",
+            "0x500058f8",
+            "0x50017ca4",
+            "0x50009ee0",
+            "0x50009ee8",
+            "0x50009ef0",
+            "0x50009ef8",
+            "0x50009f00",
+            "0x50026364",
+            "0x5001f0c0",
+            "0x50012498",
+            "0x5000571c",
+            "0x50011b0c",
+            "0x50011b20",
+            "0x50028330",
+            "0x500121e4",
+            "0x50009f08",
+            "0x5001f388",
+            "0x50009f10",
+            "0x500056ec",
+            "0x50006f24",
+            "0x50027410",
+            "0x50024814",
+            "0x500202d8",
+            "0x50020214",
+            "0x5001ff40",
+            "0x50024908",
+            "0x5002036c",
+            "0x5001232c",
+            "0x50005660",
+            "0x50006e8c",
+            "0x50006f9c",
+            "0x50025d24",
+            "0x5000559c",
+            "0x50009f18",
+            "0x50005230",
+            "0x50006fcc",
+            "0x50009f20",
+            "0x50006f70",
+            "0x50024cf0",
+            "0x50024af4",
+            "0x50024bf0",
+            "0x50018dc8",
+            "0x500261d4",
+            "0x5000e70c",
+            "0x50009f28",
+            "0x50006edc",
+            "0x50009f30",
+            "0x50012424",
+            "0x50009f38",
+            "0x50009f40",
+            "0x50024790",
+            "0x50020230",
+            "0x5000e06c",
+            "0x50009f48",
+            "0x5002496c",
+            "0x50009f50",
+            "0x500125ec",
+            "0x50012604",
+            "0x50009f58",
+            "0x50006014",
+            "0x50012430",
+            "0x50012438",
+            "0x50005928",
+            "0x5000ef50",
+            "0x50009f60",
+            "0x500209c8",
+            "0x50020838",
+            "0x5000e674",
+            "0x5001e394",
+            "0x5001e3b0",
+            "0x50007348",
+            "0x5001e7b4",
+            "0x50012194",
+            "0x500121c4",
+            "0x5001214c",
+            "0x50012170",
+            "0x50012040",
+            "0x500125c4",
+            "0x500125a0",
+            "0x50011b34",
+            "0x50011b44",
+            "0x5002493c",
+            "0x5001221c",
+            "0x500121f8",
+            "0x50009f68",
+            "0x50006ad0",
+            "0x500055b4",
+            "0x500057d4",
+            "0x50025d00",
+            "0x50011aa4",
+            "0x50011ab4",
+            "0x500248c4",
+            "0x500204e0",
+            "0x50011aec",
+            "0x50011afc",
+            "0x500121d4",
+            "0x50006c18",
+            "0x5002481c",
+            "0x500202e0",
+            "0x50024914",
+            "0x50020378",
+            "0x5001e2c0",
+            "0x50011b54",
+            "0x50011b60",
+            "0x50011b70",
+            "0x500183a0",
+            "0x50017bc8",
+            "0x500248ec",
+            "0x50020350",
+            "0x50025510",
+            "0x50006b98",
+            "0x50011be8",
+            "0x50009f70",
+            "0x50009f78",
+            "0x50009f80",
+            "0x50011940",
+            "0x500061d0",
+            "0x50015954",
+            "0x50005584",
+            "0x50011808",
+            "0x500242f0",
+            "0x50017b9c",
+            "0x50017b58",
+            "0x500248e0",
+            "0x50020344",
+            "0x50005948",
+            "0x5001804c",
+            "0x50024774",
+            "0x50024338",
+            "0x50017b48",
+            "0x500125e8",
+            "0x5000576c",
+            "0x50026d78",
+            "0x50025574",
+            "0x500123f0",
+            "0x500123fc",
+            "0x500158b4",
+            "0x50006a60",
+            "0x500069fc",
+            "0x5000555c",
+            "0x50009f88",
+            "0x5002625c",
+            "0x50026278",
+            "0x500262bc",
+            "0x500127a4",
+            "0x50009f90",
+            "0x50018e5c",
+            "0x50025114",
+            "0x50024e18",
+            "0x50024f90",
+            "0x500122ac",
+            "0x50005638",
+            "0x50012460",
+            "0x50012484",
+            "0x50005688",
+            "0x50009f98",
+            "0x50009fa0",
+            "0x50009fa8",
+            "0x500157f8",
+            "0x50009fb0",
+            "0x50009fb8",
+            "0x500267e8",
+            "0x50006c9c",
+            "0x50009fc0",
+            "0x50009fc8",
+            "0x50015928",
+            "0x50028264",
+            "0x50026ba4",
+            "0x500134dc",
+            "0x50009fd0",
+            "0x500134e0",
+            "0x50013510",
+            "0x50013514",
+            "0x50005988",
+            "0x5002834c",
+            "0x500059f8",
+            "0x500059b8",
+            "0x50005990",
+            "0x500059d8",
+            "0x500056c0",
+            "0x5002434c",
+            "0x50009fd8",
+            "0x50009fe0",
+            "0x50013e90",
+            "0x50013fb0",
+            "0x50013f80",
+            "0x50013f98",
+            "0x50013e44",
+            "0x50013e24",
+            "0x5002707c",
+            "0x500188b4",
+            "0x50005a38",
+            "0x50005a18",
+            "0x5001c930",
+            "0x5001179c",
+            "0x5001eb28",
+            "0x5001f2ac",
+            "0x5001f1a8",
+            "0x500208f4",
+            "0x5001dac0",
+            "0x50006cc0",
+            "0x50006cdc",
+            "0x50007770",
+            "0x50007734",
+            "0x50007710",
+            "0x500078a4",
+            "0x50007608",
+            "0x50006a6c",
+            "0x500067e4",
+            "0x50007958",
+            "0x500078c8",
+            "0x50007814",
+            "0x500078ec",
+            "0x5000671c",
+            "0x50006e28",
+            "0x50007498",
+            "0x5000751c",
+            "0x500074c8",
+            "0x500074f4",
+            "0x50007144",
+            "0x50007194",
+            "0x50007540",
+            "0x50007528",
+            "0x50007534",
+            "0x500071bc",
+            "0x500071a4",
+            "0x5000716c",
+            "0x50007180",
+            "0x500071cc",
+            "0x500071b4",
+            "0x50005a58",
+            "0x50017d20",
+            "0x50018ab4",
+            "0x500134e4",
+            "0x5000dfb8",
+            "0x5000df90",
+            "0x50009fe8",
+            "0x50009ff0",
+            "0x50009ff8",
+            "0x5000a000",
+            "0x5000a008",
+            "0x5002828c",
+            "0x5000c798",
+            "0x5000c7cc",
+            "0x50018624",
+            "0x500283d4",
+            "0x50010f98",
+            "0x50012e9c",
+            "0x5001f0ac",
+            "0x50010f8c",
+            "0x500283c0",
+            "0x50028424",
+            "0x5001d3fc",
+            "0x5001dadc",
+            "0x5001daec",
+            "0x5001d884",
+            "0x5001dd24",
+            "0x5001db60",
+            "0x5001db50",
+            "0x5001db58",
+            "0x5001d868",
+            "0x5001ddb0",
+            "0x5001de8c",
+            "0x5001dd30",
+            "0x5001dd5c",
+            "0x5001de14",
+            "0x5001e020",
+            "0x5001dec0",
+            "0x5001df70",
+            "0x5001de50",
+            "0x5001d1e0",
+            "0x5000a010",
+            "0x5001db34",
+            "0x5001d14c",
+            "0x5001db40",
+            "0x5001d8c0",
+            "0x5001d80c",
+            "0x5001d824",
+            "0x500252c4",
+            "0x50014950",
+            "0x5001495c",
+            "0x50014a20",
+            "0x50014ac0",
+            "0x500149cc",
+            "0x50014978",
+            "0x50014958",
+            "0x50014910",
+            "0x50028464",
+            "0x50028434",
+            "0x5001275c",
+            "0x50014a74",
+            "0x50028474",
+            "0x50028444",
+            "0x50028454",
+            "0x50028414",
+            "0x50015844",
+            "0x5001587c",
+            "0x5001fb78",
+            "0x5001f0a4",
+            "0x5001f7c8",
+            "0x5001f72c",
+            "0x5001f73c",
+            "0x5001f790",
+            "0x5000a018",
+            "0x5001fb8c",
+            "0x5001f864",
+            "0x5001fb48",
+            "0x5001f800",
+            "0x500098c0",
+            "0x50028404",
+            "0x5001dd28",
+            "0x5000ebb0",
+            "0x5000ebf8",
+            "0x50006684",
+            "0x500064ac",
+            "0x50006564",
+            "0x500065ac",
+            "0x50006588",
+            "0x500065d0",
+            "0x5000646c",
+            "0x500064d4",
+            "0x50007270",
+            "0x50007288",
+            "0x500072a0",
+            "0x50007238",
+            "0x500072b8",
+            "0x50007294",
+            "0x500072ac",
+            "0x500072d0",
+            "0x50007314",
+            "0x5000748c",
+            "0x50007448",
+            "0x50007410",
+            "0x500072f4",
+            "0x50007480",
+            "0x50007338",
+            "0x500066ac",
+            "0x5000db00",
+            "0x500065f4",
+            "0x5000663c",
+            "0x50006618",
+            "0x50006660",
+            "0x5000648c",
+            "0x500064f8",
+            "0x50007260",
+            "0x5000722c",
+            "0x50007244",
+            "0x5000727c",
+            "0x5000720c",
+            "0x50007370",
+            "0x500073c0",
+            "0x500073ac",
+            "0x50007300",
+            "0x500073e8",
+            "0x5000735c",
+            "0x500073d4",
+            "0x500072e8",
+            "0x50007324",
+            "0x50007398",
+            "0x50007384",
+            "0x5000721c",
+            "0x5000651c",
+            "0x50006540",
+            "0x500071e4",
+            "0x500048b0",
+            "0x50008164",
+            "0x5000412c",
+            "0x5000516c",
+            "0x5000588c",
+            "0x50005020",
+            "0x500050d0",
+            "0x50004e30",
+            "0x50004d94",
+            "0x50004de0",
+            "0x500042b0",
+            "0x5000513c",
+            "0x50005154",
+            "0x50004eec",
+            "0x50004f14",
+            "0x5000581c",
+            "0x50006b20",
+            "0x500048ac",
+            "0x5000512c",
+            "0x50005188",
+            "0x50005178",
+            "0x50004944",
+            "0x50004908",
+            "0x50004980",
+            "0x500048d0",
+            "0x50004a2c",
+            "0x500049f0",
+            "0x50004a68",
+            "0x500049b8",
+            "0x50004b14",
+            "0x50004ad8",
+            "0x50004b50",
+            "0x50004aa0",
+            "0x50004bfc",
+            "0x50004bc0",
+            "0x50004c38",
+            "0x50004b88",
+            "0x50004f38",
+            "0x50004ec0",
+            "0x50004e84",
+            "0x50004e9c",
+            "0x50004958",
+            "0x5000491c",
+            "0x50004994",
+            "0x500048e0",
+            "0x50004a40",
+            "0x50004a04",
+            "0x50004a7c",
+            "0x500049c8",
+            "0x50004b28",
+            "0x50004aec",
+            "0x50004b64",
+            "0x50004ab0",
+            "0x50004c10",
+            "0x50004bd4",
+            "0x50004c4c",
+            "0x50004b98",
+            "0x50027454",
+            "0x50004cd8",
+            "0x50004c90",
+            "0x50004740",
+            "0x500051ec",
+            "0x500050e4",
+            "0x50004e54",
+            "0x50004fbc",
+            "0x50004f9c",
+            "0x50004fd4",
+            "0x500041d8",
+            "0x500048a8",
+            "0x50005848",
+            "0x50004fec",
+            "0x50004e0c",
+            "0x50004d84",
+            "0x50004db4",
+            "0x50005120",
+            "0x50004ed8",
+            "0x50004f00",
+            "0x50004eb4",
+            "0x50004e78",
+            "0x50004934",
+            "0x500048f8",
+            "0x50004970",
+            "0x500048c4",
+            "0x50004a1c",
+            "0x500049e0",
+            "0x50004a58",
+            "0x500049ac",
+            "0x50004b04",
+            "0x50004ac8",
+            "0x50004b40",
+            "0x50004a94",
+            "0x50004bec",
+            "0x50004bb0",
+            "0x50004c28",
+            "0x50004b7c",
+            "0x50004cb4",
+            "0x50004c64",
+            "0x50004fb0",
+            "0x50004f78",
+            "0x50004f2c",
+            "0x500067d8",
+            "0x50004d54",
+            "0x50004d18",
+            "0x500050fc",
+            "0x5000471c",
+            "0x500046dc",
+            "0x500050ac",
+            "0x5000416c",
+            "0x50004f60",
+            "0x50004f48",
+            "0x50008c64",
+            "0x50004d64",
+            "0x50004d28",
+            "0x50005108",
+            "0x50004730",
+            "0x50005198",
+            "0x50005074",
+            "0x50004114",
+            "0x8000001c",
+            "0x500040dc",
+            "0x500041e8",
+            "0x50004414",
+            "0x5001dd2c",
+            "0x50012508",
+            "0x5001251c",
+            "0x50012520",
+            "0x5001250c",
+            "0x50012560",
+            "0x50012514",
+            "0x50012510",
+            "0x50012518",
+            "0x5001f3a8",
+            "0x500058e4",
+            "0x500058a0",
+            "0x500118c8"
+          ]
+        },
+        "ESound.ldd": {
+          "rom_path": "System/Libs/ESound.ldd",
+          "payload_address": "0x50293720",
+          "payload_rom_offset": "0x293820",
+          "payload_size": 15060,
+          "payload_sha256": "7325a922efbf9f210080b5e048b3edc38e8398045bc44b2b1b51626f04047838",
+          "entry_point": "0x50293784",
+          "code_address": "0x50293784",
+          "code_rom_offset": "0x293884",
+          "code_size": 14960,
+          "text_size": 10720,
+          "export_table_address": "0x502971f0",
+          "export_count": 1,
+          "export_addresses_in_ordinal_order": [
+            "0x50293b70"
+          ]
+        },
+        "Esdrv.pdd": {
+          "rom_path": "System/Libs/Esdrv.pdd",
+          "payload_address": "0x50297210",
+          "payload_rom_offset": "0x297310",
+          "payload_size": 23272,
+          "payload_sha256": "54f442963f4c4b5838422159958cc4865a4ff30da49cd667598aaceeaf1e2742",
+          "entry_point": "0x50297274",
+          "code_address": "0x50297274",
+          "code_rom_offset": "0x297374",
+          "code_size": 23172,
+          "text_size": 5588,
+          "export_table_address": "0x5029ccf4",
+          "export_count": 1,
+          "export_addresses_in_ordinal_order": [
+            "0x50298430"
+          ]
+        },
+        "Medata.pdd": {
+          "rom_path": "System/Libs/Medata.pdd",
+          "payload_address": "0x50086620",
+          "payload_rom_offset": "0x86720",
+          "payload_size": 11144,
+          "payload_sha256": "bec117b84e97b7bd009ccdcc88dc4975ee556a2bd142509cca5e6e7c65246353",
+          "entry_point": "0x50086684",
+          "code_address": "0x50086684",
+          "code_rom_offset": "0x86784",
+          "code_size": 11044,
+          "text_size": 10520,
+          "export_table_address": "0x500891a4",
+          "export_count": 1,
+          "export_addresses_in_ordinal_order": [
+            "0x50088b10"
+          ]
+        }
+      },
+      "standalone_bytes_match": {
+        "EKern.exe": true,
+        "ESound.ldd": true,
+        "Esdrv.pdd": true
+      },
+      "candidate_ordinal_addresses": {
+        "43": "0x500074dc",
+        "168": "0x50006000",
+        "330": "0x50006014",
+        "486": "0x50007498",
+        "487": "0x5000751c",
+        "488": "0x500074c8",
+        "489": "0x500074f4",
+        "492": "0x50007540",
+        "493": "0x50007528",
+        "494": "0x50007534",
+        "550": "0x50014950",
+        "551": "0x5001495c",
+        "552": "0x50014a20",
+        "553": "0x50014ac0",
+        "554": "0x500149cc",
+        "555": "0x50014978",
+        "556": "0x50014958",
+        "557": "0x50014910",
+        "561": "0x50014a74",
+        "585": "0x500064ac",
+        "586": "0x50006564",
+        "587": "0x500065ac",
+        "588": "0x50006588",
+        "589": "0x500065d0",
+        "590": "0x5000646c",
+        "591": "0x500064d4",
+        "607": "0x500066ac",
+        "609": "0x500065f4",
+        "610": "0x5000663c",
+        "611": "0x50006618",
+        "612": "0x50006660",
+        "613": "0x5000648c",
+        "614": "0x500064f8"
+      },
+      "candidate_callers": [
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x5029762c",
+            "rom_offset": "0x29772c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "10 04 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50297654",
+            "rom_offset": "0x297754",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0c 04 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x50297658",
+            "rom_offset": "0x297758",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0e 04 00 eb"
+          },
+          "stub": {
+            "address": "0x50298698",
+            "rom_offset": "0x298798",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986a0",
+            "rom_offset": "0x2987a0",
+            "kind": "import slot pointer",
+            "bytes_le": "68 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298968",
+            "rom_offset": "0x298a68",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 60 00 50"
+          },
+          "target": "0x50006000"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x5029768c",
+            "rom_offset": "0x29778c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0d 04 00 eb"
+          },
+          "stub": {
+            "address": "0x502986c8",
+            "rom_offset": "0x2987c8",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986d0",
+            "rom_offset": "0x2987d0",
+            "kind": "import slot pointer",
+            "bytes_le": "0c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029890c",
+            "rom_offset": "0x298a0c",
+            "kind": "resolved function pointer",
+            "bytes_le": "14 60 00 50"
+          },
+          "target": "0x50006014"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x502976e0",
+            "rom_offset": "0x2977e0",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ec 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298698",
+            "rom_offset": "0x298798",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986a0",
+            "rom_offset": "0x2987a0",
+            "kind": "import slot pointer",
+            "bytes_le": "68 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298968",
+            "rom_offset": "0x298a68",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 60 00 50"
+          },
+          "target": "0x50006000"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x50297708",
+            "rom_offset": "0x297808",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ee 03 00 eb"
+          },
+          "stub": {
+            "address": "0x502986c8",
+            "rom_offset": "0x2987c8",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986d0",
+            "rom_offset": "0x2987d0",
+            "kind": "import slot pointer",
+            "bytes_le": "0c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029890c",
+            "rom_offset": "0x298a0c",
+            "kind": "resolved function pointer",
+            "bytes_le": "14 60 00 50"
+          },
+          "target": "0x50006014"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x50297738",
+            "rom_offset": "0x297838",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "d6 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298698",
+            "rom_offset": "0x298798",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986a0",
+            "rom_offset": "0x2987a0",
+            "kind": "import slot pointer",
+            "bytes_le": "68 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298968",
+            "rom_offset": "0x298a68",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 60 00 50"
+          },
+          "target": "0x50006000"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x5029774c",
+            "rom_offset": "0x29784c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "dd 03 00 eb"
+          },
+          "stub": {
+            "address": "0x502986c8",
+            "rom_offset": "0x2987c8",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986d0",
+            "rom_offset": "0x2987d0",
+            "kind": "import slot pointer",
+            "bytes_le": "0c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029890c",
+            "rom_offset": "0x298a0c",
+            "kind": "resolved function pointer",
+            "bytes_le": "14 60 00 50"
+          },
+          "target": "0x50006014"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            168
+          ],
+          "caller": {
+            "address": "0x50297774",
+            "rom_offset": "0x297874",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "c7 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298698",
+            "rom_offset": "0x298798",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986a0",
+            "rom_offset": "0x2987a0",
+            "kind": "import slot pointer",
+            "bytes_le": "68 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298968",
+            "rom_offset": "0x298a68",
+            "kind": "resolved function pointer",
+            "bytes_le": "00 60 00 50"
+          },
+          "target": "0x50006000"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x5029778c",
+            "rom_offset": "0x29788c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "cd 03 00 ea"
+          },
+          "stub": {
+            "address": "0x502986c8",
+            "rom_offset": "0x2987c8",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986d0",
+            "rom_offset": "0x2987d0",
+            "kind": "import slot pointer",
+            "bytes_le": "0c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029890c",
+            "rom_offset": "0x298a0c",
+            "kind": "resolved function pointer",
+            "bytes_le": "14 60 00 50"
+          },
+          "target": "0x50006014"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x502977b4",
+            "rom_offset": "0x2978b4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "c3 03 00 ea"
+          },
+          "stub": {
+            "address": "0x502986c8",
+            "rom_offset": "0x2987c8",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986d0",
+            "rom_offset": "0x2987d0",
+            "kind": "import slot pointer",
+            "bytes_le": "0c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029890c",
+            "rom_offset": "0x298a0c",
+            "kind": "resolved function pointer",
+            "bytes_le": "14 60 00 50"
+          },
+          "target": "0x50006014"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            330
+          ],
+          "caller": {
+            "address": "0x502977c4",
+            "rom_offset": "0x2978c4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "bf 03 00 eb"
+          },
+          "stub": {
+            "address": "0x502986c8",
+            "rom_offset": "0x2987c8",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502986d0",
+            "rom_offset": "0x2987d0",
+            "kind": "import slot pointer",
+            "bytes_le": "0c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029890c",
+            "rom_offset": "0x298a0c",
+            "kind": "resolved function pointer",
+            "bytes_le": "14 60 00 50"
+          },
+          "target": "0x50006014"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x5029784c",
+            "rom_offset": "0x29794c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "88 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x5029787c",
+            "rom_offset": "0x29797c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "82 03 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50297898",
+            "rom_offset": "0x297998",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "a2 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298728",
+            "rom_offset": "0x298828",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298730",
+            "rom_offset": "0x298830",
+            "kind": "import slot pointer",
+            "bytes_le": "38 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298938",
+            "rom_offset": "0x298a38",
+            "kind": "resolved function pointer",
+            "bytes_le": "34 75 00 50"
+          },
+          "target": "0x50007534"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x502978b4",
+            "rom_offset": "0x2979b4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "9b 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298728",
+            "rom_offset": "0x298828",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298730",
+            "rom_offset": "0x298830",
+            "kind": "import slot pointer",
+            "bytes_le": "38 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298938",
+            "rom_offset": "0x298a38",
+            "kind": "resolved function pointer",
+            "bytes_le": "34 75 00 50"
+          },
+          "target": "0x50007534"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            493
+          ],
+          "caller": {
+            "address": "0x502978d4",
+            "rom_offset": "0x2979d4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "99 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298740",
+            "rom_offset": "0x298840",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298748",
+            "rom_offset": "0x298848",
+            "kind": "import slot pointer",
+            "bytes_le": "34 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298934",
+            "rom_offset": "0x298a34",
+            "kind": "resolved function pointer",
+            "bytes_le": "28 75 00 50"
+          },
+          "target": "0x50007528"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50297964",
+            "rom_offset": "0x297a64",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "6f 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298728",
+            "rom_offset": "0x298828",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298730",
+            "rom_offset": "0x298830",
+            "kind": "import slot pointer",
+            "bytes_le": "38 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298938",
+            "rom_offset": "0x298a38",
+            "kind": "resolved function pointer",
+            "bytes_le": "34 75 00 50"
+          },
+          "target": "0x50007534"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x50297974",
+            "rom_offset": "0x297a74",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "74 03 00 eb"
+          },
+          "stub": {
+            "address": "0x5029874c",
+            "rom_offset": "0x29884c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298754",
+            "rom_offset": "0x298854",
+            "kind": "import slot pointer",
+            "bytes_le": "20 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298920",
+            "rom_offset": "0x298a20",
+            "kind": "resolved function pointer",
+            "bytes_le": "1c 75 00 50"
+          },
+          "target": "0x5000751c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x502979a8",
+            "rom_offset": "0x297aa8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "31 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x502979d8",
+            "rom_offset": "0x297ad8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "2b 03 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50297a0c",
+            "rom_offset": "0x297b0c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "45 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298728",
+            "rom_offset": "0x298828",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298730",
+            "rom_offset": "0x298830",
+            "kind": "import slot pointer",
+            "bytes_le": "38 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298938",
+            "rom_offset": "0x298a38",
+            "kind": "resolved function pointer",
+            "bytes_le": "34 75 00 50"
+          },
+          "target": "0x50007534"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x50297ae8",
+            "rom_offset": "0x297be8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "17 03 00 eb"
+          },
+          "stub": {
+            "address": "0x5029874c",
+            "rom_offset": "0x29884c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298754",
+            "rom_offset": "0x298854",
+            "kind": "import slot pointer",
+            "bytes_le": "20 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298920",
+            "rom_offset": "0x298a20",
+            "kind": "resolved function pointer",
+            "bytes_le": "1c 75 00 50"
+          },
+          "target": "0x5000751c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50297af4",
+            "rom_offset": "0x297bf4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "0b 03 00 eb"
+          },
+          "stub": {
+            "address": "0x50298728",
+            "rom_offset": "0x298828",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298730",
+            "rom_offset": "0x298830",
+            "kind": "import slot pointer",
+            "bytes_le": "38 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298938",
+            "rom_offset": "0x298a38",
+            "kind": "resolved function pointer",
+            "bytes_le": "34 75 00 50"
+          },
+          "target": "0x50007534"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x50297b28",
+            "rom_offset": "0x297c28",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "07 03 00 eb"
+          },
+          "stub": {
+            "address": "0x5029874c",
+            "rom_offset": "0x29884c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298754",
+            "rom_offset": "0x298854",
+            "kind": "import slot pointer",
+            "bytes_le": "20 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298920",
+            "rom_offset": "0x298a20",
+            "kind": "resolved function pointer",
+            "bytes_le": "1c 75 00 50"
+          },
+          "target": "0x5000751c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50297b80",
+            "rom_offset": "0x297c80",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "bb 02 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50297b90",
+            "rom_offset": "0x297c90",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "bd 02 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            492
+          ],
+          "caller": {
+            "address": "0x50297c04",
+            "rom_offset": "0x297d04",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "d6 02 00 eb"
+          },
+          "stub": {
+            "address": "0x50298764",
+            "rom_offset": "0x298864",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029876c",
+            "rom_offset": "0x29886c",
+            "kind": "import slot pointer",
+            "bytes_le": "30 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298930",
+            "rom_offset": "0x298a30",
+            "kind": "resolved function pointer",
+            "bytes_le": "40 75 00 50"
+          },
+          "target": "0x50007540"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            492
+          ],
+          "caller": {
+            "address": "0x50298028",
+            "rom_offset": "0x298128",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "cd 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50298764",
+            "rom_offset": "0x298864",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029876c",
+            "rom_offset": "0x29886c",
+            "kind": "import slot pointer",
+            "bytes_le": "30 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298930",
+            "rom_offset": "0x298a30",
+            "kind": "resolved function pointer",
+            "bytes_le": "40 75 00 50"
+          },
+          "target": "0x50007540"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            486
+          ],
+          "caller": {
+            "address": "0x50298040",
+            "rom_offset": "0x298140",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "d9 01 00 eb"
+          },
+          "stub": {
+            "address": "0x502987ac",
+            "rom_offset": "0x2988ac",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502987b4",
+            "rom_offset": "0x2988b4",
+            "kind": "import slot pointer",
+            "bytes_le": "1c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029891c",
+            "rom_offset": "0x298a1c",
+            "kind": "resolved function pointer",
+            "bytes_le": "98 74 00 50"
+          },
+          "target": "0x50007498"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50298048",
+            "rom_offset": "0x298148",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "89 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50298058",
+            "rom_offset": "0x298158",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "8b 01 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            492
+          ],
+          "caller": {
+            "address": "0x50298234",
+            "rom_offset": "0x298334",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "4a 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50298764",
+            "rom_offset": "0x298864",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029876c",
+            "rom_offset": "0x29886c",
+            "kind": "import slot pointer",
+            "bytes_le": "30 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298930",
+            "rom_offset": "0x298a30",
+            "kind": "resolved function pointer",
+            "bytes_le": "40 75 00 50"
+          },
+          "target": "0x50007540"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            486
+          ],
+          "caller": {
+            "address": "0x5029824c",
+            "rom_offset": "0x29834c",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "56 01 00 eb"
+          },
+          "stub": {
+            "address": "0x502987ac",
+            "rom_offset": "0x2988ac",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x502987b4",
+            "rom_offset": "0x2988b4",
+            "kind": "import slot pointer",
+            "bytes_le": "1c 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x5029891c",
+            "rom_offset": "0x298a1c",
+            "kind": "resolved function pointer",
+            "bytes_le": "98 74 00 50"
+          },
+          "target": "0x50007498"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x50298254",
+            "rom_offset": "0x298354",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "06 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50298264",
+            "rom_offset": "0x298364",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "08 01 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            494
+          ],
+          "caller": {
+            "address": "0x50298290",
+            "rom_offset": "0x298390",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "24 01 00 eb"
+          },
+          "stub": {
+            "address": "0x50298728",
+            "rom_offset": "0x298828",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298730",
+            "rom_offset": "0x298830",
+            "kind": "import slot pointer",
+            "bytes_le": "38 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298938",
+            "rom_offset": "0x298a38",
+            "kind": "resolved function pointer",
+            "bytes_le": "34 75 00 50"
+          },
+          "target": "0x50007534"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            487
+          ],
+          "caller": {
+            "address": "0x502982a0",
+            "rom_offset": "0x2983a0",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "29 01 00 eb"
+          },
+          "stub": {
+            "address": "0x5029874c",
+            "rom_offset": "0x29884c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298754",
+            "rom_offset": "0x298854",
+            "kind": "import slot pointer",
+            "bytes_le": "20 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298920",
+            "rom_offset": "0x298a20",
+            "kind": "resolved function pointer",
+            "bytes_le": "1c 75 00 50"
+          },
+          "target": "0x5000751c"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x502982f4",
+            "rom_offset": "0x2983f4",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "de 00 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x50298310",
+            "rom_offset": "0x298410",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "dd 00 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            488
+          ],
+          "caller": {
+            "address": "0x502983bc",
+            "rom_offset": "0x2984bc",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ac 00 00 eb"
+          },
+          "stub": {
+            "address": "0x50298674",
+            "rom_offset": "0x298774",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x5029867c",
+            "rom_offset": "0x29877c",
+            "kind": "import slot pointer",
+            "bytes_le": "24 89 29 50"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          },
+          "target": "0x500074c8"
+        },
+        {
+          "module": "System/Libs/Esdrv.pdd",
+          "candidate_ordinals": [
+            43
+          ],
+          "caller": {
+            "address": "0x502983d8",
+            "rom_offset": "0x2984d8",
+            "kind": "ARM B/BL pattern",
+            "bytes_le": "ab 00 00 eb"
+          },
+          "stub": {
+            "address": "0x5029868c",
+            "rom_offset": "0x29878c",
+            "kind": "ldr ip, [pc]; ldr pc, [ip]",
+            "bytes_le": "00 c0 9f e5 00 f0 9c e5"
+          },
+          "stub_literal": {
+            "address": "0x50298694",
+            "rom_offset": "0x298794",
+            "kind": "import slot pointer",
+            "bytes_le": "e4 88 29 50"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          },
+          "target": "0x500074dc"
+        }
+      ],
+      "verified_ssp_write_in_rom": {
+        "ordinal": 487,
+        "entry": {
+          "address": "0x5000751c",
+          "rom_offset": "0x761c",
+          "kind": "ldr r1, [pc]; b helper",
+          "bytes_le": "00 10 9f e5 1b 87 00 ea"
+        },
+        "literal": {
+          "address": "0x50007524",
+          "rom_offset": "0x7624",
+          "kind": "MMIO address data",
+          "bytes_le": "6c 70 00 58"
+        },
+        "helper": {
+          "address": "0x50029194",
+          "rom_offset": "0x29294",
+          "kind": "str r0, [r1]; mov pc, lr",
+          "bytes_le": "00 00 81 e5 0e f0 a0 e1"
+        },
+        "store_address": "0x5800706c"
+      }
+    }
+  ]
+}

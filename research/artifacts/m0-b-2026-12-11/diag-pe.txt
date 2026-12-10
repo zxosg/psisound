@@ -1,0 +1,195 @@
+
+diag.pe:     file format epoc-pei-arm-little
+
+Characteristics 0x650e
+	executable
+	line numbers stripped
+	symbols stripped
+	32 bit words
+	DLL
+
+ImageBase		10000000
+SectionAlignment	00001000
+FileAlignment		00000200
+MajorOSystemVersion	4
+MinorOSystemVersion	0
+MajorImageVersion	1
+MinorImageVersion	0
+MajorSubsystemVersion	4
+MinorSubsystemVersion	0
+Reserved1		00000000
+SizeOfImage		00005000
+SizeOfHeaders		00000400
+CheckSum		00000000
+Subsystem		00000003
+DllCharacteristics	00000000
+SizeOfStackReserve	02000000
+SizeOfStackCommit	00001000
+SizeOfHeapReserve	00100000
+SizeOfHeapCommit	00001000
+LoaderFlags		00000000
+NumberOfRvaAndSizes	00000010
+
+The Data Directory
+Entry 0 00002000 00000060 Export Directory [.edata (or where ever we found it)]
+Entry 1 00003000 00000230 Import Directory [parts of .idata]
+Entry 2 00000000 00000000 Resource Directory [.rsrc]
+Entry 3 00000000 00000000 Exception Directory [.pdata]
+Entry 4 00000000 00000000 Security Directory
+Entry 5 00004000 00000090 Base Relocation Directory [.reloc]
+Entry 6 00000000 00000000 Debug Directory
+Entry 7 00000000 00000000 Description Directory
+Entry 8 00000000 00000000 Special Directory
+Entry 9 00000000 00000000 Thread Storage Directory [.tls]
+Entry a 00000000 00000000 Load Configuration Directory
+Entry b 00000000 00000000 Bound Import Directory
+Entry c 00000000 00000000 Import Address Table Directory
+Entry d 00000000 00000000 Reserved
+Entry e 00000000 00000000 Reserved
+Entry f 00000000 00000000 Reserved
+
+The Import Tables (interpreted .idata section contents)
+ vma:            Hint    Time      Forward  DLL       First
+                 Table   Stamp     Chain    Name      Thunk
+ 10003000	00003060 00000000 00000000 000031e0 000030f4
+
+	DLL Name: EUSER[100000c1].DLL
+	vma:  Hint/Ord Member-Name
+	800003c5	  965
+	800003d0	  976
+	80000586	 1414
+	800005e4	 1508
+	80000637	 1591
+	80000638	 1592
+	80000654	 1620
+	800000a9	  169
+	80000748	 1864
+	800006f9	 1785
+	80000138	  312
+	80000139	  313
+	8000013a	  314
+	8000013b	  315
+	8000013c	  316
+	800006ee	 1774
+	8000013e	  318
+	8000013f	  319
+	800001c5	  453
+	8000023e	  574
+	8000029b	  667
+	800002ee	  750
+	8000032f	  815
+	The Import Address Table is identical
+
+ 10003014	000030c4 00000000 00000000 0000321c 00003158
+
+	DLL Name: EKern[100000B7].exe
+	vma:  Hint/Ord Member-Name
+	80000057	   87
+	8000005a	   90
+	80000062	   98
+	80000064	  100
+	80000065	  101
+	80000066	  102
+	80000067	  103
+	80000068	  104
+	80000069	  105
+	8000006a	  106
+	The Import Address Table is identical
+
+ 10003028	00000000 00000000 00000000 00000000 00000000
+
+The Export Tables (interpreted .edata section contents)
+
+Export Flags 			0
+Time/Date stamp 		6b1b31de
+Major/Minor 			0/0
+Name 				00002028 PsiAudioDiag[0F505301].ldd
+Ordinal Base 			1
+Number in:
+	Export Address Table 		1
+	[Name Pointer/Ordinal] Table	0
+Table Addresses
+	Export Address Table 		00002050
+	Name Pointer Table 		00002054
+	Ordinal Table 			00002054
+
+Export Address Table -- Ordinal Base 1
+	[   0] +base[   1] 11f8 Export RVA
+
+[Ordinal/Name Pointer] Table
+
+
+PE File Base Relocations (interpreted .reloc section contents)
+
+Virtual Address: 00001000 Chunk size 144 (0x90) Number of fixups 68
+	reloc    0 offset   10 [1010] HIGHLOW
+	reloc    1 offset   1c [101c] HIGHLOW
+	reloc    2 offset   30 [1030] HIGHLOW
+	reloc    3 offset   44 [1044] HIGHLOW
+	reloc    4 offset   54 [1054] HIGHLOW
+	reloc    5 offset   60 [1060] HIGHLOW
+	reloc    6 offset   6c [106c] HIGHLOW
+	reloc    7 offset   78 [1078] HIGHLOW
+	reloc    8 offset   84 [1084] HIGHLOW
+	reloc    9 offset   94 [1094] HIGHLOW
+	reloc   10 offset   fc [10fc] HIGHLOW
+	reloc   11 offset  110 [1110] HIGHLOW
+	reloc   12 offset  180 [1180] HIGHLOW
+	reloc   13 offset  22c [122c] HIGHLOW
+	reloc   14 offset  238 [1238] HIGHLOW
+	reloc   15 offset  244 [1244] HIGHLOW
+	reloc   16 offset  250 [1250] HIGHLOW
+	reloc   17 offset  25c [125c] HIGHLOW
+	reloc   18 offset  268 [1268] HIGHLOW
+	reloc   19 offset  274 [1274] HIGHLOW
+	reloc   20 offset  280 [1280] HIGHLOW
+	reloc   21 offset  28c [128c] HIGHLOW
+	reloc   22 offset  298 [1298] HIGHLOW
+	reloc   23 offset  2a4 [12a4] HIGHLOW
+	reloc   24 offset  2b0 [12b0] HIGHLOW
+	reloc   25 offset  2bc [12bc] HIGHLOW
+	reloc   26 offset  2c8 [12c8] HIGHLOW
+	reloc   27 offset  2d4 [12d4] HIGHLOW
+	reloc   28 offset  2e0 [12e0] HIGHLOW
+	reloc   29 offset  2ec [12ec] HIGHLOW
+	reloc   30 offset  2f8 [12f8] HIGHLOW
+	reloc   31 offset  304 [1304] HIGHLOW
+	reloc   32 offset  310 [1310] HIGHLOW
+	reloc   33 offset  31c [131c] HIGHLOW
+	reloc   34 offset  328 [1328] HIGHLOW
+	reloc   35 offset  334 [1334] HIGHLOW
+	reloc   36 offset  340 [1340] HIGHLOW
+	reloc   37 offset  34c [134c] HIGHLOW
+	reloc   38 offset  358 [1358] HIGHLOW
+	reloc   39 offset  364 [1364] HIGHLOW
+	reloc   40 offset  370 [1370] HIGHLOW
+	reloc   41 offset  37c [137c] HIGHLOW
+	reloc   42 offset  388 [1388] HIGHLOW
+	reloc   43 offset  394 [1394] HIGHLOW
+	reloc   44 offset  3a0 [13a0] HIGHLOW
+	reloc   45 offset  3ac [13ac] HIGHLOW
+	reloc   46 offset  428 [1428] HIGHLOW
+	reloc   47 offset  42c [142c] HIGHLOW
+	reloc   48 offset  430 [1430] HIGHLOW
+	reloc   49 offset  434 [1434] HIGHLOW
+	reloc   50 offset  438 [1438] HIGHLOW
+	reloc   51 offset  43c [143c] HIGHLOW
+	reloc   52 offset  440 [1440] HIGHLOW
+	reloc   53 offset  444 [1444] HIGHLOW
+	reloc   54 offset  448 [1448] HIGHLOW
+	reloc   55 offset  44c [144c] HIGHLOW
+	reloc   56 offset  450 [1450] HIGHLOW
+	reloc   57 offset  454 [1454] HIGHLOW
+	reloc   58 offset  460 [1460] HIGHLOW
+	reloc   59 offset  464 [1464] HIGHLOW
+	reloc   60 offset  468 [1468] HIGHLOW
+	reloc   61 offset  46c [146c] HIGHLOW
+	reloc   62 offset  470 [1470] HIGHLOW
+	reloc   63 offset  474 [1474] HIGHLOW
+	reloc   64 offset  478 [1478] HIGHLOW
+	reloc   65 offset  47c [147c] HIGHLOW
+	reloc   66 offset  480 [1480] HIGHLOW
+	reloc   67 offset  484 [1484] HIGHLOW
+
+private flags = 820: [APCS-32] [floats passed in integer registers] [absolute position] [interworking not supported]
+

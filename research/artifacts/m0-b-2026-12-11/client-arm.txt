@@ -1,0 +1,111 @@
+
+client.pe:     file format epoc-pei-arm-little
+
+No symbols in "client.pe".
+Disassembly of section .text:
+
+00401000 <.text>:
+  401000:	e92d4070 	stmdb	sp!, {r4, r5, r6, lr}
+  401004:	e3a04001 	mov	r4, #1	; 0x1
+  401008:	e1a03104 	mov	r3, r4, lsl #2
+  40100c:	e1a01003 	mov	r1, r3
+  401010:	e59f2074 	ldr	r2, [pc, #74]	; 0x40108c
+  401014:	e7923003 	ldr	r3, [r2, r3]
+  401018:	e3530000 	cmp	r3, #0	; 0x0
+  40101c:	0a000007 	beq	0x401040
+  401020:	e59f5064 	ldr	r5, [pc, #64]	; 0x40108c
+  401024:	e2844001 	add	r4, r4, #1	; 0x1
+  401028:	e1a0e00f 	mov	lr, pc
+  40102c:	e791f005 	ldr	pc, [r1, r5]
+  401030:	e1a01104 	mov	r1, r4, lsl #2
+  401034:	e7913005 	ldr	r3, [r1, r5]
+  401038:	e3530000 	cmp	r3, #0	; 0x0
+  40103c:	1afffff8 	bne	0x401024
+  401040:	eb000013 	bl	0x401094
+  401044:	e1a06000 	mov	r6, r0
+  401048:	e3a04001 	mov	r4, #1	; 0x1
+  40104c:	e1a03104 	mov	r3, r4, lsl #2
+  401050:	e1a01003 	mov	r1, r3
+  401054:	e59f2034 	ldr	r2, [pc, #34]	; 0x401090
+  401058:	e7923003 	ldr	r3, [r2, r3]
+  40105c:	e3530000 	cmp	r3, #0	; 0x0
+  401060:	0a000007 	beq	0x401084
+  401064:	e59f5024 	ldr	r5, [pc, #24]	; 0x401090
+  401068:	e2844001 	add	r4, r4, #1	; 0x1
+  40106c:	e1a0e00f 	mov	lr, pc
+  401070:	e791f005 	ldr	pc, [r1, r5]
+  401074:	e1a01104 	mov	r1, r4, lsl #2
+  401078:	e7913005 	ldr	r3, [r1, r5]
+  40107c:	e3530000 	cmp	r3, #0	; 0x0
+  401080:	1afffff8 	bne	0x401068
+  401084:	e1a00006 	mov	r0, r6
+  401088:	e8bd8070 	ldmia	sp!, {r4, r5, r6, pc}
+  40108c:	0040117c 	subeq	r1, r0, r12, ror r1
+  401090:	00401184 	subeq	r1, r0, r4, lsl #3
+  401094:	e92d4030 	stmdb	sp!, {r4, r5, lr}
+  401098:	e24dd020 	sub	sp, sp, #32	; 0x20
+  40109c:	e3a04000 	mov	r4, #0	; 0x0
+  4010a0:	e58d4014 	str	r4, [sp, #20]
+  4010a4:	e28d0018 	add	r0, sp, #24	; 0x18
+  4010a8:	eb000024 	bl	0x401140
+  4010ac:	e28d0010 	add	r0, sp, #16	; 0x10
+  4010b0:	e1a01004 	mov	r1, r4
+  4010b4:	e3a02001 	mov	r2, #1	; 0x1
+  4010b8:	e1a03004 	mov	r3, r4
+  4010bc:	eb000022 	bl	0x40114c
+  4010c0:	e3e03000 	mvn	r3, #0	; 0x0
+  4010c4:	e88d0018 	stmia	sp, {r3, r4}
+  4010c8:	e58d4008 	str	r4, [sp, #8]
+  4010cc:	e2833002 	add	r3, r3, #2	; 0x2
+  4010d0:	e58d300c 	str	r3, [sp, #12]
+  4010d4:	e28d0014 	add	r0, sp, #20	; 0x14
+  4010d8:	e59f105c 	ldr	r1, [pc, #5c]	; 0x40113c
+  4010dc:	e28d2010 	add	r2, sp, #16	; 0x10
+  4010e0:	e1a03004 	mov	r3, r4
+  4010e4:	eb00001b 	bl	0x401158
+  4010e8:	e1a05000 	mov	r5, r0
+  4010ec:	e1550004 	cmp	r5, r4
+  4010f0:	1a00000e 	bne	0x401130
+  4010f4:	e28d4014 	add	r4, sp, #20	; 0x14
+  4010f8:	e1a00004 	mov	r0, r4
+  4010fc:	e3a01000 	mov	r1, #0	; 0x0
+  401100:	eb000017 	bl	0x401164
+  401104:	e1a05000 	mov	r5, r0
+  401108:	e1a00004 	mov	r0, r4
+  40110c:	eb000017 	bl	0x401170
+  401110:	e3a03a05 	mov	r3, #20480	; 0x5000
+  401114:	e2833053 	add	r3, r3, #83	; 0x53
+  401118:	e1550003 	cmp	r5, r3
+  40111c:	03a00000 	moveq	r0, #0	; 0x0
+  401120:	0a000002 	beq	0x401130
+  401124:	e3550000 	cmp	r5, #0	; 0x0
+  401128:	b1a00005 	movlt	r0, r5
+  40112c:	a3e00013 	mvnge	r0, #19	; 0x13
+  401130:	e28dd020 	add	sp, sp, #32	; 0x20
+  401134:	e8bd8030 	ldmia	sp!, {r4, r5, pc}
+  401138:	e1a0f00e 	mov	pc, lr
+  40113c:	0040118c 	subeq	r1, r0, r12, lsl #3
+  401140:	e59fc000 	ldr	r12, [pc, #0]	; 0x401148
+  401144:	e59cf000 	ldr	pc, [r12]
+  401148:	00402068 	subeq	r2, r0, r8, rrx
+  40114c:	e59fc000 	ldr	r12, [pc, #0]	; 0x401154
+  401150:	e59cf000 	ldr	pc, [r12]
+  401154:	0040206c 	subeq	r2, r0, r12, rrx
+  401158:	e59fc000 	ldr	r12, [pc, #0]	; 0x401160
+  40115c:	e59cf000 	ldr	pc, [r12]
+  401160:	00402078 	subeq	r2, r0, r8, ror r0
+  401164:	e59fc000 	ldr	r12, [pc, #0]	; 0x40116c
+  401168:	e59cf000 	ldr	pc, [r12]
+  40116c:	00402074 	subeq	r2, r0, r4, ror r0
+  401170:	e59fc000 	ldr	r12, [pc, #0]	; 0x401178
+  401174:	e59cf000 	ldr	pc, [r12]
+  401178:	00402070 	subeq	r2, r0, r0, ror r0
+  40117c:	ffffffff 	swinv	0x00ffffff
+  401180:	00000000 	andeq	r0, r0, r0
+  401184:	ffffffff 	swinv	0x00ffffff
+  401188:	00000000 	andeq	r0, r0, r0
+  40118c:	0000000c 	andeq	r0, r0, r12
+  401190:	41697350 	cmnmi	r9, r0, asr r3
+  401194:	6f696475 	swivs	0x00696475
+  401198:	67616944 	strvsb	r6, [r1, -r4, asr #18]!
+	...

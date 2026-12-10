@@ -1,0 +1,242 @@
+{
+  "representation": "Numerical CPU store words, not observed wire frames or DMA halfwords.",
+  "terminal_lookahead": {
+    "epoc_alaw": "0xd5",
+    "savaje_pcm16": 0
+  },
+  "terminal_policy": "Explicit host vector convention. Native short/refill paths may use retained bytes.",
+  "epoc_alaw": {
+    "positive_alaw_silence": {
+      "codes": [
+        "0xd5",
+        "0xd5"
+      ],
+      "decoded": [
+        2,
+        2
+      ],
+      "cpu_words": [
+        "0x0010",
+        "0x0010"
+      ]
+    },
+    "negative_alaw_silence": {
+      "codes": [
+        "0x55",
+        "0x55"
+      ],
+      "decoded": [
+        -2,
+        -2
+      ],
+      "cpu_words": [
+        "0xfff4",
+        "0xfff0"
+      ]
+    },
+    "positive_full_scale": {
+      "codes": [
+        "0xaa",
+        "0xaa"
+      ],
+      "decoded": [
+        8064,
+        8064
+      ],
+      "cpu_words": [
+        "0xfc00",
+        "0xfc00"
+      ]
+    },
+    "negative_full_scale": {
+      "codes": [
+        "0x2a",
+        "0x2a"
+      ],
+      "decoded": [
+        -8064,
+        -8064
+      ],
+      "cpu_words": [
+        "0x0404",
+        "0x0400"
+      ]
+    },
+    "small_and_sign_transitions": {
+      "codes": [
+        "0xd4",
+        "0x54",
+        "0xd4",
+        "0xd4",
+        "0x54",
+        "0x54"
+      ],
+      "decoded": [
+        6,
+        -6,
+        6,
+        6,
+        -6,
+        -6
+      ],
+      "cpu_words": [
+        "0x0034",
+        "0xffd0",
+        "0x0030",
+        "0x0034",
+        "0xffd4",
+        "0xffd0"
+      ]
+    },
+    "full_refill_boundary": {
+      "codes": [
+        "0xd5",
+        "0xd5",
+        "0xd5",
+        "0xd5",
+        "0xd5",
+        "0xd5",
+        "0xd5",
+        "0xd5",
+        "0x55",
+        "0xd5"
+      ],
+      "decoded": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        -2,
+        2
+      ],
+      "cpu_words": [
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0014",
+        "0xfff0",
+        "0x0010"
+      ]
+    }
+  },
+  "savaje_pcm16": {
+    "exact_zero": {
+      "samples": [
+        0,
+        0
+      ],
+      "cpu_words": [
+        "0x0000",
+        "0x0000"
+      ]
+    },
+    "pcm_endpoints": {
+      "samples": [
+        32767,
+        32767,
+        -32768,
+        -32768,
+        0
+      ],
+      "cpu_words": [
+        "0xfff8",
+        "0xfffc",
+        "0x0004",
+        "0x0000",
+        "0x0000"
+      ]
+    },
+    "small_and_sign_transitions": {
+      "samples": [
+        0,
+        -1,
+        0,
+        1,
+        -4,
+        4,
+        -8,
+        8
+      ],
+      "cpu_words": [
+        "0x0004",
+        "0xfff8",
+        "0x0000",
+        "0x0004",
+        "0xfff8",
+        "0x000c",
+        "0xfff0",
+        "0x0010"
+      ]
+    },
+    "walking_bits": {
+      "samples": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192,
+        16384
+      ],
+      "cpu_words": [
+        "0x0000",
+        "0x0000",
+        "0x0008",
+        "0x0010",
+        "0x0020",
+        "0x0040",
+        "0x0080",
+        "0x0100",
+        "0x0200",
+        "0x0400",
+        "0x0800",
+        "0x1000",
+        "0x2000",
+        "0x4000",
+        "0x8000"
+      ]
+    },
+    "full_refill_boundary": {
+      "samples": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        -8,
+        8
+      ],
+      "cpu_words": [
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0010",
+        "0x0014",
+        "0xfff0",
+        "0x0010"
+      ]
+    }
+  }
+}

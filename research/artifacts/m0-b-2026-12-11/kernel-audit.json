@@ -1,0 +1,162 @@
+{
+  "linked_slots": {
+    "factory": "0x100001f8",
+    "allocation_bytes": {
+      "device": 40,
+      "channel": 48
+    },
+    "device_vtable": "0x10000424",
+    "channel_vtable": "0x1000045c",
+    "constant_control_words": [
+      "0xe3a00a05",
+      "0xe2800053",
+      "0xe3510000",
+      "0x13e00004",
+      "0xe1a0f00e"
+    ],
+    "virtual_slots": {
+      "device.remove": {
+        "address": "0x10000254",
+        "iat_address": "0x10000504",
+        "kernel_ordinal": 104
+      },
+      "device.query_version": {
+        "address": "0x10000260",
+        "iat_address": "0x10000500",
+        "kernel_ordinal": 103
+      },
+      "device.is_available": {
+        "address": "0x1000026c",
+        "iat_address": "0x100004fc",
+        "kernel_ordinal": 102
+      },
+      "channel.close": {
+        "address": "0x10000278",
+        "iat_address": "0x100004e8",
+        "kernel_ordinal": 87
+      },
+      "DPsiAudioDiagDevice::Install(void)": {
+        "slot_offset": "0x28",
+        "address": "0x10000100"
+      },
+      "DPsiAudioDiagDevice::GetCaps(TDes8 &) const": {
+        "slot_offset": "0x2c",
+        "address": "0x10000114"
+      },
+      "DPsiAudioDiagDevice::CreateL(void)": {
+        "slot_offset": "0x30",
+        "address": "0x10000128"
+      },
+      "DPsiAudioDiagChannel::DoCancel(int)": {
+        "slot_offset": "0x1c",
+        "address": "0x100001c4"
+      },
+      "DPsiAudioDiagChannel::DoRequest(int, void *, void *)": {
+        "slot_offset": "0x20",
+        "address": "0x100001c8"
+      },
+      "DPsiAudioDiagChannel::DoCreateL(int, CBase *, TDesC8 const *, TVersion const &)": {
+        "slot_offset": "0x24",
+        "address": "0x10000184"
+      },
+      "DPsiAudioDiagChannel::DoControl(int, void *, void *)": {
+        "slot_offset": "0x28",
+        "address": "0x100001e4"
+      }
+    }
+  },
+  "rom_profiles": [
+    {
+      "build": 450,
+      "imports": {
+        "EUSER[100000c1].DLL": {
+          "164": "0x5003f0ec",
+          "169": "0x50030a78",
+          "312": "0x50040920",
+          "313": "0x50040a64",
+          "314": "0x5003ac78",
+          "315": "0x5003ac7c",
+          "316": "0x5003ac80",
+          "318": "0x50040900",
+          "319": "0x5003ac84",
+          "453": "0x50030b8c",
+          "574": "0x50053584",
+          "667": "0x50030b4c",
+          "750": "0x50030a64",
+          "815": "0x5003c5f4",
+          "965": "0x5004f1f8",
+          "976": "0x50030c00",
+          "1414": "0x5003ca74",
+          "1508": "0x5004fb8c",
+          "1591": "0x50033c10",
+          "1592": "0x50033c38",
+          "1620": "0x5004fe44",
+          "1774": "0x50040940",
+          "1785": "0x50040960",
+          "1853": "0x50039d48",
+          "1856": "0x5003eed0",
+          "1863": "0x50047d54",
+          "1864": "0x5003ac88"
+        },
+        "EKern[100000B7].exe": {
+          "87": "0x50018f8c",
+          "90": "0x50018f28",
+          "98": "0x500190c8",
+          "100": "0x50018f08",
+          "101": "0x50018ed4",
+          "102": "0x5001c0c8",
+          "103": "0x5001c0c0",
+          "104": "0x5001c0b8",
+          "105": "0x5001c0a8",
+          "106": "0x5001c080"
+        }
+      }
+    },
+    {
+      "build": 254,
+      "imports": {
+        "EUSER[100000c1].DLL": {
+          "164": "0x5003ee40",
+          "169": "0x500307e8",
+          "312": "0x50040674",
+          "313": "0x500407b8",
+          "314": "0x5003a9f8",
+          "315": "0x5003a9fc",
+          "316": "0x5003aa00",
+          "318": "0x50040654",
+          "319": "0x5003aa04",
+          "453": "0x500308fc",
+          "574": "0x500532d8",
+          "667": "0x500308bc",
+          "750": "0x500307d4",
+          "815": "0x5003c348",
+          "965": "0x5004ef4c",
+          "976": "0x50030970",
+          "1414": "0x5003c7c8",
+          "1508": "0x5004f8e0",
+          "1591": "0x50033980",
+          "1592": "0x500339a8",
+          "1620": "0x5004fb98",
+          "1774": "0x50040694",
+          "1785": "0x500406b4",
+          "1853": "0x50039ac8",
+          "1856": "0x5003ec24",
+          "1863": "0x50047aa8",
+          "1864": "0x5003aa08"
+        },
+        "EKern[100000B7].exe": {
+          "87": "0x50018d60",
+          "90": "0x50018cfc",
+          "98": "0x50018e9c",
+          "100": "0x50018cdc",
+          "101": "0x50018ca8",
+          "102": "0x5001be9c",
+          "103": "0x5001be94",
+          "104": "0x5001be8c",
+          "105": "0x5001be7c",
+          "106": "0x5001be54"
+        }
+      }
+    }
+  ]
+}

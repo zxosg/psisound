@@ -1,0 +1,13 @@
+EXPORTS
+    Close__15DLogicalChannel @ 87 NONAME
+    Complete__15DLogicalChannelii @ 90 NONAME
+    DoControl__15DLogicalChanneliPvT2 @ 91 NONAME
+    DoCreateL__15DLogicalChanneliP5CBasePC6TDesC8RC8TVersion @ 92 NONAME
+    SetBehaviour__15DLogicalChannelUi @ 98 NONAME
+    "_._15DLogicalChannel" @ 100 NONAME
+    __15DLogicalChannelP14DLogicalDevice @ 101 NONAME
+    IsAvailable__C14DLogicalDeviceiPC6TDesC8T2 @ 102 NONAME
+    QueryVersionSupported__C14DLogicalDeviceRC8TVersion @ 103 NONAME
+    Remove__14DLogicalDevice @ 104 NONAME
+    "_._14DLogicalDevice" @ 105 NONAME
+    __14DLogicalDevice @ 106 NONAME

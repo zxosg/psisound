@@ -1,0 +1,452 @@
+Archive member included       because of file (symbol)
+
+psi-netbook-ekern.lib(ds00106.o)
+                              diag.o (DLogicalDevice::DLogicalDevice(void))
+psi-netbook-ekern.lib(ds00101.o)
+                              diag.o (DLogicalChannel::DLogicalChannel(DLogicalDevice *))
+psi-netbook-ekern.lib(ds00098.o)
+                              diag.o (DLogicalChannel::SetBehaviour(unsigned int))
+psi-netbook-ekern.lib(ds00090.o)
+                              diag.o (DLogicalChannel::Complete(int, int))
+psi-netbook-ekern.lib(ds00104.o)
+                              diag.o (DLogicalDevice::Remove(void))
+psi-netbook-ekern.lib(ds00103.o)
+                              diag.o (DLogicalDevice::QueryVersionSupported(TVersion const &) const)
+psi-netbook-ekern.lib(ds00102.o)
+                              diag.o (DLogicalDevice::IsAvailable(int, TDesC8 const *, TDesC8 const *) const)
+psi-netbook-ekern.lib(ds00087.o)
+                              diag.o (DLogicalChannel::Close(void))
+psi-netbook-ekern.lib(ds00100.o)
+                              diag.o (DLogicalChannel::~DLogicalChannel(void))
+psi-netbook-ekern.lib(ds00105.o)
+                              diag.o (DLogicalDevice::~DLogicalDevice(void))
+psi-netbook-ekern.lib(dh.o)   psi-netbook-ekern.lib(ds00106.o) (_head_raw_ekern_lib)
+psi-netbook-ekern.lib(dt.o)   psi-netbook-ekern.lib(dh.o) (__raw_ekern_lib_iname)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds362.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllGlobalAlloc(int, int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds363.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllGlobalAllocated(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds364.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllGlobalRead(int, int, TDes8 &))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds365.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllGlobalWrite(int, int, TDesC8 const &))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds368.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllSetTls(int, void *))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds369.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllTls(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds361.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllFreeTls(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds366.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllInitialiseData(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds360.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllFreeData(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds359.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o (UserSvr::DllFileName(int, TDes8 &))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+                              diag.o (TVersion::TVersion(int, int, int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1125.o)
+                              diag.o (CObject::SetName(TDesC8 const *))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1111.o)
+                              diag.o (TDes8::SetLength(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1824.o)
+                              diag.o (CBase::operator new(unsigned int, TLeave))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds944.o)
+                              diag.o (User::QueryVersionSupported(TVersion const &, TVersion const &))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds685.o)
+                              diag.o (User::Leave(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1823.o)
+                              diag.o (CBase::operator new(unsigned int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1861.o)
+                              diag.o (__pure_virtual)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds874.o)
+                              diag.o (CObject::Open(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds201.o)
+                              diag.o (CObject::Close(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds785.o)
+                              diag.o (CObject::Name(void) const)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds534.o)
+                              diag.o (CObject::FullName(void) const)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1733.o)
+                              diag.o (__builtin_delete)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds362.o) (_head_______EPOC32_RELEASE_MARM_REL_EUSER_lib)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o) (________EPOC32_RELEASE_MARM_REL_EUSER_lib_iname)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x10000000                __image_base__=0x10000000
+                0x00000001                __dll__=0x1
+                0x00001000                __section_alignment__=0x1000
+                0x00000200                __file_alignment__=0x200
+                0x00000004                __major_os_version__=0x4
+                0x00000000                __minor_os_version__=0x0
+                0x00000001                __major_image_version__=0x1
+                0x00000000                __minor_image_version__=0x0
+                0x00000004                __major_subsystem_version__=0x4
+                0x00000000                __minor_subsystem_version__=0x0
+                0x00000003                __subsystem__=0x3
+                0x02000000                __size_of_stack_reserve__=0x2000000
+                0x00001000                __size_of_stack_commit__=0x1000
+                0x00100000                __size_of_heap_reserve__=0x100000
+                0x00001000                __size_of_heap_commit__=0x1000
+                0x00000000                __loader_flags__=0x0
+LOAD diag.exp
+LOAD /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o
+LOAD diag.o
+LOAD psi-netbook-ekern.lib
+LOAD /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib
+
+.text           0x10001000      0x600
+ *(.init)
+ *(.text)
+ .text          0x10001000       0x98 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o
+                0x10001064                Dll::FreeTls(void)
+                0x10001070                Dll::InitialiseData(void)
+                0x10001004                Dll::GlobalAlloc(int)
+                0x10001048                Dll::SetTls(void *)
+                0x10001034                Dll::GlobalWrite(int, TDesC8 const &)
+                0x10001088                FileName__3DllRt4TBuf1i256
+                0x10001014                Dll::GlobalAllocated(void)
+                0x10001020                Dll::GlobalRead(int, TDes8 &)
+                0x10001000                _E32Dll
+                0x10001058                Dll::Tls(void)
+                0x1000107c                Dll::FreeData(void)
+ .text          0x10001098      0x18c diag.o
+                0x10001128                DPsiAudioDiagDevice::CreateL(void)
+                0x100011c4                DPsiAudioDiagChannel::DoCancel(int)
+                0x100010b8                DPsiAudioDiagDevice::DPsiAudioDiagDevice(void)
+                0x100011f8                CreateLogicalDevice(void)
+                0x10001184                DPsiAudioDiagChannel::DoCreateL(int, CBase *, TDesC8 const *, TVersion const &)
+                0x10001114                DPsiAudioDiagDevice::GetCaps(TDes8 &) const
+                0x10001100                DPsiAudioDiagDevice::Install(void)
+                0x1000121c                E32Dll(TDllReason)
+                0x10001158                DPsiAudioDiagChannel::DPsiAudioDiagChannel(DLogicalDevice *)
+                0x100011e4                DPsiAudioDiagChannel::DoControl(int, void *, void *)
+                0x100011c8                DPsiAudioDiagChannel::DoRequest(int, void *, void *)
+ .text          0x10001224        0xc psi-netbook-ekern.lib(ds00106.o)
+                0x10001224                DLogicalDevice::DLogicalDevice(void)
+ .text          0x10001230        0xc psi-netbook-ekern.lib(ds00101.o)
+                0x10001230                DLogicalChannel::DLogicalChannel(DLogicalDevice *)
+ .text          0x1000123c        0xc psi-netbook-ekern.lib(ds00098.o)
+                0x1000123c                DLogicalChannel::SetBehaviour(unsigned int)
+ .text          0x10001248        0xc psi-netbook-ekern.lib(ds00090.o)
+                0x10001248                DLogicalChannel::Complete(int, int)
+ .text          0x10001254        0xc psi-netbook-ekern.lib(ds00104.o)
+                0x10001254                DLogicalDevice::Remove(void)
+ .text          0x10001260        0xc psi-netbook-ekern.lib(ds00103.o)
+                0x10001260                DLogicalDevice::QueryVersionSupported(TVersion const &) const
+ .text          0x1000126c        0xc psi-netbook-ekern.lib(ds00102.o)
+                0x1000126c                DLogicalDevice::IsAvailable(int, TDesC8 const *, TDesC8 const *) const
+ .text          0x10001278        0xc psi-netbook-ekern.lib(ds00087.o)
+                0x10001278                DLogicalChannel::Close(void)
+ .text          0x10001284        0xc psi-netbook-ekern.lib(ds00100.o)
+                0x10001284                DLogicalChannel::~DLogicalChannel(void)
+ .text          0x10001290        0xc psi-netbook-ekern.lib(ds00105.o)
+                0x10001290                DLogicalDevice::~DLogicalDevice(void)
+ .text          0x1000129c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds362.o)
+                0x1000129c                UserSvr::DllGlobalAlloc(int, int)
+ .text          0x100012a8        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds363.o)
+                0x100012a8                UserSvr::DllGlobalAllocated(int)
+ .text          0x100012b4        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds364.o)
+                0x100012b4                UserSvr::DllGlobalRead(int, int, TDes8 &)
+ .text          0x100012c0        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds365.o)
+                0x100012c0                UserSvr::DllGlobalWrite(int, int, TDesC8 const &)
+ .text          0x100012cc        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds368.o)
+                0x100012cc                UserSvr::DllSetTls(int, void *)
+ .text          0x100012d8        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds369.o)
+                0x100012d8                UserSvr::DllTls(int)
+ .text          0x100012e4        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds361.o)
+                0x100012e4                UserSvr::DllFreeTls(int)
+ .text          0x100012f0        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds366.o)
+                0x100012f0                UserSvr::DllInitialiseData(int)
+ .text          0x100012fc        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds360.o)
+                0x100012fc                UserSvr::DllFreeData(int)
+ .text          0x10001308        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds359.o)
+                0x10001308                UserSvr::DllFileName(int, TDes8 &)
+ .text          0x10001314        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+                0x10001314                TVersion::TVersion(int, int, int)
+ .text          0x10001320        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1125.o)
+                0x10001320                CObject::SetName(TDesC8 const *)
+ .text          0x1000132c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1111.o)
+                0x1000132c                TDes8::SetLength(int)
+ .text          0x10001338        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1824.o)
+                0x10001338                CBase::operator new(unsigned int, TLeave)
+ .text          0x10001344        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds944.o)
+                0x10001344                User::QueryVersionSupported(TVersion const &, TVersion const &)
+ .text          0x10001350        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds685.o)
+                0x10001350                User::Leave(int)
+ .text          0x1000135c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1823.o)
+                0x1000135c                CBase::operator new(unsigned int)
+ .text          0x10001368        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1861.o)
+                0x10001368                __pure_virtual
+ .text          0x10001374        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds874.o)
+                0x10001374                CObject::Open(void)
+ .text          0x10001380        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds201.o)
+                0x10001380                CObject::Close(void)
+ .text          0x1000138c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds785.o)
+                0x1000138c                CObject::Name(void) const
+ .text          0x10001398        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds534.o)
+                0x10001398                CObject::FullName(void) const
+ .text          0x100013a4        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1733.o)
+                0x100013a4                __builtin_delete
+ *(SORT(.text$*))
+ .text$_._19DPsiAudioDiagDevice
+                0x100013b0       0x28 diag.o
+                0x100013b0                DPsiAudioDiagDevice::~DPsiAudioDiagDevice(void)
+ .text$_._20DPsiAudioDiagChannel
+                0x100013d8       0x28 diag.o
+                0x100013d8                DPsiAudioDiagChannel::~DPsiAudioDiagChannel(void)
+ *(.glue_7t)
+ *(.glue_7)
+                0x10001400                ___CTOR_LIST__=.
+                0x10001400                __CTOR_LIST__=.
+                0x10001400        0x4 LONG 0xffffffff
+ *(.ctors)
+ *(.ctor)
+                0x10001404        0x4 LONG 0x0
+                0x10001408                ___DTOR_LIST__=.
+                0x10001408                __DTOR_LIST__=.
+                0x10001408        0x4 LONG 0xffffffff
+ *(.dtors)
+ *(.dtor)
+                0x1000140c        0x4 LONG 0x0
+ *(.fini)
+ *(.gcc_exc)
+                0x10001410                etext=.
+ *(.gcc_except_table)
+ *(.rdata)
+ .rdata         0x10001410       0x14 diag.o
+ *(SORT(.rdata$*))
+ .rdata$__vt_19DPsiAudioDiagDevice
+                0x10001424       0x38 diag.o
+                0x10001424                DPsiAudioDiagDevice virtual table
+ .rdata$__vt_20DPsiAudioDiagChannel
+                0x1000145c       0x30 diag.o
+                0x1000145c                DPsiAudioDiagChannel virtual table
+ *(.eh_frame)
+
+.data           0x10002000        0x0
+                0x10002000                __data_start__=.
+ *(.data)
+ *(.data2)
+ *(SORT(.data$*))
+                0x10002000                __data_end__=.
+ *(.data_cygwin_nocopy)
+
+.bss            0x10002000        0x0
+                0x10002000                __bss_start__=.
+ *(.bss)
+ *(COMMON)
+                0x10002000                __bss_end__=.
+
+.edata          0x10002000      0x200
+ *(.edata)
+ .edata         0x10002000       0x60 diag.exp
+
+/DISCARD/
+ *(.debug$S)
+ *(.debug$T)
+ *(.debug$F)
+ *(.drectve)
+
+.idata          0x10003000      0x400
+ SORT(*)(.idata$2)
+ .idata$2       0x10003000       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+                0x10003000                _head_______EPOC32_RELEASE_MARM_REL_EUSER_lib
+ .idata$2       0x10003014       0x14 psi-netbook-ekern.lib(dh.o)
+                0x10003014                _head_raw_ekern_lib
+ SORT(*)(.idata$3)
+ .idata$3       0x10003028       0x20 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/edll.o
+                0x10003028                __xdummy
+                0x10003048        0x4 LONG 0x0
+                0x1000304c        0x4 LONG 0x0
+                0x10003050        0x4 LONG 0x0
+                0x10003054        0x4 LONG 0x0
+                0x10003058        0x4 LONG 0x0
+ SORT(*)(.idata$4)
+ .idata$4       0x1000305c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+ .idata$4       0x10003060        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1111.o)
+ .idata$4       0x10003064        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1125.o)
+ .idata$4       0x10003068        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+ .idata$4       0x1000306c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1733.o)
+ .idata$4       0x10003070        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1823.o)
+ .idata$4       0x10003074        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1824.o)
+ .idata$4       0x10003078        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1861.o)
+ .idata$4       0x1000307c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds201.o)
+ .idata$4       0x10003080        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds359.o)
+ .idata$4       0x10003084        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds360.o)
+ .idata$4       0x10003088        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds361.o)
+ .idata$4       0x1000308c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds362.o)
+ .idata$4       0x10003090        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds363.o)
+ .idata$4       0x10003094        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds364.o)
+ .idata$4       0x10003098        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds365.o)
+ .idata$4       0x1000309c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds366.o)
+ .idata$4       0x100030a0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds368.o)
+ .idata$4       0x100030a4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds369.o)
+ .idata$4       0x100030a8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds534.o)
+ .idata$4       0x100030ac        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds685.o)
+ .idata$4       0x100030b0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds785.o)
+ .idata$4       0x100030b4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds874.o)
+ .idata$4       0x100030b8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds944.o)
+ .idata$4       0x100030bc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+ .idata$4       0x100030c0        0x4 psi-netbook-ekern.lib(dh.o)
+ .idata$4       0x100030c4        0x4 psi-netbook-ekern.lib(ds00087.o)
+ .idata$4       0x100030c8        0x4 psi-netbook-ekern.lib(ds00090.o)
+ .idata$4       0x100030cc        0x4 psi-netbook-ekern.lib(ds00098.o)
+ .idata$4       0x100030d0        0x4 psi-netbook-ekern.lib(ds00100.o)
+ .idata$4       0x100030d4        0x4 psi-netbook-ekern.lib(ds00101.o)
+ .idata$4       0x100030d8        0x4 psi-netbook-ekern.lib(ds00102.o)
+ .idata$4       0x100030dc        0x4 psi-netbook-ekern.lib(ds00103.o)
+ .idata$4       0x100030e0        0x4 psi-netbook-ekern.lib(ds00104.o)
+ .idata$4       0x100030e4        0x4 psi-netbook-ekern.lib(ds00105.o)
+ .idata$4       0x100030e8        0x4 psi-netbook-ekern.lib(ds00106.o)
+ .idata$4       0x100030ec        0x4 psi-netbook-ekern.lib(dt.o)
+ SORT(*)(.idata$5)
+ .idata$5       0x100030f0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+ .idata$5       0x100030f4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1111.o)
+                0x100030f4                import stub for TDes8::SetLength(int)
+ .idata$5       0x100030f8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1125.o)
+                0x100030f8                import stub for CObject::SetName(TDesC8 const *)
+ .idata$5       0x100030fc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+                0x100030fc                import stub for TVersion::TVersion(int, int, int)
+ .idata$5       0x10003100        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1733.o)
+                0x10003100                __imp___builtin_delete
+ .idata$5       0x10003104        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1823.o)
+                0x10003104                import stub for CBase::operator new(unsigned int)
+ .idata$5       0x10003108        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1824.o)
+                0x10003108                import stub for CBase::operator new(unsigned int, TLeave)
+ .idata$5       0x1000310c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1861.o)
+                0x1000310c                __imp___pure_virtual
+ .idata$5       0x10003110        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds201.o)
+                0x10003110                import stub for CObject::Close(void)
+ .idata$5       0x10003114        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds359.o)
+                0x10003114                import stub for UserSvr::DllFileName(int, TDes8 &)
+ .idata$5       0x10003118        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds360.o)
+                0x10003118                import stub for UserSvr::DllFreeData(int)
+ .idata$5       0x1000311c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds361.o)
+                0x1000311c                import stub for UserSvr::DllFreeTls(int)
+ .idata$5       0x10003120        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds362.o)
+                0x10003120                import stub for UserSvr::DllGlobalAlloc(int, int)
+ .idata$5       0x10003124        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds363.o)
+                0x10003124                import stub for UserSvr::DllGlobalAllocated(int)
+ .idata$5       0x10003128        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds364.o)
+                0x10003128                import stub for UserSvr::DllGlobalRead(int, int, TDes8 &)
+ .idata$5       0x1000312c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds365.o)
+                0x1000312c                import stub for UserSvr::DllGlobalWrite(int, int, TDesC8 const &)
+ .idata$5       0x10003130        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds366.o)
+                0x10003130                import stub for UserSvr::DllInitialiseData(int)
+ .idata$5       0x10003134        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds368.o)
+                0x10003134                import stub for UserSvr::DllSetTls(int, void *)
+ .idata$5       0x10003138        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds369.o)
+                0x10003138                import stub for UserSvr::DllTls(int)
+ .idata$5       0x1000313c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds534.o)
+                0x1000313c                import stub for CObject::FullName(void) const
+ .idata$5       0x10003140        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds685.o)
+                0x10003140                import stub for User::Leave(int)
+ .idata$5       0x10003144        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds785.o)
+                0x10003144                import stub for CObject::Name(void) const
+ .idata$5       0x10003148        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds874.o)
+                0x10003148                import stub for CObject::Open(void)
+ .idata$5       0x1000314c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds944.o)
+                0x1000314c                import stub for User::QueryVersionSupported(TVersion const &, TVersion const &)
+ .idata$5       0x10003150        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+ .idata$5       0x10003154        0x4 psi-netbook-ekern.lib(dh.o)
+ .idata$5       0x10003158        0x4 psi-netbook-ekern.lib(ds00087.o)
+                0x10003158                import stub for DLogicalChannel::Close(void)
+                0x10003158                import stub for DLogicalChannel::Close(void)
+ .idata$5       0x1000315c        0x4 psi-netbook-ekern.lib(ds00090.o)
+                0x1000315c                import stub for DLogicalChannel::Complete(int, int)
+                0x1000315c                import stub for DLogicalChannel::Complete(int, int)
+ .idata$5       0x10003160        0x4 psi-netbook-ekern.lib(ds00098.o)
+                0x10003160                import stub for DLogicalChannel::SetBehaviour(unsigned int)
+                0x10003160                import stub for DLogicalChannel::SetBehaviour(unsigned int)
+ .idata$5       0x10003164        0x4 psi-netbook-ekern.lib(ds00100.o)
+                0x10003164                __imp__._15DLogicalChannel
+                0x10003164                _imp___._15DLogicalChannel
+ .idata$5       0x10003168        0x4 psi-netbook-ekern.lib(ds00101.o)
+                0x10003168                import stub for DLogicalChannel::DLogicalChannel(DLogicalDevice *)
+                0x10003168                import stub for DLogicalChannel::DLogicalChannel(DLogicalDevice *)
+ .idata$5       0x1000316c        0x4 psi-netbook-ekern.lib(ds00102.o)
+                0x1000316c                import stub for DLogicalDevice::IsAvailable(int, TDesC8 const *, TDesC8 const *) const
+                0x1000316c                import stub for DLogicalDevice::IsAvailable(int, TDesC8 const *, TDesC8 const *) const
+ .idata$5       0x10003170        0x4 psi-netbook-ekern.lib(ds00103.o)
+                0x10003170                import stub for DLogicalDevice::QueryVersionSupported(TVersion const &) const
+                0x10003170                import stub for DLogicalDevice::QueryVersionSupported(TVersion const &) const
+ .idata$5       0x10003174        0x4 psi-netbook-ekern.lib(ds00104.o)
+                0x10003174                import stub for DLogicalDevice::Remove(void)
+                0x10003174                import stub for DLogicalDevice::Remove(void)
+ .idata$5       0x10003178        0x4 psi-netbook-ekern.lib(ds00105.o)
+                0x10003178                _imp___._14DLogicalDevice
+                0x10003178                __imp__._14DLogicalDevice
+ .idata$5       0x1000317c        0x4 psi-netbook-ekern.lib(ds00106.o)
+                0x1000317c                import stub for DLogicalDevice::DLogicalDevice(void)
+                0x1000317c                import stub for DLogicalDevice::DLogicalDevice(void)
+ .idata$5       0x10003180        0x4 psi-netbook-ekern.lib(dt.o)
+ SORT(*)(.idata$6)
+ SORT(*)(.idata$7)
+ .idata$7       0x10003184        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1111.o)
+ .idata$7       0x10003188        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1125.o)
+ .idata$7       0x1000318c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+ .idata$7       0x10003190        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1733.o)
+ .idata$7       0x10003194        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1823.o)
+ .idata$7       0x10003198        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1824.o)
+ .idata$7       0x1000319c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1861.o)
+ .idata$7       0x100031a0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds201.o)
+ .idata$7       0x100031a4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds359.o)
+ .idata$7       0x100031a8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds360.o)
+ .idata$7       0x100031ac        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds361.o)
+ .idata$7       0x100031b0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds362.o)
+ .idata$7       0x100031b4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds363.o)
+ .idata$7       0x100031b8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds364.o)
+ .idata$7       0x100031bc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds365.o)
+ .idata$7       0x100031c0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds366.o)
+ .idata$7       0x100031c4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds368.o)
+ .idata$7       0x100031c8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds369.o)
+ .idata$7       0x100031cc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds534.o)
+ .idata$7       0x100031d0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds685.o)
+ .idata$7       0x100031d4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds785.o)
+ .idata$7       0x100031d8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds874.o)
+ .idata$7       0x100031dc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds944.o)
+ .idata$7       0x100031e0       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+                0x100031e0                ________EPOC32_RELEASE_MARM_REL_EUSER_lib_iname
+ .idata$7       0x100031f4        0x4 psi-netbook-ekern.lib(ds00087.o)
+ .idata$7       0x100031f8        0x4 psi-netbook-ekern.lib(ds00090.o)
+ .idata$7       0x100031fc        0x4 psi-netbook-ekern.lib(ds00098.o)
+ .idata$7       0x10003200        0x4 psi-netbook-ekern.lib(ds00100.o)
+ .idata$7       0x10003204        0x4 psi-netbook-ekern.lib(ds00101.o)
+ .idata$7       0x10003208        0x4 psi-netbook-ekern.lib(ds00102.o)
+ .idata$7       0x1000320c        0x4 psi-netbook-ekern.lib(ds00103.o)
+ .idata$7       0x10003210        0x4 psi-netbook-ekern.lib(ds00104.o)
+ .idata$7       0x10003214        0x4 psi-netbook-ekern.lib(ds00105.o)
+ .idata$7       0x10003218        0x4 psi-netbook-ekern.lib(ds00106.o)
+ .idata$7       0x1000321c       0x14 psi-netbook-ekern.lib(dt.o)
+                0x1000321c                __raw_ekern_lib_iname
+
+.CRT
+ *(SORT(.CRT$*))
+
+.endjunk        0x10004000        0x0
+                0x10004000                end=.
+                0x10004000                _end=.
+                0x10004000                __end__=.
+
+.reloc          0x10004000      0x200
+ *(.reloc)
+ .reloc         0x10004000       0x90 diag.exp
+
+.rsrc
+ *(.rsrc)
+ *(SORT(.rsrc$*))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+OUTPUT(diag.pe epoc-pei-arm-little)

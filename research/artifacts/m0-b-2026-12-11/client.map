@@ -1,0 +1,173 @@
+Archive member included       because of file (symbol)
+
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1594.o)
+                              client.o (MBusDev::MBusDev(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+                              client.o (TVersion::TVersion(int, int, int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds393.o)
+                              client.o (RBusLogicalChannel::DoCreate(TDesC8 const &, TVersion const &, TDesC8 const *, int, TDesC8 const *, TDesC8 const *, TOwnerType))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds389.o)
+                              client.o (RBusLogicalChannel::DoControl(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+                              client.o (RHandleBase::Close(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1594.o) (_head_______EPOC32_RELEASE_MARM_REL_EUSER_lib)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o) (________EPOC32_RELEASE_MARM_REL_EUSER_lib_iname)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00400000                __image_base__=0x400000
+                0x00000000                __dll__=0x0
+                0x00001000                __section_alignment__=0x1000
+                0x00000200                __file_alignment__=0x200
+                0x00000004                __major_os_version__=0x4
+                0x00000000                __minor_os_version__=0x0
+                0x00000001                __major_image_version__=0x1
+                0x00000000                __minor_image_version__=0x0
+                0x00000004                __major_subsystem_version__=0x4
+                0x00000000                __minor_subsystem_version__=0x0
+                0x00000003                __subsystem__=0x3
+                0x02000000                __size_of_stack_reserve__=0x2000000
+                0x00001000                __size_of_stack_commit__=0x1000
+                0x00100000                __size_of_heap_reserve__=0x100000
+                0x00001000                __size_of_heap_commit__=0x1000
+                0x00000000                __loader_flags__=0x0
+LOAD client.exp
+LOAD /psion/epoc_cpp_sdk/epoc32/release/marm/rel/eexe.o
+LOAD client.o
+LOAD /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib
+
+.text           0x00401000      0x200
+ *(.init)
+ *(.text)
+ .text          0x00401000       0x94 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/eexe.o
+                0x00401000                _E32Startup
+ .text          0x00401094       0xac client.o
+                0x00401094                E32Main(void)
+ .text          0x00401140        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1594.o)
+                0x00401140                MBusDev::MBusDev(void)
+ .text          0x0040114c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+                0x0040114c                TVersion::TVersion(int, int, int)
+ .text          0x00401158        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds393.o)
+                0x00401158                RBusLogicalChannel::DoCreate(TDesC8 const &, TVersion const &, TDesC8 const *, int, TDesC8 const *, TDesC8 const *, TOwnerType)
+ .text          0x00401164        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds389.o)
+                0x00401164                RBusLogicalChannel::DoControl(int)
+ .text          0x00401170        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+                0x00401170                RHandleBase::Close(void)
+ *(SORT(.text$*))
+ *(.glue_7t)
+ *(.glue_7)
+                0x0040117c                ___CTOR_LIST__=.
+                0x0040117c                __CTOR_LIST__=.
+                0x0040117c        0x4 LONG 0xffffffff
+ *(.ctors)
+ *(.ctor)
+                0x00401180        0x4 LONG 0x0
+                0x00401184                ___DTOR_LIST__=.
+                0x00401184                __DTOR_LIST__=.
+                0x00401184        0x4 LONG 0xffffffff
+ *(.dtors)
+ *(.dtor)
+                0x00401188        0x4 LONG 0x0
+ *(.fini)
+ *(.gcc_exc)
+                0x0040118c                etext=.
+ *(.gcc_except_table)
+ *(.rdata)
+ .rdata         0x0040118c       0x14 client.o
+ *(SORT(.rdata$*))
+ *(.eh_frame)
+
+.data           0x00402000        0x0
+                0x00402000                __data_start__=.
+ *(.data)
+ *(.data2)
+ *(SORT(.data$*))
+                0x00402000                __data_end__=.
+ *(.data_cygwin_nocopy)
+
+.bss            0x00402000        0x0
+                0x00402000                __bss_start__=.
+ *(.bss)
+ *(COMMON)
+                0x00402000                __bss_end__=.
+
+.edata
+ *(.edata)
+
+/DISCARD/
+ *(.debug$S)
+ *(.debug$T)
+ *(.debug$F)
+ *(.drectve)
+
+.idata          0x00402000      0x200
+ SORT(*)(.idata$2)
+ .idata$2       0x00402000       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+                0x00402000                _head_______EPOC32_RELEASE_MARM_REL_EUSER_lib
+ SORT(*)(.idata$3)
+ .idata$3       0x00402014       0x20 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/eexe.o
+                0x00402034        0x4 LONG 0x0
+                0x00402038        0x4 LONG 0x0
+                0x0040203c        0x4 LONG 0x0
+                0x00402040        0x4 LONG 0x0
+                0x00402044        0x4 LONG 0x0
+ SORT(*)(.idata$4)
+ .idata$4       0x00402048        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+ .idata$4       0x0040204c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1594.o)
+ .idata$4       0x00402050        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+ .idata$4       0x00402054        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+ .idata$4       0x00402058        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds389.o)
+ .idata$4       0x0040205c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds393.o)
+ .idata$4       0x00402060        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+ SORT(*)(.idata$5)
+ .idata$5       0x00402064        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+ .idata$5       0x00402068        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1594.o)
+                0x00402068                import stub for MBusDev::MBusDev(void)
+ .idata$5       0x0040206c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+                0x0040206c                import stub for TVersion::TVersion(int, int, int)
+ .idata$5       0x00402070        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+                0x00402070                import stub for RHandleBase::Close(void)
+ .idata$5       0x00402074        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds389.o)
+                0x00402074                import stub for RBusLogicalChannel::DoControl(int)
+ .idata$5       0x00402078        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds393.o)
+                0x00402078                import stub for RBusLogicalChannel::DoCreate(TDesC8 const &, TVersion const &, TDesC8 const *, int, TDesC8 const *, TDesC8 const *, TOwnerType)
+ .idata$5       0x0040207c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+ SORT(*)(.idata$6)
+ SORT(*)(.idata$7)
+ .idata$7       0x00402080        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1594.o)
+ .idata$7       0x00402084        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1632.o)
+ .idata$7       0x00402088        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+ .idata$7       0x0040208c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds389.o)
+ .idata$7       0x00402090        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds393.o)
+ .idata$7       0x00402094       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+                0x00402094                ________EPOC32_RELEASE_MARM_REL_EUSER_lib_iname
+
+.CRT
+ *(SORT(.CRT$*))
+
+.endjunk        0x00403000        0x0
+                0x00403000                end=.
+                0x00403000                _end=.
+                0x00403000                __end__=.
+
+.reloc          0x00403000      0x200
+ *(.reloc)
+ .reloc         0x00403000       0x18 client.exp
+
+.rsrc
+ *(.rsrc)
+ *(SORT(.rsrc$*))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+OUTPUT(client.pe epoc-pei-arm-little)

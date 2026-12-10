@@ -1,0 +1,563 @@
+{
+  "profiles": [
+    {
+      "build": 450,
+      "rom_sha256": "ff27cf57144a803701ddb7f63682604ad236f50c39caba7b75153a9dbb26cf18",
+      "ldd_vtable": "0x502971a0",
+      "request_entry": "0x5029415c",
+      "submit": "0x50294d30",
+      "pdd_vtable": "0x5029cbcc",
+      "playback_start_pdd_slot_0x4c": "0x50297f60",
+      "playback_stop_pdd_slot_0x50": "0x502980a0",
+      "record_start_pdd_slot_0x68": "0x50298184",
+      "irq_secondary_vtable": "0x5029cc40",
+      "irq_adjustor_thunk": "0x5029883c",
+      "irq_entry": "0x502977f0",
+      "ldd_supply_slot_0x30": "0x502952e8",
+      "ldd_receive_slot_0x34": "0x50295234",
+      "conversion_block": "0x50297aa4",
+      "alaw_table_address": "0x5029c9ca",
+      "alaw_table_rom_offset": "0x29caca",
+      "alaw_table_sha256": "77ae8baceb89e1d3116e5e60b93c75762e5a6ad13a5759b2a1c505beb2f974b5",
+      "native_control_flow_edges": [
+        {
+          "kind": "request 0 to playback submit",
+          "instruction": {
+            "address": "0x5029428c",
+            "rom_offset": "0x29438c",
+            "kind": "ARM branch",
+            "bytes_le": "a7 02 00 eb"
+          },
+          "target": "0x50294d30"
+        },
+        {
+          "kind": "IRQ state 2 to playback guard",
+          "instruction": {
+            "address": "0x50297818",
+            "rom_offset": "0x297918",
+            "kind": "ARM branch",
+            "bytes_le": "57 00 00 0a"
+          },
+          "target": "0x5029797c"
+        },
+        {
+          "kind": "playback guard to FIFO path",
+          "instruction": {
+            "address": "0x50297984",
+            "rom_offset": "0x297a84",
+            "kind": "ARM branch",
+            "bytes_le": "1a 00 00 0a"
+          },
+          "target": "0x502979f4"
+        },
+        {
+          "kind": "recording IRQ clock fill",
+          "instruction": {
+            "address": "0x50297974",
+            "rom_offset": "0x297a74",
+            "kind": "ARM branch",
+            "bytes_le": "74 03 00 eb"
+          },
+          "target": "0x5029874c"
+        },
+        {
+          "kind": "steady-state playback",
+          "instruction": {
+            "address": "0x50297ae8",
+            "rom_offset": "0x297be8",
+            "kind": "ARM branch",
+            "bytes_le": "17 03 00 eb"
+          },
+          "target": "0x5029874c"
+        },
+        {
+          "kind": "playback startup/drain fill",
+          "instruction": {
+            "address": "0x50297b28",
+            "rom_offset": "0x297c28",
+            "kind": "ARM branch",
+            "bytes_le": "07 03 00 eb"
+          },
+          "target": "0x5029874c"
+        },
+        {
+          "kind": "recording startup clock fill",
+          "instruction": {
+            "address": "0x502982a0",
+            "rom_offset": "0x2983a0",
+            "kind": "ARM branch",
+            "bytes_le": "29 01 00 eb"
+          },
+          "target": "0x5029874c"
+        }
+      ],
+      "irq_name": "IrqSerial4Ssp",
+      "irq_name_address": "0x502989ac",
+      "startup_and_teardown_calls": [
+        {
+          "ordinal": 566,
+          "call": {
+            "address": "0x50297fec",
+            "rom_offset": "0x2980ec",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "e8 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502988dc",
+            "rom_offset": "0x2989dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "44 58 01 50"
+          }
+        },
+        {
+          "ordinal": 667,
+          "call": {
+            "address": "0x50298020",
+            "rom_offset": "0x298120",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "96 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502988e0",
+            "rom_offset": "0x2989e0",
+            "kind": "resolved function pointer",
+            "bytes_le": "a0 4a 00 50"
+          }
+        },
+        {
+          "ordinal": 341,
+          "call": {
+            "address": "0x50298030",
+            "rom_offset": "0x298130",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "da 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50298918",
+            "rom_offset": "0x298a18",
+            "kind": "resolved function pointer",
+            "bytes_le": "48 73 00 50"
+          }
+        },
+        {
+          "ordinal": 486,
+          "call": {
+            "address": "0x50298040",
+            "rom_offset": "0x298140",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "d9 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x5029891c",
+            "rom_offset": "0x298a1c",
+            "kind": "resolved function pointer",
+            "bytes_le": "98 74 00 50"
+          }
+        },
+        {
+          "ordinal": 488,
+          "call": {
+            "address": "0x50298048",
+            "rom_offset": "0x298148",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "89 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          }
+        },
+        {
+          "ordinal": 43,
+          "call": {
+            "address": "0x50298058",
+            "rom_offset": "0x298158",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "8b 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          }
+        },
+        {
+          "ordinal": 179,
+          "call": {
+            "address": "0x50298068",
+            "rom_offset": "0x298168",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "d2 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502988c4",
+            "rom_offset": "0x2989c4",
+            "kind": "resolved function pointer",
+            "bytes_le": "10 58 01 50"
+          }
+        },
+        {
+          "ordinal": 169,
+          "call": {
+            "address": "0x50297b58",
+            "rom_offset": "0x297c58",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "bf 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x5029896c",
+            "rom_offset": "0x298a6c",
+            "kind": "resolved function pointer",
+            "bytes_le": "20 58 01 50"
+          }
+        },
+        {
+          "ordinal": 667,
+          "call": {
+            "address": "0x50297b78",
+            "rom_offset": "0x297c78",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "c0 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502988e0",
+            "rom_offset": "0x2989e0",
+            "kind": "resolved function pointer",
+            "bytes_le": "a0 4a 00 50"
+          }
+        },
+        {
+          "ordinal": 488,
+          "call": {
+            "address": "0x50297b80",
+            "rom_offset": "0x297c80",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "bb 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50298924",
+            "rom_offset": "0x298a24",
+            "kind": "resolved function pointer",
+            "bytes_le": "c8 74 00 50"
+          }
+        },
+        {
+          "ordinal": 43,
+          "call": {
+            "address": "0x50297b90",
+            "rom_offset": "0x297c90",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "bd 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502988e4",
+            "rom_offset": "0x2989e4",
+            "kind": "resolved function pointer",
+            "bytes_le": "dc 74 00 50"
+          }
+        },
+        {
+          "ordinal": 407,
+          "call": {
+            "address": "0x50297b98",
+            "rom_offset": "0x297c98",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "b2 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50298944",
+            "rom_offset": "0x298a44",
+            "kind": "resolved function pointer",
+            "bytes_le": "b4 58 01 50"
+          }
+        }
+      ]
+    },
+    {
+      "build": 254,
+      "rom_sha256": "290cf0f2f30b88cb4d4f1eef0cd0783384b1337ac8c834abf45323a6ce611b9e",
+      "ldd_vtable": "0x50293a50",
+      "request_entry": "0x50290a0c",
+      "submit": "0x502915e0",
+      "pdd_vtable": "0x50299480",
+      "playback_start_pdd_slot_0x4c": "0x50294814",
+      "playback_stop_pdd_slot_0x50": "0x50294954",
+      "record_start_pdd_slot_0x68": "0x50294a38",
+      "irq_secondary_vtable": "0x502994f4",
+      "irq_adjustor_thunk": "0x502950f0",
+      "irq_entry": "0x502940a0",
+      "ldd_supply_slot_0x30": "0x50291b98",
+      "ldd_receive_slot_0x34": "0x50291ae4",
+      "conversion_block": "0x50294354",
+      "alaw_table_address": "0x5029927e",
+      "alaw_table_rom_offset": "0x29937e",
+      "alaw_table_sha256": "77ae8baceb89e1d3116e5e60b93c75762e5a6ad13a5759b2a1c505beb2f974b5",
+      "native_control_flow_edges": [
+        {
+          "kind": "request 0 to playback submit",
+          "instruction": {
+            "address": "0x50290b3c",
+            "rom_offset": "0x290c3c",
+            "kind": "ARM branch",
+            "bytes_le": "a7 02 00 eb"
+          },
+          "target": "0x502915e0"
+        },
+        {
+          "kind": "IRQ state 2 to playback guard",
+          "instruction": {
+            "address": "0x502940c8",
+            "rom_offset": "0x2941c8",
+            "kind": "ARM branch",
+            "bytes_le": "57 00 00 0a"
+          },
+          "target": "0x5029422c"
+        },
+        {
+          "kind": "playback guard to FIFO path",
+          "instruction": {
+            "address": "0x50294234",
+            "rom_offset": "0x294334",
+            "kind": "ARM branch",
+            "bytes_le": "1a 00 00 0a"
+          },
+          "target": "0x502942a4"
+        },
+        {
+          "kind": "recording IRQ clock fill",
+          "instruction": {
+            "address": "0x50294224",
+            "rom_offset": "0x294324",
+            "kind": "ARM branch",
+            "bytes_le": "75 03 00 eb"
+          },
+          "target": "0x50295000"
+        },
+        {
+          "kind": "steady-state playback",
+          "instruction": {
+            "address": "0x50294398",
+            "rom_offset": "0x294498",
+            "kind": "ARM branch",
+            "bytes_le": "18 03 00 eb"
+          },
+          "target": "0x50295000"
+        },
+        {
+          "kind": "playback startup/drain fill",
+          "instruction": {
+            "address": "0x502943bc",
+            "rom_offset": "0x2944bc",
+            "kind": "ARM branch",
+            "bytes_le": "0f 03 00 eb"
+          },
+          "target": "0x50295000"
+        },
+        {
+          "kind": "recording startup clock fill",
+          "instruction": {
+            "address": "0x50294b54",
+            "rom_offset": "0x294c54",
+            "kind": "ARM branch",
+            "bytes_le": "29 01 00 eb"
+          },
+          "target": "0x50295000"
+        }
+      ],
+      "irq_name": "IrqSerial4Ssp",
+      "irq_name_address": "0x50295260",
+      "startup_and_teardown_calls": [
+        {
+          "ordinal": 566,
+          "call": {
+            "address": "0x502948a0",
+            "rom_offset": "0x2949a0",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "e8 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50295190",
+            "rom_offset": "0x295290",
+            "kind": "resolved function pointer",
+            "bytes_le": "18 56 01 50"
+          }
+        },
+        {
+          "ordinal": 667,
+          "call": {
+            "address": "0x502948d4",
+            "rom_offset": "0x2949d4",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "96 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50295194",
+            "rom_offset": "0x295294",
+            "kind": "resolved function pointer",
+            "bytes_le": "44 4a 00 50"
+          }
+        },
+        {
+          "ordinal": 341,
+          "call": {
+            "address": "0x502948e4",
+            "rom_offset": "0x2949e4",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "da 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502951cc",
+            "rom_offset": "0x2952cc",
+            "kind": "resolved function pointer",
+            "bytes_le": "08 74 00 50"
+          }
+        },
+        {
+          "ordinal": 486,
+          "call": {
+            "address": "0x502948f4",
+            "rom_offset": "0x2949f4",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "d9 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502951d4",
+            "rom_offset": "0x2952d4",
+            "kind": "resolved function pointer",
+            "bytes_le": "58 75 00 50"
+          }
+        },
+        {
+          "ordinal": 488,
+          "call": {
+            "address": "0x502948fc",
+            "rom_offset": "0x2949fc",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "89 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          }
+        },
+        {
+          "ordinal": 43,
+          "call": {
+            "address": "0x5029490c",
+            "rom_offset": "0x294a0c",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "8b 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          }
+        },
+        {
+          "ordinal": 179,
+          "call": {
+            "address": "0x5029491c",
+            "rom_offset": "0x294a1c",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "d2 01 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50295178",
+            "rom_offset": "0x295278",
+            "kind": "resolved function pointer",
+            "bytes_le": "e4 55 01 50"
+          }
+        },
+        {
+          "ordinal": 169,
+          "call": {
+            "address": "0x502943ec",
+            "rom_offset": "0x2944ec",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "c7 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50295220",
+            "rom_offset": "0x295320",
+            "kind": "resolved function pointer",
+            "bytes_le": "f4 55 01 50"
+          }
+        },
+        {
+          "ordinal": 667,
+          "call": {
+            "address": "0x50294400",
+            "rom_offset": "0x294500",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "cb 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50295194",
+            "rom_offset": "0x295294",
+            "kind": "resolved function pointer",
+            "bytes_le": "44 4a 00 50"
+          }
+        },
+        {
+          "ordinal": 488,
+          "call": {
+            "address": "0x502943f4",
+            "rom_offset": "0x2944f4",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "cb 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502951dc",
+            "rom_offset": "0x2952dc",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 75 00 50"
+          }
+        },
+        {
+          "ordinal": 43,
+          "call": {
+            "address": "0x50294424",
+            "rom_offset": "0x294524",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "c5 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x50295198",
+            "rom_offset": "0x295298",
+            "kind": "resolved function pointer",
+            "bytes_le": "9c 75 00 50"
+          }
+        },
+        {
+          "ordinal": 407,
+          "call": {
+            "address": "0x5029442c",
+            "rom_offset": "0x29452c",
+            "kind": "ARM branch to ROM thunk",
+            "bytes_le": "ba 02 00 eb"
+          },
+          "import_slot": {
+            "address": "0x502951f8",
+            "rom_offset": "0x2952f8",
+            "kind": "resolved function pointer",
+            "bytes_le": "88 56 01 50"
+          }
+        }
+      ]
+    }
+  ],
+  "savaje": {
+    "sha256": "16d724b6ad42723eb39184dbcd39362a982bdda47b345a446d68a4ee678d3a05",
+    "packing_file_offset": "0x3abd4",
+    "packing_bytes_le": "02 39 06 e2 00 00 53 e3 02 39 a0 13 00 30 a0 03 00 00 53 e3 98 31 9f e5 07 28 a0 e1 a2 27 03 e0 04 20 82 13 6c 20 85 e5 74 30 95 e5 06 70 a0 e1 02 00 13 e3 b2 60 d1 e0",
+    "mask_literal_file_offset": "0x3ad88",
+    "mask_literal": "0xfff8"
+  }
+}

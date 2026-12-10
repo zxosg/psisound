@@ -1,0 +1,80 @@
+
+client.pe:     file format epoc-pei-arm-little
+
+Characteristics 0x450e
+	executable
+	line numbers stripped
+	symbols stripped
+	32 bit words
+
+ImageBase		00400000
+SectionAlignment	00001000
+FileAlignment		00000200
+MajorOSystemVersion	4
+MinorOSystemVersion	0
+MajorImageVersion	1
+MinorImageVersion	0
+MajorSubsystemVersion	4
+MinorSubsystemVersion	0
+Reserved1		00000000
+SizeOfImage		00004000
+SizeOfHeaders		00000400
+CheckSum		00000000
+Subsystem		00000003
+DllCharacteristics	00000000
+SizeOfStackReserve	02000000
+SizeOfStackCommit	00001000
+SizeOfHeapReserve	00100000
+SizeOfHeapCommit	00001000
+LoaderFlags		00000000
+NumberOfRvaAndSizes	00000010
+
+The Data Directory
+Entry 0 00000000 00000000 Export Directory [.edata (or where ever we found it)]
+Entry 1 00002000 000000a8 Import Directory [parts of .idata]
+Entry 2 00000000 00000000 Resource Directory [.rsrc]
+Entry 3 00000000 00000000 Exception Directory [.pdata]
+Entry 4 00000000 00000000 Security Directory
+Entry 5 00003000 00000018 Base Relocation Directory [.reloc]
+Entry 6 00000000 00000000 Debug Directory
+Entry 7 00000000 00000000 Description Directory
+Entry 8 00000000 00000000 Special Directory
+Entry 9 00000000 00000000 Thread Storage Directory [.tls]
+Entry a 00000000 00000000 Load Configuration Directory
+Entry b 00000000 00000000 Bound Import Directory
+Entry c 00000000 00000000 Import Address Table Directory
+Entry d 00000000 00000000 Reserved
+Entry e 00000000 00000000 Reserved
+Entry f 00000000 00000000 Reserved
+
+The Import Tables (interpreted .idata section contents)
+ vma:            Hint    Time      Forward  DLL       First
+                 Table   Stamp     Chain    Name      Thunk
+ 00402000	0000204c 00000000 00000000 00002094 00002068
+
+	DLL Name: EUSER[100000c1].DLL
+	vma:  Hint/Ord Member-Name
+	80000747	 1863
+	80000586	 1414
+	800000a4	  164
+	8000073d	 1853
+	80000740	 1856
+	The Import Address Table is identical
+
+ 00402014	00000000 00000000 00000000 00000000 00000000
+
+
+PE File Base Relocations (interpreted .reloc section contents)
+
+Virtual Address: 00001000 Chunk size 24 (0x18) Number of fixups 8
+	reloc    0 offset   8c [108c] HIGHLOW
+	reloc    1 offset   90 [1090] HIGHLOW
+	reloc    2 offset  13c [113c] HIGHLOW
+	reloc    3 offset  148 [1148] HIGHLOW
+	reloc    4 offset  154 [1154] HIGHLOW
+	reloc    5 offset  160 [1160] HIGHLOW
+	reloc    6 offset  16c [116c] HIGHLOW
+	reloc    7 offset  178 [1178] HIGHLOW
+
+private flags = 820: [APCS-32] [floats passed in integer registers] [absolute position] [interworking not supported]
+

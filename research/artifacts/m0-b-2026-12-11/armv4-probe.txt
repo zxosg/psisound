@@ -1,0 +1,25 @@
+
+armv4_probe.o:     file format epoc-pe-arm-little
+
+Disassembly of section .text:
+
+00000000 <CallArmCallback>:
+   0:	e52de004 	str	lr, [sp, -#4]!
+   4:	e1a03000 	mov	r3, r0
+   8:	e1a00001 	mov	r0, r1
+   c:	e1a0e00f 	mov	lr, pc
+  10:	e1a0f003 	mov	pc, r3
+  14:	e2800001 	add	r0, r0, #1	; 0x1
+  18:	e49df004 	ldr	pc, [sp], #4
+
+0000001c <ReadSignedHalfword>:
+  1c:	e1d000f0 	ldrsh	r0, [r0]
+  20:	e1a0f00e 	mov	pc, lr
+
+00000024 <MultiplyWords>:
+  24:	e52d4004 	str	r4, [sp, -#4]!
+  28:	e0843190 	umull	r3, r4, r0, r1
+  2c:	e1a01004 	mov	r1, r4
+  30:	e1a00003 	mov	r0, r3
+  34:	e8bd0010 	ldmia	sp!, {r4}
+  38:	e1a0f00e 	mov	pc, lr

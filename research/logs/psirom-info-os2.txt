@@ -1,0 +1,10 @@
+Image: $PSIROM_ROOT/osImages/netBook/OS 2.IMG
+Size: 10989824 bytes
+Format: EPOCARM ROM wrapper (compact directory)
+ROM data offset: file offset 0x100
+ROM header: file offset 0x180
+ROM version: 1.05 (Build 254)
+Version word: 0x00fe0501
+ROM base: 0x50000000
+Root variant list: file offset 0x1020
+Parsed entries: 399

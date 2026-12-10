@@ -1,0 +1,38 @@
+Apple LLVM version 21.0.0
+ARM words copied from the JSON report into temporary ELF sections via clang --target=arm-none-eabi -march=armv4.
+
+Build 254 caller at ROM offset 0x294324
+50294224: eb000375     	bl	0x50295000 <.text+0xddc> @ imm = #0xdd4
+
+Build 254 stub at ROM offset 0x295100
+50295000: e59fc000     	ldr	r12, [pc]               @ 0x8 <.text+0x8>
+50295004: e59cf000     	ldr	pc, [r12]
+
+Build 254 entry at ROM offset 0x76dc
+500075dc: e59f1000     	ldr	r1, [pc]                @ 0x8 <.text+0x8>
+500075e0: ea008656     	b	0x50028f40 <.text+0x21964> @ imm = #0x21958
+
+Build 254 helper at ROM offset 0x29040
+50028f40: e5810000     	str	r0, [r1]
+50028f44: e1a0f00e     	mov	pc, lr
+stub pointer literal at 0x50295008 (ROM offset 0x295108): d8 51 29 50
+resolved import slot at 0x502951d8 (ROM offset 0x2952d8): dc 75 00 50
+MMIO literal at 0x500075e4 (ROM offset 0x76e4): 6c 70 00 58
+
+Build 450 caller at ROM offset 0x297a74
+50297974: eb000374     	bl	0x5029874c <.text+0xdd8> @ imm = #0xdd0
+
+Build 450 stub at ROM offset 0x29884c
+5029874c: e59fc000     	ldr	r12, [pc]               @ 0x8 <.text+0x8>
+50298750: e59cf000     	ldr	pc, [r12]
+
+Build 450 entry at ROM offset 0x761c
+5000751c: e59f1000     	ldr	r1, [pc]                @ 0x8 <.text+0x8>
+50007520: ea00871b     	b	0x50029194 <.text+0x21c78> @ imm = #0x21c6c
+
+Build 450 helper at ROM offset 0x29294
+50029194: e5810000     	str	r0, [r1]
+50029198: e1a0f00e     	mov	pc, lr
+stub pointer literal at 0x50298754 (ROM offset 0x298854): 20 89 29 50
+resolved import slot at 0x50298920 (ROM offset 0x298a20): 1c 75 00 50
+MMIO literal at 0x50007524 (ROM offset 0x7624): 6c 70 00 58
