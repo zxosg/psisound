@@ -1,0 +1,151 @@
+{
+  "build": 450,
+  "reference_image_sha256": "ff27cf57144a803701ddb7f63682604ad236f50c39caba7b75153a9dbb26cf18",
+  "observed_mapping_base": "0x50000000",
+  "checked_bytes": 14647776,
+  "unmapped_pages": [],
+  "changed_word_count": 13,
+  "changed_word_ranges": [
+    {
+      "start": "0x86fb4",
+      "end_exclusive": "0x86fb8",
+      "entry": "System/Libs/Medata.pdd",
+      "original_words_le": "00093d00",
+      "observed_words_le": "64000000"
+    },
+    {
+      "start": "0x87064",
+      "end_exclusive": "0x87068",
+      "entry": "System/Libs/Medata.pdd",
+      "original_words_le": "00093d00",
+      "observed_words_le": "64000000"
+    },
+    {
+      "start": "0x87c98",
+      "end_exclusive": "0x87c9c",
+      "entry": "System/Libs/Medata.pdd",
+      "original_words_le": "00093d00",
+      "observed_words_le": "64000000"
+    },
+    {
+      "start": "0x87dc4",
+      "end_exclusive": "0x87dc8",
+      "entry": "System/Libs/Medata.pdd",
+      "original_words_le": "00093d00",
+      "observed_words_le": "64000000"
+    },
+    {
+      "start": "0x295258",
+      "end_exclusive": "0x29525c",
+      "entry": "System/Libs/ESound.ldd",
+      "original_words_le": "790300eb",
+      "observed_words_le": "0000a0e1"
+    },
+    {
+      "start": "0x295264",
+      "end_exclusive": "0x29526c",
+      "entry": "System/Libs/ESound.ldd",
+      "original_words_le": "0fe0a0e16cf093e5",
+      "observed_words_le": "0000a0e10000a0e1"
+    },
+    {
+      "start": "0x295278",
+      "end_exclusive": "0x295280",
+      "entry": "System/Libs/ESound.ldd",
+      "original_words_le": "0fe0a0e140f093e5",
+      "observed_words_le": "0000a0e10000a0e1"
+    },
+    {
+      "start": "0x297610",
+      "end_exclusive": "0x297614",
+      "entry": "System/Libs/Esdrv.pdd",
+      "original_words_le": "1000000a",
+      "observed_words_le": "520200eb"
+    },
+    {
+      "start": "0x297fb0",
+      "end_exclusive": "0x297fb4",
+      "entry": "System/Libs/Esdrv.pdd",
+      "original_words_le": "faffff1a",
+      "observed_words_le": "0000a0e1"
+    },
+    {
+      "start": "0x297fc0",
+      "end_exclusive": "0x297fc4",
+      "entry": "System/Libs/Esdrv.pdd",
+      "original_words_le": "f6ffff1a",
+      "observed_words_le": "0000a0e1"
+    },
+    {
+      "start": "0x297fd0",
+      "end_exclusive": "0x297fd4",
+      "entry": "System/Libs/Esdrv.pdd",
+      "original_words_le": "f2ffff1a",
+      "observed_words_le": "0000a0e1"
+    }
+  ],
+  "image_files": [
+    {
+      "entry": "System/Libs/EKern.exe",
+      "offset": "0x3f9c",
+      "size": 164020,
+      "original_sha256": "ae72478c5bf1e44a6c20c4ded1e0fee9f6104f6a6a9a42b7a9265d54a7b3624d",
+      "observed_sha256": "ae72478c5bf1e44a6c20c4ded1e0fee9f6104f6a6a9a42b7a9265d54a7b3624d",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/EUser.dll",
+      "offset": "0x2c070",
+      "size": 182844,
+      "original_sha256": "14072070282579330f5d2e4a487267f3f20edac572ced6d484ac869896c09f52",
+      "observed_sha256": "14072070282579330f5d2e4a487267f3f20edac572ced6d484ac869896c09f52",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/ESound.ldd",
+      "offset": "0x293720",
+      "size": 15060,
+      "original_sha256": "7325a922efbf9f210080b5e048b3edc38e8398045bc44b2b1b51626f04047838",
+      "observed_sha256": "20257e067c109115f4790d91b2682b8eb379b65d3cf891fc3e6717e7c9c9acd7",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/Esdrv.pdd",
+      "offset": "0x297210",
+      "size": 23272,
+      "original_sha256": "54f442963f4c4b5838422159958cc4865a4ff30da49cd667598aaceeaf1e2742",
+      "observed_sha256": "24aba7926464a8b06cad10a606c4920031d27cfcd8cc2276b836f6e218c94bf0",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/Medata.pdd",
+      "offset": "0x86620",
+      "size": 11144,
+      "original_sha256": "bec117b84e97b7bd009ccdcc88dc4975ee556a2bd142509cca5e6e7c65246353",
+      "observed_sha256": "5d16eb260157db6af8f7d9b64971ed04aa876787352588a806482e4019d7d951",
+      "unmapped_pages": []
+    }
+  ],
+  "channel_sharing_and_busy_patch_sites": {
+    "0x128d0": {
+      "original": "0200001a",
+      "observed": "0200001a"
+    },
+    "0x1c2cc": {
+      "original": "0400000a",
+      "observed": "0400000a"
+    },
+    "0x293c04": {
+      "original": "0d00e0e3",
+      "observed": "0d00e0e3"
+    },
+    "0x297fa0": {
+      "original": "0d00e0e3",
+      "observed": "0d00e0e3"
+    },
+    "0x2981ec": {
+      "original": "0d00e0e3",
+      "observed": "0d00e0e3"
+    }
+  }
+}

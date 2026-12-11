@@ -15,8 +15,10 @@
 
 ## Later gates
 
-- M1: operator-run load/open/close/unload of a no-MMIO LDD, with returned logs.
-- M2: read-only native audio/CF baseline.
+All physical criteria apply to the netBook with a reviewed Build 450 running fingerprint. Keep applicable Build 254 strict-emulator tests as compatibility and regression coverage. Emulator runs provide separate results and establish no physical compatibility claim.
+
+- M1: approved fingerprint-only execution and review of the original Build 450 log, followed by separately approved single-cycle and 50-cycle stress of the no-MMIO LDD. Require returned logs, responsiveness and stock audio after each driver stage.
+- M2: read-only native audio/CF baseline on Build 450. A separately reviewed and approved [page-table diagnostic](MMU_MAPPING.md#proposed-m2-read-only-diagnostic) can establish active peripheral translations.
 - M3: selected-backend PIO framing, rate, ownership, and restoration.
 - M4: finite DMA then double-buffered RAM playback, with ownership/cache/wire equivalence evidence.
 - M5 onward: CF stress and streaming only after prior gates pass.

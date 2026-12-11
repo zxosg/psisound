@@ -1,0 +1,254 @@
+UID2: 0x10000073
+UID3: 0x10000168
+translatorVersion: 0x200A minRunVersion: 0x200A
+Source: M1ELaunch.opl
+procTableIdx: 0x0000031B
+opxTableIdx: 0x00000348 count=1
+OPX 0: SYSTEM 0x1000025C v257
+1: SUPERVISOR @ 0x00000022 code=0x00000048 size=0x0000013E line=1
+    Subproc "SAVEACK" offset=0x0012 nargs=2
+    Subproc "LAUNCH" offset=0x001B nargs=3
+    Local "local_0024$" (EString) maxLen=100 directIdx=0x0024
+    maxStack: 8
+    iDataSize: 137 (0x00000089)
+    iTotalTableSize: 17 (0x00000011)
+00000048: 07 [SimpleDirectLeftSideString] 0x0024 (local_0024$)
+0000004B: 2B [ConstantString] "C:\x5CPsiAudioM1\x5C"
+0000005B: 87 [AssignString]
+0000005C: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+0000005F: 2B [ConstantString] "ready.ack"
+0000006A: 4B [AddString]
+0000006B: 4F [StackByteAsWord] 3 (0x03)
+0000006D: 2B [ConstantString] "ready=1"
+00000076: 4F [StackByteAsWord] 13 (0x0D)
+00000078: 57 [CallFunction] 0xC0 (ChrStr)
+0000007A: 4B [AddString]
+0000007B: 4F [StackByteAsWord] 10 (0x0A)
+0000007D: 57 [CallFunction] 0xC0 (ChrStr)
+0000007F: 4B [AddString]
+00000080: 4F [StackByteAsWord] 3 (0x03)
+00000082: 53 [RunProcedure] 0x0012 (name="SAVEACK" nargs=2)
+00000085: 82 [DropFloat]
+00000086: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+00000089: 2B [ConstantString] "stop.req"
+00000093: 4B [AddString]
+00000094: 57 [CallFunction] 0x08 (Exist)
+00000096: 64 [NotInt]
+00000097: 5B [BranchIfFalse] 192 (->00000157)
+0000009A: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+0000009D: 2B [ConstantString] "probe.req"
+000000A8: 4B [AddString]
+000000A9: 57 [CallFunction] 0x08 (Exist)
+000000AB: 5B [BranchIfFalse] 45 (->000000D8)
+000000AE: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+000000B1: 4F [StackByteAsWord] 3 (0x03)
+000000B3: 2B [ConstantString] "probe"
+000000BA: 4F [StackByteAsWord] 3 (0x03)
+000000BC: 2B [ConstantString] "PsiAudioProbe.exe"
+000000CF: 4F [StackByteAsWord] 3 (0x03)
+000000D1: 53 [RunProcedure] 0x001B (name="LAUNCH" nargs=3)
+000000D4: 82 [DropFloat]
+000000D5: BF [GoTo] 124 (->00000151)
+000000D8: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+000000DB: 2B [ConstantString] "once.req"
+000000E5: 4B [AddString]
+000000E6: 57 [CallFunction] 0x08 (Exist)
+000000E8: 5B [BranchIfFalse] 43 (->00000113)
+000000EB: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+000000EE: 4F [StackByteAsWord] 3 (0x03)
+000000F0: 2B [ConstantString] "once"
+000000F6: 4F [StackByteAsWord] 3 (0x03)
+000000F8: 2B [ConstantString] "PsiAudioOnce.exe"
+0000010A: 4F [StackByteAsWord] 3 (0x03)
+0000010C: 53 [RunProcedure] 0x001B (name="LAUNCH" nargs=3)
+0000010F: 82 [DropFloat]
+00000110: BF [GoTo] 65 (->00000151)
+00000113: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+00000116: 2B [ConstantString] "stress.req"
+00000122: 4B [AddString]
+00000123: 57 [CallFunction] 0x08 (Exist)
+00000125: 5B [BranchIfFalse] 44 (->00000151)
+00000128: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+0000012B: 4F [StackByteAsWord] 3 (0x03)
+0000012D: 2B [ConstantString] "stress"
+00000135: 4F [StackByteAsWord] 3 (0x03)
+00000137: 2B [ConstantString] "PsiAudioStress.exe"
+0000014B: 4F [StackByteAsWord] 3 (0x03)
+0000014D: 53 [RunProcedure] 0x001B (name="LAUNCH" nargs=3)
+00000150: 82 [DropFloat]
+00000151: 4F [StackByteAsWord] 5 (0x05)
+00000153: B5 [Pause]
+00000154: BF [GoTo] -206 (->00000086)
+00000157: 03 [SimpleDirectRightSideString] 0x0024 (local_0024$)
+0000015A: 2B [ConstantString] "stopped.ack"
+00000167: 4B [AddString]
+00000168: 4F [StackByteAsWord] 3 (0x03)
+0000016A: 2B [ConstantString] "stopped=1"
+00000175: 4F [StackByteAsWord] 13 (0x0D)
+00000177: 57 [CallFunction] 0xC0 (ChrStr)
+00000179: 4B [AddString]
+0000017A: 4F [StackByteAsWord] 10 (0x0A)
+0000017C: 57 [CallFunction] 0xC0 (ChrStr)
+0000017E: 4B [AddString]
+0000017F: 4F [StackByteAsWord] 3 (0x03)
+00000181: 53 [RunProcedure] 0x0012 (name="SAVEACK" nargs=2)
+00000184: 82 [DropFloat]
+00000185: 76 [ZeroReturnFloat]
+2: LAUNCH @ 0x00000186 code=0x000001B2 size=0x00000110 line=18
+    Subproc "SAVEACK" offset=0x001D nargs=2
+    External "param_1$" (EString) indirectIdx=0x0026
+    External "param_2$" (EString) indirectIdx=0x0028
+    External "param_3$" (EString) indirectIdx=0x002A
+    Global "IOSTAT&" (ELong) directIdx=0x002C
+    Local "local_0037$" (EString) maxLen=180 directIdx=0x0037
+    maxStack: 16
+    iDataSize: 236 (0x000000EC)
+    iTotalTableSize: 20 (0x00000014)
+000001B2: 0B [SimpleInDirectRightSideString] 0x0026 (param_1$)
+000001B5: 0B [SimpleInDirectRightSideString] 0x0028 (param_2$)
+000001B8: 4B [AddString]
+000001B9: 2B [ConstantString] ".req"
+000001BF: 4B [AddString]
+000001C0: A7 [Delete]
+000001C1: 05 [SimpleDirectLeftSideLong] 0x002C (IOSTAT&)
+000001C4: 4F [StackByteAsWord] 0 (0x00)
+000001C6: 7B [IntToLong]
+000001C7: 85 [AssignLong]
+000001C8: B1 [OnErr] 43 (->000001F3)
+000001CB: 05 [SimpleDirectLeftSideLong] 0x0030
+000001CE: 0B [SimpleInDirectRightSideString] 0x0026 (param_1$)
+000001D1: 0B [SimpleInDirectRightSideString] 0x002A (param_3$)
+000001D4: 4B [AddString]
+000001D5: FF [NextOpcodeTable] 18 CallOpxFunc 0 32 (SYSTEM RunExe)
+000001DA: 85 [AssignLong]
+000001DB: 01 [SimpleDirectRightSideLong] 0x0030
+000001DE: 05 [SimpleDirectLeftSideLong] 0x002C (IOSTAT&)
+000001E1: 57 [CallFunction] 0x00 (Addr)
+000001E3: FF [NextOpcodeTable] 18 CallOpxFunc 0 33 (SYSTEM LogonToThread)
+000001E8: 82 [DropFloat]
+000001E9: 05 [SimpleDirectLeftSideLong] 0x002C (IOSTAT&)
+000001EC: 57 [CallFunction] 0x00 (Addr)
+000001EE: FF [NextOpcodeTable] 29 IoWaitStat32 
+000001F0: BF [GoTo] 9 (->000001F9)
+000001F3: 04 [SimpleDirectLeftSideInt] 0x0034
+000001F6: 57 [CallFunction] 0x07 (Err)
+000001F8: 84 [AssignInt]
+000001F9: B1 [OnErr] OFF
+000001FC: 07 [SimpleDirectLeftSideString] 0x0037 (local_0037$)
+000001FF: 2B [ConstantString] "phase="
+00000207: 0B [SimpleInDirectRightSideString] 0x0028 (param_2$)
+0000020A: 4B [AddString]
+0000020B: 4F [StackByteAsWord] 13 (0x0D)
+0000020D: 57 [CallFunction] 0xC0 (ChrStr)
+0000020F: 4B [AddString]
+00000210: 4F [StackByteAsWord] 10 (0x0A)
+00000212: 57 [CallFunction] 0xC0 (ChrStr)
+00000214: 4B [AddString]
+00000215: 87 [AssignString]
+00000216: 07 [SimpleDirectLeftSideString] 0x0037 (local_0037$)
+00000219: 03 [SimpleDirectRightSideString] 0x0037 (local_0037$)
+0000021C: 2B [ConstantString] "thread="
+00000225: 4B [AddString]
+00000226: 01 [SimpleDirectRightSideLong] 0x0030
+00000229: 7D [LongToFloat]
+0000022A: 4F [StackByteAsWord] 16 (0x10)
+0000022C: 57 [CallFunction] 0xCE (NumStr)
+0000022E: 4B [AddString]
+0000022F: 4F [StackByteAsWord] 13 (0x0D)
+00000231: 57 [CallFunction] 0xC0 (ChrStr)
+00000233: 4B [AddString]
+00000234: 4F [StackByteAsWord] 10 (0x0A)
+00000236: 57 [CallFunction] 0xC0 (ChrStr)
+00000238: 4B [AddString]
+00000239: 87 [AssignString]
+0000023A: 07 [SimpleDirectLeftSideString] 0x0037 (local_0037$)
+0000023D: 03 [SimpleDirectRightSideString] 0x0037 (local_0037$)
+00000240: 2B [ConstantString] "launcher_error="
+00000251: 4B [AddString]
+00000252: 00 [SimpleDirectRightSideInt] 0x0034
+00000255: 7C [IntToFloat]
+00000256: 4F [StackByteAsWord] 16 (0x10)
+00000258: 57 [CallFunction] 0xCE (NumStr)
+0000025A: 4B [AddString]
+0000025B: 4F [StackByteAsWord] 13 (0x0D)
+0000025D: 57 [CallFunction] 0xC0 (ChrStr)
+0000025F: 4B [AddString]
+00000260: 4F [StackByteAsWord] 10 (0x0A)
+00000262: 57 [CallFunction] 0xC0 (ChrStr)
+00000264: 4B [AddString]
+00000265: 87 [AssignString]
+00000266: 07 [SimpleDirectLeftSideString] 0x0037 (local_0037$)
+00000269: 03 [SimpleDirectRightSideString] 0x0037 (local_0037$)
+0000026C: 2B [ConstantString] "exit_status="
+0000027A: 4B [AddString]
+0000027B: 01 [SimpleDirectRightSideLong] 0x002C (IOSTAT&)
+0000027E: 7D [LongToFloat]
+0000027F: 4F [StackByteAsWord] 16 (0x10)
+00000281: 57 [CallFunction] 0xCE (NumStr)
+00000283: 4B [AddString]
+00000284: 4F [StackByteAsWord] 13 (0x0D)
+00000286: 57 [CallFunction] 0xC0 (ChrStr)
+00000288: 4B [AddString]
+00000289: 4F [StackByteAsWord] 10 (0x0A)
+0000028B: 57 [CallFunction] 0xC0 (ChrStr)
+0000028D: 4B [AddString]
+0000028E: 87 [AssignString]
+0000028F: 07 [SimpleDirectLeftSideString] 0x0037 (local_0037$)
+00000292: 03 [SimpleDirectRightSideString] 0x0037 (local_0037$)
+00000295: 2B [ConstantString] "end=1"
+0000029C: 4B [AddString]
+0000029D: 4F [StackByteAsWord] 13 (0x0D)
+0000029F: 57 [CallFunction] 0xC0 (ChrStr)
+000002A1: 4B [AddString]
+000002A2: 4F [StackByteAsWord] 10 (0x0A)
+000002A4: 57 [CallFunction] 0xC0 (ChrStr)
+000002A6: 4B [AddString]
+000002A7: 87 [AssignString]
+000002A8: 0B [SimpleInDirectRightSideString] 0x0026 (param_1$)
+000002AB: 0B [SimpleInDirectRightSideString] 0x0028 (param_2$)
+000002AE: 4B [AddString]
+000002AF: 2B [ConstantString] ".ack"
+000002B5: 4B [AddString]
+000002B6: 4F [StackByteAsWord] 3 (0x03)
+000002B8: 03 [SimpleDirectRightSideString] 0x0037 (local_0037$)
+000002BB: 4F [StackByteAsWord] 3 (0x03)
+000002BD: 53 [RunProcedure] 0x001D (name="SAVEACK" nargs=2)
+000002C0: 82 [DropFloat]
+000002C1: 76 [ZeroReturnFloat]
+3: SAVEACK @ 0x000002C2 code=0x000002D9 size=0x00000042 line=40
+    External "param_1$" (EString) indirectIdx=0x0012
+    External "param_2$" (EString) indirectIdx=0x0014
+    Local "local_001B$" (EString) maxLen=180 directIdx=0x001B
+    maxStack: 16
+    iDataSize: 208 (0x000000D0)
+    iTotalTableSize: 0 (0x00000000)
+000002D9: 07 [SimpleDirectLeftSideString] 0x001B (local_001B$)
+000002DC: 0B [SimpleInDirectRightSideString] 0x0014 (param_2$)
+000002DF: 87 [AssignString]
+000002E0: 04 [SimpleDirectLeftSideInt] 0x0018
+000002E3: 04 [SimpleDirectLeftSideInt] 0x0016
+000002E6: 57 [CallFunction] 0x00 (Addr)
+000002E8: 0B [SimpleInDirectRightSideString] 0x0012 (param_1$)
+000002EB: 28 [ConstantInt] 257 (0x0101)
+000002EE: 57 [CallFunction] 0x0D (IoOpen)
+000002F0: 84 [AssignInt]
+000002F1: 00 [SimpleDirectRightSideInt] 0x0018
+000002F4: 4F [StackByteAsWord] 0 (0x00)
+000002F6: 40 [CompareEqualInt]
+000002F7: 5B [BranchIfFalse] 35 (->0000031A)
+000002FA: 04 [SimpleDirectLeftSideInt] 0x0018
+000002FD: 00 [SimpleDirectRightSideInt] 0x0016
+00000300: 07 [SimpleDirectLeftSideString] 0x001B (local_001B$)
+00000303: 57 [CallFunction] 0x1F (SAddr)
+00000305: 4F [StackByteAsWord] 1 (0x01)
+00000307: 7B [IntToLong]
+00000308: 49 [AddLong]
+00000309: 03 [SimpleDirectRightSideString] 0x001B (local_001B$)
+0000030C: 57 [CallFunction] 0x14 (Len)
+0000030E: 57 [CallFunction] 0x0E (IoWrite)
+00000310: 84 [AssignInt]
+00000311: 04 [SimpleDirectLeftSideInt] 0x0018
+00000314: 00 [SimpleDirectRightSideInt] 0x0016
+00000317: 57 [CallFunction] 0x10 (IoClose)
+00000319: 84 [AssignInt]
+0000031A: 76 [ZeroReturnFloat]

@@ -1,0 +1,58 @@
+{
+  "254": {
+    "stock_guest_app_observed": "Data",
+    "app_screen_sha256": "9f0d0206aa5efe5d75aa421c0caef2387586be5767c597d4913624424e8851b6",
+    "guest_app_launch_inputs": [
+      "tap at 20s (78,89)",
+      "tap at 20.20s (78,89)",
+      "Enter at 22s"
+    ],
+    "plp_connected": true,
+    "drive_list": [
+      "C:",
+      "D:",
+      "E:",
+      "F:",
+      "G:",
+      "H:",
+      "I:",
+      "J:",
+      "K:",
+      "Z:"
+    ],
+    "plp_c_drive_marker_round_trip": true,
+    "guest_d_drive_marker_open_error": -18,
+    "plp_test_settings": {
+      "os_timer_multiplier": 1,
+      "kernel_recording_exclusivity_patches": false
+    }
+  },
+  "450": {
+    "stock_guest_app_observed": "Word",
+    "app_screen_sha256": "7fb77051cd0719a07564f7a193430828e7af507a82343d4c6ece70db200f4a8c",
+    "guest_app_launch_inputs": [
+      "tap at 20s (78,89)",
+      "tap at 20.20s (78,89)",
+      "Enter at 22s"
+    ],
+    "plp_connected": true,
+    "drive_list": [
+      "C:",
+      "D:",
+      "E:",
+      "F:",
+      "G:",
+      "H:",
+      "I:",
+      "J:",
+      "K:",
+      "Z:"
+    ],
+    "plp_c_drive_marker_round_trip": true,
+    "guest_d_drive_marker_open_error": -18,
+    "plp_test_settings": {
+      "os_timer_multiplier": 1,
+      "kernel_recording_exclusivity_patches": false
+    }
+  }
+}

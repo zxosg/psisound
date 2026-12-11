@@ -1,0 +1,17 @@
+{
+  "checked_bytes": 2097152,
+  "unmapped_pages": [],
+  "changed_word_count": 2,
+  "patches": [
+    {
+      "offset": "0x5f10c",
+      "original": "403092e5",
+      "observed": "0130a0e3"
+    },
+    {
+      "offset": "0x5f114",
+      "original": "443092e5",
+      "observed": "0130a0e3"
+    }
+  ]
+}

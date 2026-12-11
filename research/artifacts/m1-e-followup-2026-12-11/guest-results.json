@@ -1,0 +1,298 @@
+{
+  "450": {
+    "build": 450,
+    "audioProfile": "verified-450",
+    "gitRevision": "774e230e8f9e9c4cf188b164910f6bb8d54609c6",
+    "harnessSha256": "e50d52e93185c1479d172d1720604d2d90638a2af8bb5897a01baeca33cba3af",
+    "cardSha256": "816679c2413c425fe72a5421a80665e8212e726c06c67e0578ec37f21f983875",
+    "romSha256": "ff27cf57144a803701ddb7f63682604ad236f50c39caba7b75153a9dbb26cf18",
+    "manifest": {
+      "PsiAudioProbe.exe": "f143fbd0e5b74a75bea2133249c784c33adda4bbf17bac778e433cc30495efce",
+      "PsiAudioOnce.exe": "ba9e2c70fe58358a2ac0d51e45baf43c664e8d28e235505ed110bfe19ff20d1f",
+      "PsiAudioStress.exe": "9ddc80f405bbc516b33dd5f4260abb30b769f7281e47b3660577b260de88f1db",
+      "PsiAudioDiag.ldd": "c0b193550522e1c52770678796356c60b269bb13d476b23694433c54b036b729",
+      "M1ELaunch.opo": "851b0c64f5b6225bbc2d59274024087429a08c3fe7b8f1249367785235b40c31"
+    },
+    "phases": {
+      "fingerprint": {
+        "exit": 0,
+        "thread": 51,
+        "freeRamBytes": [],
+        "pass": true
+      },
+      "existing-log": {
+        "exit": -11,
+        "thread": 53,
+        "pass": true
+      },
+      "wrong-ldd": {
+        "exit": -5,
+        "thread": 55,
+        "freeRamBytes": [],
+        "pass": true
+      },
+      "once": {
+        "exit": 0,
+        "thread": 57,
+        "freeRamBytes": [
+          48209920,
+          48209920
+        ],
+        "postUnloadDrives": [
+          "C:",
+          "D:",
+          "E:",
+          "F:",
+          "G:",
+          "H:",
+          "I:",
+          "J:",
+          "K:",
+          "Z:"
+        ],
+        "pass": true
+      },
+      "missing-once": {
+        "exit": -18,
+        "thread": 59,
+        "freeRamBytes": [],
+        "pass": true
+      },
+      "stress": {
+        "exit": 0,
+        "thread": 61,
+        "freeRamBytes": [
+          48193536,
+          48193536,
+          48193536,
+          48193536,
+          48193536,
+          48193536,
+          48193536,
+          48193536,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48189440,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48185344,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48181248,
+          48177152,
+          48177152,
+          48177152,
+          48177152,
+          48177152,
+          48177152,
+          48177152,
+          48177152,
+          48177152,
+          48177152
+        ],
+        "postUnloadDrives": [
+          "C:",
+          "D:",
+          "E:",
+          "F:",
+          "G:",
+          "H:",
+          "I:",
+          "J:",
+          "K:",
+          "Z:"
+        ],
+        "pass": true
+      }
+    },
+    "inertNegativeSha256": "d3579278db8c520ded298e66db3873f5c2d5ba2d1f7d25a068ac68e648619f4a",
+    "finalResponsiveDrives": [
+      "C:",
+      "D:",
+      "E:",
+      "F:",
+      "G:",
+      "H:",
+      "I:",
+      "J:",
+      "K:",
+      "Z:"
+    ],
+    "harnessExit": 0,
+    "referencesUnchanged": true,
+    "harnessTraps": 0,
+    "runtimeMappedRomChangedWords": 13
+  },
+  "254": {
+    "build": 254,
+    "audioProfile": "strict",
+    "gitRevision": "774e230e8f9e9c4cf188b164910f6bb8d54609c6",
+    "harnessSha256": "e50d52e93185c1479d172d1720604d2d90638a2af8bb5897a01baeca33cba3af",
+    "cardSha256": "9a37801f33726b35d605b386b5b58be7bde3a271ca67abbdb5828d42bdeaeb69",
+    "romSha256": "290cf0f2f30b88cb4d4f1eef0cd0783384b1337ac8c834abf45323a6ce611b9e",
+    "manifest": {
+      "PsiAudioProbe.exe": "f143fbd0e5b74a75bea2133249c784c33adda4bbf17bac778e433cc30495efce",
+      "PsiAudioOnce.exe": "ba9e2c70fe58358a2ac0d51e45baf43c664e8d28e235505ed110bfe19ff20d1f",
+      "PsiAudioStress.exe": "9ddc80f405bbc516b33dd5f4260abb30b769f7281e47b3660577b260de88f1db",
+      "PsiAudioDiag.ldd": "c0b193550522e1c52770678796356c60b269bb13d476b23694433c54b036b729",
+      "M1ELaunch.opo": "851b0c64f5b6225bbc2d59274024087429a08c3fe7b8f1249367785235b40c31"
+    },
+    "phases": {
+      "fingerprint": {
+        "exit": 0,
+        "thread": 47,
+        "freeRamBytes": [],
+        "pass": true
+      },
+      "existing-log": {
+        "exit": -11,
+        "thread": 49,
+        "pass": true
+      },
+      "wrong-ldd": {
+        "exit": -5,
+        "thread": 51,
+        "freeRamBytes": [],
+        "pass": true
+      },
+      "once": {
+        "exit": 0,
+        "thread": 53,
+        "freeRamBytes": [
+          53280768,
+          53280768
+        ],
+        "postUnloadDrives": [
+          "C:",
+          "D:",
+          "E:",
+          "F:",
+          "G:",
+          "H:",
+          "I:",
+          "J:",
+          "K:",
+          "Z:"
+        ],
+        "pass": true
+      },
+      "missing-once": {
+        "exit": -18,
+        "thread": 55,
+        "freeRamBytes": [],
+        "pass": true
+      },
+      "stress": {
+        "exit": 0,
+        "thread": 57,
+        "freeRamBytes": [
+          53268480,
+          53268480,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53264384,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53260288,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53256192,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53252096,
+          53248000,
+          53248000,
+          53248000,
+          53248000
+        ],
+        "postUnloadDrives": [
+          "C:",
+          "D:",
+          "E:",
+          "F:",
+          "G:",
+          "H:",
+          "I:",
+          "J:",
+          "K:",
+          "Z:"
+        ],
+        "pass": true
+      }
+    },
+    "inertNegativeSha256": "d3579278db8c520ded298e66db3873f5c2d5ba2d1f7d25a068ac68e648619f4a",
+    "finalResponsiveDrives": [
+      "C:",
+      "D:",
+      "E:",
+      "F:",
+      "G:",
+      "H:",
+      "I:",
+      "J:",
+      "K:",
+      "Z:"
+    ],
+    "harnessExit": 0,
+    "referencesUnchanged": true,
+    "harnessTraps": 0,
+    "runtimeMappedRomChangedWords": 0
+  }
+}

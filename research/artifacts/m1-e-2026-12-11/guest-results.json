@@ -1,0 +1,46 @@
+{
+  "450": {
+    "probe": {
+      "thread": 51,
+      "logon_error": 0,
+      "exit_status": -6,
+      "probe_sha256": "bc254cd2d9bdbc65c4a2c12c4ef340069c43a83dc7b0476bfb6617e9a93abecb",
+      "fingerprint_log_created": false,
+      "harness_traps": 0,
+      "guest_post_probe_responsive": true,
+      "harness_return_code": 0
+    },
+    "existing_log_control": {
+      "thread": 51,
+      "logon_error": 0,
+      "exit_status": -6,
+      "invalid_create": -2,
+      "exclusive_create": 0,
+      "duplicate_create": -32,
+      "sentinel_after_sha256": "c24851935d8bfc8c671dfe9fee36cd4d05668b0d0e9d6cad8e503f409f88872e"
+    },
+    "later_stages": "blocked by missing successful fingerprint record"
+  },
+  "254": {
+    "probe": {
+      "thread": 47,
+      "logon_error": 0,
+      "exit_status": -6,
+      "probe_sha256": "bc254cd2d9bdbc65c4a2c12c4ef340069c43a83dc7b0476bfb6617e9a93abecb",
+      "fingerprint_log_created": false,
+      "harness_traps": 0,
+      "guest_post_probe_responsive": true,
+      "harness_return_code": 0
+    },
+    "existing_log_control": {
+      "thread": 47,
+      "logon_error": 0,
+      "exit_status": -6,
+      "invalid_create": -2,
+      "exclusive_create": 0,
+      "duplicate_create": -32,
+      "sentinel_after_sha256": "c24851935d8bfc8c671dfe9fee36cd4d05668b0d0e9d6cad8e503f409f88872e"
+    },
+    "later_stages": "blocked by missing successful fingerprint record"
+  }
+}

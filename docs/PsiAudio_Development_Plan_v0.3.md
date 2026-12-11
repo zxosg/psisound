@@ -1,6 +1,6 @@
 # PsiAudio — development specification and Codex execution brief
 
-**Version:** 0.3 (M0 execution baseline) | **Date:** 2026-12-10 | **Target:** Psion netBook, EPOC32 ER5, StrongARM SA-1100
+**Version:** 0.3 (M0 execution baseline) | **Date:** 2026-12-10 | **Physical target:** Psion netBook, EPOC32 ER5 1.05 Build 450, StrongARM SA-1100
 
 ## 0. Instructions for Codex
 
@@ -22,6 +22,12 @@ PsiAudio is a standalone installable ER5 sound extension for multimedia applicat
 - Maintain stock audio operation when PsiAudio is not using the hardware. Refuse concurrent ownership safely. Preserve touchscreen, CF/PCMCIA, serial/IR, system power behavior. Initial bring-up can require manual exclusion of native sound, but release must enforce exclusion in the kernel.
 - Optional later legacy PDD or hook: repair stock A-law applications. Do not make it a dependency for new PCM playback. No permanent ROM changes in V1.
 - No automatic start at boot; install/remove by SIS, explicit load and open. Provide recovery instructions before the first privileged test; keep current boot CF and verified RAM/data backup available. A netBook reset may lose unsaved RAM contents.
+
+### Target and acceptance scope
+
+Build 450 is the primary research ROM and the sole physical hardware target. Prioritize its kernel ABI, MMU mappings, SSP ownership, DMA, PCM playback and hardware diagnostics. Physical acceptance at every milestone requires evidence from a netBook with the verified running Build 450 fingerprint. Existing later-stage timing, resource, restoration and capture criteria apply to that target.
+
+Build 254 remains a static cross-check and emulator compatibility and regression target. Retain the applicable strict-emulator tests and report those results separately. No physical Build 254 test is required or credited for acceptance. Avoid Build 254-specific hardware workarounds unless needed by the shared architecture. Emulator results make no claim of physical Build 254 compatibility.
 
 ## 2. Research baseline and local inputs
 
@@ -168,13 +174,21 @@ If any item is FAIL or UNKNOWN, the result is HOLD (or REDESIGN if another route
 
 M0 exit states: **PASS** only when audio-path decision and build/ABI readiness pass; **RESEARCH-ONLY / BLOCKED** when build host, target ROM or required evidence is unavailable, with verified findings, missing inputs and reproducible next steps; **REDESIGN REQUIRED** if another backend is indicated. Never label a research-only result a passed implementation gate. M1 is the first target hardware acceptance gate. M0 confirms readiness to attempt the minimal load test, not successful target loading. Report M0-A and M0-B separately even when their outcomes differ.
 
+#### WP5 — Automated emulator testing
+
+Build the pinned native PsionEmulators harness in a separate checkout and use MAME as an independent source reference. Boot local netBook Builds 450 and 254 on disposable media. Check the original input hashes before and after each run. Record launcher and desktop state, boot and protocol evidence, fault signals and timeouts. Audit the SSP, MCP, DMA, GPIO, IRQ, MMU and cache models, including timer accelerations, simulated hardware responses and in-memory ROM patches. Distinguish the ROM's SSP-style accesses from claims about the physical codec.
+
+Use CompactFlash for boot and investigate both guest media access and Remote Link for application delivery and log retrieval. Prepare the pipeline from isolated Synology build through artifact retrieval, emulator execution and structured result collection. Verify a benign guest launch before considering the diagnostic workflow. Keep stock smoke, diagnostic results and physical device acceptance separate. Document the pinned revision, commands, results, limitations and open work in [docs/EMULATOR.md](EMULATOR.md). This work package does not authorize loading the diagnostic, changing reference ROMs, uploading private inputs or starting physical M1.
+
 ### M1 — Minimal safe LDD
 
-Create or complete a minimal `PsiAudioDiag.ldd` and `PsiAudioTest.exe` (console first). M1 owns all target load/open/close/unload acceptance; M0 build success is not M1 completion. Operator runs the approved package and returns logs. Preflight ROM/board compatibility in user mode before loading; unknown or mismatched target must not attempt the load. Device entry point, version/capabilities request, one harmless deterministic control, close/unload. Rebuild verified kernel import library scoped to target build. Runtime whitelist before invoking private/platform-specific services or MMIO; unknown ROM/device returns `KErrNotSupported`. No hardware register access in M1. Test invalid handles, duplicate open, invalid request, 50 load/open/close/unload cycles, memory baseline and stock audio before/after. Produce SIS or manual test package using verified conventions. Hardware gate must be executed by operator and logs returned.
+Create or complete a minimal `PsiAudioDiag.ldd` and `PsiAudioTest.exe` (console first). M1 owns all target load/open/close/unload acceptance; M0 build success is not M1 completion. The operator runs the Build 450 fingerprint-only stage and returns the original log. Review the exact core-file fingerprint before any driver transfer. Single-cycle and 50-cycle stress each require separate approval and returned logs. Preflight ROM/board compatibility in user mode before loading; unknown or mismatched target must not attempt the load. Device entry point, version/capabilities request, one harmless deterministic control, close/unload. Rebuild verified kernel import library scoped to target build. Runtime whitelist before invoking private/platform-specific services or MMIO; unknown ROM/device returns `KErrNotSupported`. No hardware register access in M1. Test invalid handles, duplicate open, invalid request, 50 load/open/close/unload cycles, memory baseline and stock audio before/after. Produce SIS or manual test package using verified conventions. Hardware gate must be executed by operator and logs returned.
 
 ### M2 — Diagnostics and reproducible stock baseline
 
 Read only documented side-effect-free SSP controls/status, interrupt masks/pending, OS timer, DMA config/status (not SSDR, not clear-on-read/ack registers). Snapshot with timestamps and bounded RAM trace, dump only after playback. Do not install a runtime hook or alter native ISR unless a separate review establishes safe instrumentation. Measure overhead by A/B with tracing off/on. Build native RDevSound baseline using pre-generated RAM sine/silence and a separate CF reader. Log actual buffer config, submitted/played bytes if meaningful, request completion latency, CF read start/end and size, trace timestamps. Sweep both CF slots and 512 B/4 KiB/32 KiB reads; include RAM-only, known problematic movie, and idle. Compare real audio capture or logic analyzer if available. SSSR/periodic polls may miss short gaps; distinguish direct measurement from inference. Optional later ISR-entry instrumentation only after safe ROM-specific hook review. Gate: clean RAM baseline and reproducible CF-related disturbance without diagnostic-induced regression, or document inability to reproduce.
+
+The optional Build 450 read-only page-table snapshot requires its own engineering review and approval. See [MMU mapping](MMU_MAPPING.md#proposed-m2-read-only-diagnostic).
 
 ### M3 — Linear PCM PIO reference
 

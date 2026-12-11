@@ -1,0 +1,123 @@
+{
+  "scope": "Static audit only. Corrected probe candidate; physical execution unapproved.",
+  "binary": {
+    "filename": "PsiAudioProbe.exe",
+    "sha256": "0f97fddb0cc73e9d9dbe0fea1715514b229d7b956ac4955abcfdf14a80e3d093",
+    "uids": [
+      268435578,
+      0,
+      256922371
+    ],
+    "cpu": 8192,
+    "flags": 2,
+    "entry": 0,
+    "text_size": 5748,
+    "export_count": 0,
+    "imports": {
+      "EFSRV[100000bd].DLL": [
+        105,
+        14,
+        121,
+        17,
+        162,
+        170,
+        23,
+        46
+      ],
+      "EUSER[100000c1].DLL": [
+        1220,
+        1310,
+        1360,
+        1369,
+        1413,
+        1637,
+        1,
+        164,
+        189,
+        228,
+        229,
+        413,
+        438,
+        618,
+        804
+      ]
+    }
+  },
+  "probe_has_load_or_unload_import": false,
+  "build_changes": [
+    "Only the RFile::Create argument changes from EFileWrite | EFileShareReadersOnly to EFileWrite | EFileShareExclusive.",
+    "Fingerprint allowlist, hashes, version and fail-closed behavior are identical to the accepted source."
+  ],
+  "accepted_original_sha256": "bc254cd2d9bdbc65c4a2c12c4ef340069c43a83dc7b0476bfb6617e9a93abecb",
+  "rom_profiles": [
+    {
+      "build": 450,
+      "imports": {
+        "EFSRV[100000bd].DLL": {
+          "105": "0x50071208",
+          "14": "0x5006fd14",
+          "121": "0x500712f4",
+          "17": "0x5006fe64",
+          "162": "0x500718d8",
+          "170": "0x50071514",
+          "23": "0x50071228",
+          "46": "0x500718cc"
+        },
+        "EUSER[100000c1].DLL": {
+          "1220": "0x5004f5d4",
+          "1310": "0x50042c3c",
+          "1360": "0x5004f42c",
+          "1369": "0x5004ef64",
+          "1413": "0x5003ca5c",
+          "1637": "0x5004fe30",
+          "1": "0x5004fe00",
+          "164": "0x5003f0ec",
+          "189": "0x5004f468",
+          "228": "0x5004f2a0",
+          "229": "0x5004f2e0",
+          "413": "0x50038124",
+          "438": "0x50039534",
+          "618": "0x5003b5f4",
+          "804": "0x5004eec8"
+        }
+      }
+    },
+    {
+      "build": 254,
+      "imports": {
+        "EFSRV[100000bd].DLL": {
+          "105": "0x50070e68",
+          "14": "0x5006f974",
+          "121": "0x50070f54",
+          "17": "0x5006fac4",
+          "162": "0x50071538",
+          "170": "0x50071174",
+          "23": "0x50070e88",
+          "46": "0x5007152c"
+        },
+        "EUSER[100000c1].DLL": {
+          "1220": "0x5004f328",
+          "1310": "0x50042990",
+          "1360": "0x5004f180",
+          "1369": "0x5004ecb8",
+          "1413": "0x5003c7b0",
+          "1637": "0x5004fb84",
+          "1": "0x5004fb54",
+          "164": "0x5003ee40",
+          "189": "0x5004f1bc",
+          "228": "0x5004eff4",
+          "229": "0x5004f034",
+          "413": "0x50037ea4",
+          "438": "0x500392b4",
+          "618": "0x5003b374",
+          "804": "0x5004ec1c"
+        }
+      }
+    }
+  ],
+  "launcher": {
+    "compiler": "OpoLua 9f90a62d768d3b7df0c6f1dd534ab830d49562f0 using Lua 5.4.8",
+    "sha256": "c520274038ef2a24b119b7cc0eda013de76db413458ca47d73db76eee9bb15fa",
+    "decoded_action": "SYSTEM OPX UID 0x1000025c v0x101 ordinal 32, RunExe of C:\\PsiAudioM1\\PsiAudioProbe.exe"
+  }
+}

@@ -1,0 +1,156 @@
+--- a/core/sa1100.cpp
++++ b/core/sa1100.cpp
+@@ -54,6 +54,42 @@
+ // readLCDIntoBuffer can sample the framebuffer.
+ 
+ namespace SA1100 {
++
++namespace {
++
++bool strictNetBookRom() {
++    return PSION_ENV_BOOL("PSION_NB_STRICT_ROM");
++}
++
++// The legacy recording helpers embed addresses from netBook 1.05(450).
++// Keep them off on every other ROM, including 1.05(254).
++bool isNetBookBuild450(const uint8_t *body, size_t size) {
++    constexpr uint8_t version450[] = {0x01, 0x05, 0xc2, 0x01};
++    return size >= 0x84 && std::memcmp(body + 0x80, version450, sizeof(version450)) == 0;
++}
++
++bool matchesNetBook450AudioWords(const uint8_t *body, size_t size) {
++    struct Word { size_t offset; uint32_t original; };
++    constexpr Word words[] = {
++        {0x295258, 0xeb000379}, {0x295264, 0xe1a0e00f},
++        {0x295268, 0xe593f06c}, {0x295278, 0xe1a0e00f},
++        {0x29527c, 0xe593f040}, {0x297610, 0x0a000010},
++        {0x297fb0, 0x1afffffa}, {0x297fc0, 0x1afffff6},
++        {0x297fd0, 0x1afffff2},
++    };
++    if (!isNetBookBuild450(body, size)) return false;
++    for (const auto &word : words) {
++        if (word.offset + 4 > size) return false;
++        const uint8_t *p = body + word.offset;
++        const uint32_t value = uint32_t(p[0]) | (uint32_t(p[1]) << 8)
++            | (uint32_t(p[2]) << 16) | (uint32_t(p[3]) << 24);
++        if (value != word.original) return false;
++    }
++    return true;
++}
++
++} // namespace
++
+ 
+ // ── Addresses the per-batch hooks watch for ────────────────────────────────
+ //
+@@ -385,33 +421,6 @@
+         bodySize -= rlo;
+     }
+     std::memcpy(ROM, body, std::min(bodySize, sizeof(ROM)));
+-
+-    // Patch the Esdrv open function's SA-1111 gate checks to NOPs
+-    // so the NTimer gets initialized regardless of hardware state.
+-    // The open function at ROM VA 0x50297F60 checks SBI ID, SACR0,
+-    // and SACR1: if any fail, it returns KErrInUse without initializing
+-    // the NTimer.  NOP the three BNE instructions.
+-    //
+-    // Those three offsets are the netBook v1.05(450) OS's, so check that a
+-    // BNE is actually what is there before rewriting it: another netBook
+-    // EPOC image loaded straight as the device ROM (the Quartz build's body
+-    // reaches well past 0x297FD0) has unrelated code at the same addresses,
+-    // and blind-patching it corrupts the image.
+-    if (isNetBookRom_ && !PSION_ENV_CSTR("PSION_NB_NO_OPEN_PATCH")) {
+-        constexpr uint32_t kNOP = 0xE1A00000u;
+-        for (uint32_t off : {0x297FB0u, 0x297FC0u, 0x297FD0u}) {
+-            if (off + 3 < sizeof(ROM)) {
+-                // cond=NE, branch (0x1A......) — the gate's `bne` and nothing
+-                // else.  Anything different belongs to a ROM this patch was
+-                // not written for.
+-                if (ROM[off+3] != 0x1A) continue;
+-                ROM[off+0] = (uint8_t)(kNOP);
+-                ROM[off+1] = (uint8_t)(kNOP >> 8);
+-                ROM[off+2] = (uint8_t)(kNOP >> 16);
+-                ROM[off+3] = (uint8_t)(kNOP >> 24);
+-            }
+-        }
+-    }
+ 
+     // Seed SDRAM bank 1 with a copy of the ROM body. The real netBook
+     // stage-1 bootloader copies the kernel image into bank 1
+@@ -976,7 +985,8 @@
+     // channels simultaneously; our emulator's Sound Server holds its
+     // playback channel open permanently (the codec heartbeat loop
+     // never releases), preventing any recording channel from opening.
+-    if (isNetBookRom_) {
++    if (isNetBookRom_ && !strictNetBookRom() && !PSION_ENV_CSTR("PSION_NB_NO_RECPATCH")
++        && matchesNetBook450AudioWords(ROM, bodySize)) {
+         const uint8_t beqAllow[4] = { 0x04, 0x00, 0x00, 0x0a };  // beq +4
+         const uint8_t bAllow[4]   = { 0x04, 0x00, 0x00, 0xea };  // b   +4
+         if (std::memcmp(ROM + 0x1C2CC, beqAllow, 4) == 0) {
+@@ -3724,6 +3734,7 @@
+ }
+ 
+ MaybeU32 Emulator::readPhysical(uint32_t physAddr, ValueSize valueSize) {
++
+     uint8_t region = (uint8_t)(physAddr >> 24);
+ 
+     // Hot path: V32 SDRAM bank 0 (regions 0xC0-0xC7).  By the time
+@@ -3954,7 +3965,7 @@
+     // spin on a FIFO that never fills, so touch is dead and the battery
+     // channels read as flat.  Leave the descriptor alone here and let
+     // readSsp/writeSsp model the port (see the netpad SSP codec).
+-    if (__builtin_expect(valueSize == V32 && !isNetpad_ &&
++    if (__builtin_expect(valueSize == V32 && !isNetpad_ && !strictNetBookRom() &&
+         (value & 0xFFFFF000u) == 0x80070000u, 0)) {
+         uint8_t r = (uint8_t)(physAddr >> 24);
+         {
+@@ -20328,7 +20339,8 @@
+         // kernel-DFC per-buffer completion, and the real-time recorded-sample
+         // correction.  All gated tightly so non-netBook devices are inert.
+         auto recFixHook = [&]() {
+-            if (!recEdge_ && !recDmaEng_ && !recRateFix_) return;
++            if (strictNetBookRom() || !isNetBookBuild450(ROM, sizeof(ROM))
++                || (!recEdge_ && !recDmaEng_ && !recRateFix_)) return;
+             uint32_t pc = cpu.getRealPC();
+             // ── netBook record-start completion (DEFAULT ON) ────────────────
+             // Drive the ESound LDD channel into ERecording so the kernel's OWN
+@@ -21493,7 +21505,8 @@
+         // image's ROFS file table:
+         //   ESound.ldd: 0x50293720..0x50297210
+         //   Esdrv.pdd:  0x50297210..0x5029CD00
+-        if (isNetBookRom_) {
++        if (isNetBookRom_ && !strictNetBookRom()
++            && isNetBookBuild450(ROM, sizeof(ROM))) {
+             uint32_t pc = cpu.getGPR(15);
+             // Verbose netBook audio tracing (the per-entry Esdrv/ESound logs and
+             // the 1/s REC-STATE snapshot) is gated behind PSION_NB_AUDIO_TRACE.
+@@ -21535,7 +21548,9 @@
+             uint32_t esdrvVtable = isNetBookRom_ ? 0x5029CBCCu : 0x50718800u;
+             bool inEsdrv  = (pc >= esdrvLo && pc < esdrvHi);
+             bool inEsound = (pc >= esoundLo && pc < esoundHi);
+-            if (inEsdrv && !prevTickInEsdrv_) {
++            if (inEsdrv && !prevTickInEsdrv_
++                && (esdrvPcSeen_ || (matchesNetBook450AudioWords(ROM, sizeof(ROM))
++                    && matchesNetBook450AudioWords(RAM2, sizeof(RAM2))))) {
+                 // On each Esdrv entry, try to find the Esdrv channel
+                 // and clear its NTimer "uninitialized" flag (0xFF at
+                 // +0x08).  This must happen BEFORE the start-recording
+@@ -28596,7 +28611,7 @@
+     // 4 s/sector.  The patch lives here (not loadROM) because the netBook OS
+     // arrives via this DMA handoff, not a direct ROM load.  Default-on; kill
+     // switch PSION_NB_NO_NATIVE_CF; tune via PSION_NB_CF_TIMEOUT_US.
+-    if (!PSION_ENV_BOOL("PSION_NB_NO_NATIVE_CF")) {
++    if (!strictNetBookRom() && !PSION_ENV_BOOL("PSION_NB_NO_NATIVE_CF")) {
+         constexpr uint32_t kOld = 0x003D0900u;     // 4,000,000 us = 4.000 s
+         uint32_t kNew = 100u;                      // 100 us — floors at ~1 tick
+         if (const char* ov = PSION_ENV_CSTR("PSION_NB_CF_TIMEOUT_US"))
+@@ -28790,7 +28805,8 @@
+     // splash.  Verified empirically: gating these off makes the netBook
+     // reboot-loop to the splash instead of progressing.  Set
+     // PSION_NB_NO_RECPATCH=1 to skip them for that diagnostic.
+-    if (PSION_ENV_CSTR("PSION_NB_NO_RECPATCH") == nullptr) {
++    if (!strictNetBookRom() && !PSION_ENV_CSTR("PSION_NB_NO_RECPATCH")
++        && matchesNetBook450AudioWords(ROM, bodySize)) {
+         const uint8_t beqAllow[4] = { 0x04, 0x00, 0x00, 0x0a };
+         const uint8_t bAllow[4]   = { 0x04, 0x00, 0x00, 0xea };
+         std::fprintf(stderr, "[patch] netBook OS: bodySize=%zu checking RAM2+0x1C2CC: %02x %02x %02x %02x\n",

@@ -1,0 +1,336 @@
+Archive member included       because of file (symbol)
+
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds115.o)
+                              PsiAudioProbe.o (RFile::Open(RFs &, TDesC8 const &, unsigned int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds178.o)
+                              PsiAudioProbe.o (RFile::Size(int &) const)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds132.o)
+                              PsiAudioProbe.o (RFile::Read(TDes8 &, int) const)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds13.o)
+                              PsiAudioProbe.o (RFsBase::Close(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds186.o)
+                              PsiAudioProbe.o (RFile::Write(TDesC8 const &))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds45.o)
+                              PsiAudioProbe.o (RFile::Flush(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds16.o)
+                              PsiAudioProbe.o (RFs::Connect(int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds22.o)
+                              PsiAudioProbe.o (RFile::Create(RFs &, TDesC8 const &, unsigned int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dh.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds115.o) (_head_______EPOC32_RELEASE_MARM_REL_EFSRV_lib)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dt.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dh.o) (________EPOC32_RELEASE_MARM_REL_EFSRV_lib_iname)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1419.o)
+                              PsiAudioProbe.o (TDes8::Zero(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1518.o)
+                              PsiAudioProbe.o (RSubSessionBase::RSubSessionBase(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1570.o)
+                              PsiAudioProbe.o (TDesC8::TDesC8(int, int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds934.o)
+                              PsiAudioProbe.o (TDesC8::Ptr(void) const)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds266.o)
+                              PsiAudioProbe.o (TDes8::Copy(unsigned char const *, int))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1631.o)
+                              PsiAudioProbe.o (TVersion::TVersion(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds736.o)
+                              PsiAudioProbe.o (UserHal::MachineInfo(TDes8 &))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1579.o)
+                              PsiAudioProbe.o (TPtrC8::TPtrC8(unsigned char const *))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds518.o)
+                              PsiAudioProbe.o (TDes8::Format(TRefByValue<TDesC8 const>,...))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds267.o)
+                              PsiAudioProbe.o (TDes8::Copy(TDesC8 const &))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds480.o)
+                              PsiAudioProbe.o (TDesC8::FindF(TDesC8 const &) const)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds221.o)
+                              PsiAudioProbe.o (TDesC8::Compare(TDesC8 const &) const)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+                              PsiAudioProbe.o (RHandleBase::Close(void))
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1873.o)
+                              PsiAudioProbe.o (memcpy)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1874.o)
+                              PsiAudioProbe.o (memset)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1419.o) (_head_______EPOC32_RELEASE_MARM_REL_EUSER_lib)
+/psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+                              /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o) (________EPOC32_RELEASE_MARM_REL_EUSER_lib_iname)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00400000                __image_base__=0x400000
+                0x00000000                __dll__=0x0
+                0x00001000                __section_alignment__=0x1000
+                0x00000200                __file_alignment__=0x200
+                0x00000004                __major_os_version__=0x4
+                0x00000000                __minor_os_version__=0x0
+                0x00000001                __major_image_version__=0x1
+                0x00000000                __minor_image_version__=0x0
+                0x00000004                __major_subsystem_version__=0x4
+                0x00000000                __minor_subsystem_version__=0x0
+                0x00000003                __subsystem__=0x3
+                0x02000000                __size_of_stack_reserve__=0x2000000
+                0x00001000                __size_of_stack_commit__=0x1000
+                0x00100000                __size_of_heap_reserve__=0x100000
+                0x00001000                __size_of_heap_commit__=0x1000
+                0x00000000                __loader_flags__=0x0
+LOAD PsiAudioProbe.exp
+LOAD /psion/epoc_cpp_sdk/epoc32/release/marm/rel/eexe.o
+LOAD PsiAudioProbe.o
+LOAD /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib
+LOAD /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib
+
+.text           0x00401000     0x1800
+ *(.init)
+ *(.text)
+ .text          0x00401000       0x94 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/eexe.o
+                0x00401000                _E32Startup
+ .text          0x00401094      0xdb8 PsiAudioProbe.o
+                0x00401c54                E32Main(void)
+ .text          0x00401e4c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds115.o)
+                0x00401e4c                RFile::Open(RFs &, TDesC8 const &, unsigned int)
+ .text          0x00401e58        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds178.o)
+                0x00401e58                RFile::Size(int &) const
+ .text          0x00401e64        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds132.o)
+                0x00401e64                RFile::Read(TDes8 &, int) const
+ .text          0x00401e70        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds13.o)
+                0x00401e70                RFsBase::Close(void)
+ .text          0x00401e7c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds186.o)
+                0x00401e7c                RFile::Write(TDesC8 const &)
+ .text          0x00401e88        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds45.o)
+                0x00401e88                RFile::Flush(void)
+ .text          0x00401e94        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds16.o)
+                0x00401e94                RFs::Connect(int)
+ .text          0x00401ea0        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds22.o)
+                0x00401ea0                RFile::Create(RFs &, TDesC8 const &, unsigned int)
+ .text          0x00401eac        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1419.o)
+                0x00401eac                TDes8::Zero(void)
+ .text          0x00401eb8        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1518.o)
+                0x00401eb8                RSubSessionBase::RSubSessionBase(void)
+ .text          0x00401ec4        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1570.o)
+                0x00401ec4                TDesC8::TDesC8(int, int)
+ .text          0x00401ed0        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds934.o)
+                0x00401ed0                TDesC8::Ptr(void) const
+ .text          0x00401edc        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds266.o)
+                0x00401edc                TDes8::Copy(unsigned char const *, int)
+ .text          0x00401ee8        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1631.o)
+                0x00401ee8                TVersion::TVersion(void)
+ .text          0x00401ef4        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds736.o)
+                0x00401ef4                UserHal::MachineInfo(TDes8 &)
+ .text          0x00401f00        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1579.o)
+                0x00401f00                TPtrC8::TPtrC8(unsigned char const *)
+ .text          0x00401f0c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds518.o)
+                0x00401f0c                TDes8::Format(TRefByValue<TDesC8 const>,...)
+ .text          0x00401f18        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds267.o)
+                0x00401f18                TDes8::Copy(TDesC8 const &)
+ .text          0x00401f24        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds480.o)
+                0x00401f24                TDesC8::FindF(TDesC8 const &) const
+ .text          0x00401f30        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds221.o)
+                0x00401f30                TDesC8::Compare(TDesC8 const &) const
+ .text          0x00401f3c        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+                0x00401f3c                RHandleBase::Close(void)
+ .text          0x00401f48        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1873.o)
+                0x00401f48                memcpy
+ .text          0x00401f54        0xc /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1874.o)
+                0x00401f54                memset
+ *(SORT(.text$*))
+ .text$Compress__6Sha256
+                0x00401f60      0x1c0 PsiAudioProbe.o
+                0x00401f60                Sha256::Compress(void)
+ .text$Hex__6Sha256PUc
+                0x00402120      0x160 PsiAudioProbe.o
+                0x00402120                Sha256::Hex(unsigned char *)
+ *(.glue_7t)
+ *(.glue_7)
+                0x00402280                ___CTOR_LIST__=.
+                0x00402280                __CTOR_LIST__=.
+                0x00402280        0x4 LONG 0xffffffff
+ *(.ctors)
+ *(.ctor)
+                0x00402284        0x4 LONG 0x0
+                0x00402288                ___DTOR_LIST__=.
+                0x00402288                __DTOR_LIST__=.
+                0x00402288        0x4 LONG 0xffffffff
+ *(.dtors)
+ *(.dtor)
+                0x0040228c        0x4 LONG 0x0
+ *(.fini)
+ *(.gcc_exc)
+                0x00402290                etext=.
+ *(.gcc_except_table)
+ *(.rdata)
+ .rdata         0x00402290      0x3e8 PsiAudioProbe.o
+ *(SORT(.rdata$*))
+ *(.eh_frame)
+
+.data           0x00403000        0x0
+                0x00403000                __data_start__=.
+ *(.data)
+ *(.data2)
+ *(SORT(.data$*))
+                0x00403000                __data_end__=.
+ *(.data_cygwin_nocopy)
+
+.bss            0x00403000        0x0
+                0x00403000                __bss_start__=.
+ *(.bss)
+ *(COMMON)
+                0x00403000                __bss_end__=.
+
+.edata
+ *(.edata)
+
+/DISCARD/
+ *(.debug$S)
+ *(.debug$T)
+ *(.debug$F)
+ *(.drectve)
+
+.idata          0x00403000      0x200
+ SORT(*)(.idata$2)
+ .idata$2       0x00403000       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dh.o)
+                0x00403000                _head_______EPOC32_RELEASE_MARM_REL_EFSRV_lib
+ .idata$2       0x00403014       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+                0x00403014                _head_______EPOC32_RELEASE_MARM_REL_EUSER_lib
+ SORT(*)(.idata$3)
+ .idata$3       0x00403028       0x20 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/eexe.o
+                0x00403048        0x4 LONG 0x0
+                0x0040304c        0x4 LONG 0x0
+                0x00403050        0x4 LONG 0x0
+                0x00403054        0x4 LONG 0x0
+                0x00403058        0x4 LONG 0x0
+ SORT(*)(.idata$4)
+ .idata$4       0x0040305c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dh.o)
+ .idata$4       0x00403060        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds115.o)
+ .idata$4       0x00403064        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds13.o)
+ .idata$4       0x00403068        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds132.o)
+ .idata$4       0x0040306c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds16.o)
+ .idata$4       0x00403070        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds178.o)
+ .idata$4       0x00403074        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds186.o)
+ .idata$4       0x00403078        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds22.o)
+ .idata$4       0x0040307c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds45.o)
+ .idata$4       0x00403080        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dt.o)
+ .idata$4       0x00403084        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+ .idata$4       0x00403088        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1419.o)
+ .idata$4       0x0040308c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1518.o)
+ .idata$4       0x00403090        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1570.o)
+ .idata$4       0x00403094        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1579.o)
+ .idata$4       0x00403098        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1631.o)
+ .idata$4       0x0040309c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1873.o)
+ .idata$4       0x004030a0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1874.o)
+ .idata$4       0x004030a4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+ .idata$4       0x004030a8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds221.o)
+ .idata$4       0x004030ac        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds266.o)
+ .idata$4       0x004030b0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds267.o)
+ .idata$4       0x004030b4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds480.o)
+ .idata$4       0x004030b8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds518.o)
+ .idata$4       0x004030bc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds736.o)
+ .idata$4       0x004030c0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds934.o)
+ .idata$4       0x004030c4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+ SORT(*)(.idata$5)
+ .idata$5       0x004030c8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dh.o)
+ .idata$5       0x004030cc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds115.o)
+                0x004030cc                import stub for RFile::Open(RFs &, TDesC8 const &, unsigned int)
+ .idata$5       0x004030d0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds13.o)
+                0x004030d0                import stub for RFsBase::Close(void)
+ .idata$5       0x004030d4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds132.o)
+                0x004030d4                import stub for RFile::Read(TDes8 &, int) const
+ .idata$5       0x004030d8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds16.o)
+                0x004030d8                import stub for RFs::Connect(int)
+ .idata$5       0x004030dc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds178.o)
+                0x004030dc                import stub for RFile::Size(int &) const
+ .idata$5       0x004030e0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds186.o)
+                0x004030e0                import stub for RFile::Write(TDesC8 const &)
+ .idata$5       0x004030e4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds22.o)
+                0x004030e4                import stub for RFile::Create(RFs &, TDesC8 const &, unsigned int)
+ .idata$5       0x004030e8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds45.o)
+                0x004030e8                import stub for RFile::Flush(void)
+ .idata$5       0x004030ec        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dt.o)
+ .idata$5       0x004030f0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dh.o)
+ .idata$5       0x004030f4        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1419.o)
+                0x004030f4                import stub for TDes8::Zero(void)
+ .idata$5       0x004030f8        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1518.o)
+                0x004030f8                import stub for RSubSessionBase::RSubSessionBase(void)
+ .idata$5       0x004030fc        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1570.o)
+                0x004030fc                import stub for TDesC8::TDesC8(int, int)
+ .idata$5       0x00403100        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1579.o)
+                0x00403100                import stub for TPtrC8::TPtrC8(unsigned char const *)
+ .idata$5       0x00403104        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1631.o)
+                0x00403104                import stub for TVersion::TVersion(void)
+ .idata$5       0x00403108        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1873.o)
+                0x00403108                __imp_memcpy
+ .idata$5       0x0040310c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1874.o)
+                0x0040310c                __imp_memset
+ .idata$5       0x00403110        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+                0x00403110                import stub for RHandleBase::Close(void)
+ .idata$5       0x00403114        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds221.o)
+                0x00403114                import stub for TDesC8::Compare(TDesC8 const &) const
+ .idata$5       0x00403118        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds266.o)
+                0x00403118                import stub for TDes8::Copy(unsigned char const *, int)
+ .idata$5       0x0040311c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds267.o)
+                0x0040311c                import stub for TDes8::Copy(TDesC8 const &)
+ .idata$5       0x00403120        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds480.o)
+                0x00403120                import stub for TDesC8::FindF(TDesC8 const &) const
+ .idata$5       0x00403124        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds518.o)
+                0x00403124                import stub for TDes8::Format(TRefByValue<TDesC8 const>,...)
+ .idata$5       0x00403128        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds736.o)
+                0x00403128                import stub for UserHal::MachineInfo(TDes8 &)
+ .idata$5       0x0040312c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds934.o)
+                0x0040312c                import stub for TDesC8::Ptr(void) const
+ .idata$5       0x00403130        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+ SORT(*)(.idata$6)
+ SORT(*)(.idata$7)
+ .idata$7       0x00403134        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds115.o)
+ .idata$7       0x00403138        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds13.o)
+ .idata$7       0x0040313c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds132.o)
+ .idata$7       0x00403140        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds16.o)
+ .idata$7       0x00403144        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds178.o)
+ .idata$7       0x00403148        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds186.o)
+ .idata$7       0x0040314c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds22.o)
+ .idata$7       0x00403150        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(ds45.o)
+ .idata$7       0x00403154       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/efsrv.lib(dt.o)
+                0x00403154                ________EPOC32_RELEASE_MARM_REL_EFSRV_lib_iname
+ .idata$7       0x00403168        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1419.o)
+ .idata$7       0x0040316c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1518.o)
+ .idata$7       0x00403170        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1570.o)
+ .idata$7       0x00403174        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1579.o)
+ .idata$7       0x00403178        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1631.o)
+ .idata$7       0x0040317c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1873.o)
+ .idata$7       0x00403180        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds1874.o)
+ .idata$7       0x00403184        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds195.o)
+ .idata$7       0x00403188        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds221.o)
+ .idata$7       0x0040318c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds266.o)
+ .idata$7       0x00403190        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds267.o)
+ .idata$7       0x00403194        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds480.o)
+ .idata$7       0x00403198        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds518.o)
+ .idata$7       0x0040319c        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds736.o)
+ .idata$7       0x004031a0        0x4 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(ds934.o)
+ .idata$7       0x004031a4       0x14 /psion/epoc_cpp_sdk/epoc32/release/marm/rel/euser.lib(dt.o)
+                0x004031a4                ________EPOC32_RELEASE_MARM_REL_EUSER_lib_iname
+
+.CRT
+ *(SORT(.CRT$*))
+
+.endjunk        0x00404000        0x0
+                0x00404000                end=.
+                0x00404000                _end=.
+                0x00404000                __end__=.
+
+.reloc          0x00404000      0x200
+ *(.reloc)
+ .reloc         0x00404000       0x80 PsiAudioProbe.exp
+
+.rsrc
+ *(.rsrc)
+ *(SORT(.rsrc$*))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+OUTPUT(PsiAudioProbe.pe epoc-pei-arm-little)

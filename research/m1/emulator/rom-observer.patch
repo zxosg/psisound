@@ -1,0 +1,33 @@
+--- a/harness/run.cpp
++++ b/harness/run.cpp
+@@ -2030,6 +2030,30 @@
+         }
+     }
+ 
++
++    // Observe the active OS mapping after the run. Writes are host scratch only.
++    if (const char *bytes = std::getenv("PSIAUDIO_M1E_ROM_BYTES")) {
++        const auto limit = std::strtoul(bytes, nullptr, 10);
++        if (limit == 0 || limit > 0x1000000) return 2;
++        FILE *rom = std::fopen("m1e-runtime-rom.bin", "wb");
++        FILE *holes = std::fopen("m1e-unmapped-pages.txt", "w");
++        if (!rom || !holes) return 2;
++        uint8_t page[4096];
++        for (size_t offset = 0; offset < limit; offset += sizeof(page)) {
++            bool unmapped = false;
++            const size_t count = std::min(sizeof(page), limit - offset);
++            for (size_t i = 0; i < count; i += 4) {
++                auto word = emu->readVirtualDebug(0x50000000u + offset + i, ARM710::V32);
++                if (!word) unmapped = true;
++                const uint32_t v = word.value_or(0xFFFFFFFFu);
++                for (int b = 0; b < 4; ++b) page[i + b] = uint8_t(v >> (8 * b));
++            }
++            if (unmapped) std::fprintf(holes, "%08zx\n", offset);
++            if (std::fwrite(page, 1, count, rom) != count) return 2;
++        }
++        std::fclose(rom);
++        std::fclose(holes);
++    }
+     if (serialSockFd >= 0) ::close(serialSockFd);
+     if (g_logFile) std::fclose(g_logFile);
+     delete emu;

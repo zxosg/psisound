@@ -1,0 +1,73 @@
+{
+  "build": 254,
+  "reference_image_sha256": "290cf0f2f30b88cb4d4f1eef0cd0783384b1337ac8c834abf45323a6ce611b9e",
+  "observed_mapping_base": "0x50000000",
+  "checked_bytes": 10989568,
+  "unmapped_pages": [],
+  "changed_word_count": 0,
+  "changed_word_ranges": [],
+  "image_files": [
+    {
+      "entry": "System/Libs/EKern.exe",
+      "offset": "0x3420",
+      "size": 166304,
+      "original_sha256": "a2d15f4e3e75284aabc2ec9063afc48df7792938e2c4cdd500dc12d845b2a6b4",
+      "observed_sha256": "a2d15f4e3e75284aabc2ec9063afc48df7792938e2c4cdd500dc12d845b2a6b4",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/EUser.dll",
+      "offset": "0x2bde0",
+      "size": 182808,
+      "original_sha256": "e61038d812a7a71bb41d5bf5f070d00bdad5770f4b9b81a4784d74c8cedd0e99",
+      "observed_sha256": "e61038d812a7a71bb41d5bf5f070d00bdad5770f4b9b81a4784d74c8cedd0e99",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/ESound.ldd",
+      "offset": "0x28ffd0",
+      "size": 15060,
+      "original_sha256": "d4471c6cf26daf3b9d2dd361f48b2d40a42ccd16bcc955ce9b103a177423193e",
+      "observed_sha256": "d4471c6cf26daf3b9d2dd361f48b2d40a42ccd16bcc955ce9b103a177423193e",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/Esdrv.pdd",
+      "offset": "0x293ac0",
+      "size": 23276,
+      "original_sha256": "d54fe76092789e267b911052ed3763571d222f53fb9f4499309b04db83c5a15c",
+      "observed_sha256": "d54fe76092789e267b911052ed3763571d222f53fb9f4499309b04db83c5a15c",
+      "unmapped_pages": []
+    },
+    {
+      "entry": "System/Libs/Medata.pdd",
+      "offset": "0x86280",
+      "size": 11132,
+      "original_sha256": "f09fe1b47b7711e275442b260d1e191bb6995d4ff59a5664bd0a381292be0686",
+      "observed_sha256": "f09fe1b47b7711e275442b260d1e191bb6995d4ff59a5664bd0a381292be0686",
+      "unmapped_pages": []
+    }
+  ],
+  "channel_sharing_and_busy_patch_sites": {
+    "0x128d0": {
+      "original": "f51300eb",
+      "observed": "f51300eb"
+    },
+    "0x1c2cc": {
+      "original": "0f3200eb",
+      "observed": "0f3200eb"
+    },
+    "0x293c04": {
+      "original": "00952950",
+      "observed": "00952950"
+    },
+    "0x297fa0": {
+      "original": "27272727",
+      "observed": "27272727"
+    },
+    "0x2981ec": {
+      "original": "25252525",
+      "observed": "25252525"
+    }
+  }
+}

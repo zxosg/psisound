@@ -1,0 +1,49 @@
+INCLUDE "SYSTEM.OXH"
+PROC Supervisor:
+  LOCAL path$(100)
+  path$="C:\PsiAudioM1\"
+  SaveAck:(path$+"ready.ack","ready=1"+CHR$(13)+CHR$(10))
+  WHILE NOT EXIST(path$+"stop.req")
+    IF EXIST(path$+"probe.req")
+      Launch:(path$,"probe","PsiAudioProbe.exe")
+    ELSEIF EXIST(path$+"once.req")
+      Launch:(path$,"once","PsiAudioOnce.exe")
+    ELSEIF EXIST(path$+"stress.req")
+      Launch:(path$,"stress","PsiAudioStress.exe")
+    ENDIF
+    PAUSE 5
+  ENDWH
+  SaveAck:(path$+"stopped.ack","stopped=1"+CHR$(13)+CHR$(10))
+ENDP
+
+PROC Launch:(path$,phase$,exe$)
+  GLOBAL ioStat&
+  LOCAL id&,error%,line$(180)
+  DELETE path$+phase$+".req"
+  ioStat&=0
+  ONERR Failed
+  id&=RunExe&:(path$+exe$)
+  LogonToThread:(id&,ioStat&)
+  IOWAITSTAT32 ioStat&
+  GOTO Record
+Failed::
+  error%=ERR
+Record::
+  ONERR OFF
+  line$="phase="+phase$+CHR$(13)+CHR$(10)
+  line$=line$+"thread="+NUM$(id&,16)+CHR$(13)+CHR$(10)
+  line$=line$+"launcher_error="+NUM$(error%,16)+CHR$(13)+CHR$(10)
+  line$=line$+"exit_status="+NUM$(ioStat&,16)+CHR$(13)+CHR$(10)
+  line$=line$+"end=1"+CHR$(13)+CHR$(10)
+  SaveAck:(path$+phase$+".ack",line$)
+ENDP
+
+PROC SaveAck:(file$,line$)
+  LOCAL h%,r%,buffer$(180)
+  buffer$=line$
+  r%=IOOPEN(h%,file$,$101)
+  IF r%=0
+    r%=IOWRITE(h%,ADDR(buffer$)+1,LEN(buffer$))
+    r%=IOCLOSE(h%)
+  ENDIF
+ENDP
