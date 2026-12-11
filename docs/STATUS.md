@@ -1,8 +1,8 @@
 # PsiAudio status
 
-**Milestone:** M1-E reviewed. M1-H Stage 01 approved for operator execution. The physical fingerprint result is pending.
+**Milestone:** M1-E reviewed. M1-H Stage 01 ran on the physical netBook. The raw kernel fingerprint gate failed.
 
-**Physical target:** Build 450 only. Build 254 is a static cross-check and an emulator compatibility and regression target. The running device fingerprint is pending.
+**Physical target:** Build 450 only. Build 254 is a static cross-check and an emulator compatibility and regression target. Physical HAL reported Build 450.
 
 | Workstream | Status |
 | --- | --- |
@@ -13,11 +13,11 @@
 | **M0-B SDK/build** | **PASS for the minimal diagnostic driver.** Batch-mode SSH, ARMv4 code generation, linking and PETRAN conversion passed; clean builds differ only in timestamp bytes. [Build readiness](BUILD_READINESS.md) |
 | **M1-E Build 254 strict** | **PASS.** Fingerprint, negative gates, single cycle, 50 stress cycles and post-unload responsiveness verified. [M1-E follow-up](M1_EMULATOR_FOLLOWUP.md) |
 | **M1-E Build 450 validated compatibility** | **Qualified PASS.** The same matrix passed using validated ROM fixes with the 1× OS timer and channel-sharing patches disabled. Strict boot still stalls. [M1-E follow-up](M1_EMULATOR_FOLLOWUP.md) |
-| **M1-H physical acceptance** | **Stage 01 authorized.** Await the operator's original Build 450 fingerprint log. Physical driver execution remains unauthorized. Single-cycle and stress have independent approval gates. [Physical acceptance runbook](M1_HARDWARE_ACCEPTANCE.md) |
+| **M1-H physical acceptance** | **Stage 01 ran.** The physical probe rejected the padded kernel representation. Removing the exact 1,084-byte padding range yields a byte-for-byte match to the pinned kernel. Physical driver execution remains unauthorized. Single-cycle and stress have independent approval gates. [Physical acceptance runbook](M1_HARDWARE_ACCEPTANCE.md) |
 | **WP5 emulator testing** | **Stock boot and Remote Link verified** on Builds 450 and 254. Scripted stock-app input passed. Guest CompactFlash access returns not ready. The OPL launcher and end-to-end diagnostic ran in M1-E. [Emulator testing](EMULATOR.md) |
 
 The accepted [ROM ABI research baseline](ROM_ABI.md) supplies the fixed image hashes and export locations. The [reproduction commands](REPRODUCE_M0.md) advance from that baseline and check the new claims.
 
-The Stage 01 package uses the exact corrected emulator-tested probe. Physical acceptance requires Build 450 logs. Build 254 emulator results establish no physical compatibility claim. M0-A remains on HOLD.
+The physical run used a rebuild of the corrected probe source. The raw-hash validator rejected its log. Build 254 emulator results establish no physical compatibility claim. M0-A remains on HOLD.
 
 **Open, non-blocking memory finding.** Emulator stress free RAM fell by 16 KiB on Build 450 and 20 KiB on Build 254 while the 18,738-byte stress log grew on the RAM drive. The measurements do not separate log allocation from driver retention. A fixed-size logging regression with a matched no-load control is proposed. [Finding and regression test](M1_HARDWARE_ACCEPTANCE.md#open-memory-finding)

@@ -1,0 +1,13 @@
+requested_cycles=0
+machine_info=0
+machine_name=netBook
+display_pixels=640,480
+rom_version=1.5.450
+ekern_read=0
+ekern_bytes=165104
+ekern_sha256=c7fc891b22bf8d0f00581469268336c98d9d1f416303f92501a8bba06fb96254
+euser_read=0
+euser_bytes=182844
+euser_sha256=14072070282579330f5d2e4a487267f3f20edac572ced6d484ac869896c09f52
+ROM_REJECTED
+result=-5

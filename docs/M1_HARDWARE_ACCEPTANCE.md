@@ -10,9 +10,22 @@
 | M1-E Build 450 validated compatibility | **Qualified PASS.** The same matrix passed with the 1× OS timer and channel-sharing patches disabled. The boot profile retains 13 audited ROM word changes and an emulator SAC mapping change. Build 450 strict still stalls. |
 | M0-B minimal diagnostic driver build readiness | **PASS.** Synology ARMv4 build, E32 conversion and kernel-import audit verified against both reference builds. |
 | M0-A physical audio-path verification | **HOLD.** The physical decode, pin routing and amplifier path remain unresolved. |
-| M1-H physical kernel driver execution | **Not authorized.** Await the operator's fingerprint-only result. Single-cycle and stress each require independent approval. |
+| M1-H physical kernel driver execution | **Not authorized.** The physical fingerprint failed the raw-hash gate. Single-cycle and stress each require independent approval. |
 
-The emulator results and limitations are verified in the [M1-E follow-up](M1_EMULATOR_FOLLOWUP.md), with the original [M1-E evidence](M1_EMULATOR_ACCEPTANCE.md) preserved. The netBook's running build and all physical acceptance results remain unresolved.
+The emulator results and limitations are verified in the [M1-E follow-up](M1_EMULATOR_FOLLOWUP.md), with the original [M1-E evidence](M1_EMULATOR_ACCEPTANCE.md) preserved. The physical probe reported Build 450. The raw kernel fingerprint gate failed as documented below.
+
+## Physical fingerprint run — 2026-12-11
+
+The Stage 01 user-mode probe was rebuilt on the Synology ER5 SDK from the checked-in source with zero cycles. The rebuilt executable SHA-256 was `e52fe91ce28b0b2031835cdd491bce332f250a5bb59c553c5366f7dc2598e94e`. Its E32 metadata and complete EUSER/EFSRV import lists match the pinned audit. The rebuilt executable has a different SHA-256 from the archived probe. The netBook upload matched its local copy on readback.
+
+**Verified on hardware.** HAL reported `netBook`, `640,480` and ROM `1.5.450`. Both files read successfully. The probe and the independent PLP file reads produced the same sizes and hashes. The unchanged probe ended with `ROM_REJECTED` and `result=-5`. [Original probe log](../research/logs/m1-h-build450-fingerprint.txt).
+
+| File | Bytes | SHA-256 | Raw Build 450 profile |
+| --- | ---: | --- | --- |
+| `EKern.exe` | 165104 | `c7fc891b22bf8d0f00581469268336c98d9d1f416303f92501a8bba06fb96254` | Mismatch |
+| `EUser.dll` | 182844 | `14072070282579330f5d2e4a487267f3f20edac572ced6d484ac869896c09f52` | Match |
+
+**Verified byte comparison.** The reference kernel was sliced from the SHA-256-verified Build 450 image using the [recorded ROM map](../research/logs/netbook-rom-audio-map.json) at offset `0x409c`, length `164020`. The two kernel files have identical 100-byte headers and identical bytes following the extra padding. The live file has exactly 1,084 bytes of `0xff` at offsets `0x64` through `0x49f` between its header and code. Concatenating the live ranges `[0:0x64]` and `[0x4a0:]` produces a byte-for-byte match to the pinned reference and SHA-256 `ae72478c5bf1e44a6c20c4ded1e0fee9f6104f6a6a9a42b7a9265d54a7b3624d`. The source of the padding is unresolved. The existing raw-hash gate remains failed. The only device writes were the Stage 01 directory, the user-mode probe and its log.
 
 ## Package provenance
 
